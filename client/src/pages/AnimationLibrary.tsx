@@ -110,7 +110,7 @@ function EditPanel({ style, subject }: { style: AnimationStyle; subject: string 
   const [changes, setChanges] = useState("");
   const [sent, setSent] = useState(false);
   const request = changes.trim()
-    ? `Edit the attached image: ${changes.trim()}. Keep the composition, lighting and 9:16 framing the same.`
+    ? `Edit the attached image: ${changes.trim()}. Keep the composition, lighting and framing the same.`
     : fill(style.imagePrompt, subject);
   const go = async () => {
     await copyText(request);
@@ -252,7 +252,7 @@ export default function AnimationLibrary() {
                 </div>
                 <div className="al-card-body">
                   <h3>{s.name}</h3>
-                  <span className={`al-pill al-pill--${s.category.toLowerCase()}`}>{s.category}</span>
+                  <span className={`al-pill al-pill--${s.category.toLowerCase().replace(/[^a-z]/g, "")}`}>{s.category}</span>
                 </div>
               </article>
             ))}
@@ -270,7 +270,7 @@ export default function AnimationLibrary() {
               <Media style={open} large />
             </div>
             <div className="al-modal-body">
-              <span className={`al-pill al-pill--${open.category.toLowerCase()}`}>{open.category}</span>
+              <span className={`al-pill al-pill--${open.category.toLowerCase().replace(/[^a-z]/g, "")}`}>{open.category}</span>
               <h2>{open.name}</h2>
               <p className="al-tool">Best in: {open.tool}</p>
               <CopyBlock label="1 · Start Frame" text={fill(open.imagePrompt, subject)} />

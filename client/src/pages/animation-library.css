@@ -60,10 +60,10 @@
 .al-card-body h3 { font-size: 16px; font-weight: 600; margin: 0; line-height: 1.25; }
 
 .al-pill { font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 9999px; white-space: nowrap; border: 1px solid; }
-.al-pill--transition { color: var(--cyan); background: rgba(34,211,238,0.1); border-color: rgba(34,211,238,0.3); }
-.al-pill--product { color: var(--orange); background: rgba(249,115,22,0.1); border-color: rgba(249,115,22,0.3); }
-.al-pill--camera { color: var(--blue); background: rgba(59,130,246,0.1); border-color: rgba(59,130,246,0.3); }
-.al-pill--stylised { color: var(--purple); background: rgba(168,85,247,0.1); border-color: rgba(168,85,247,0.3); }
+.al-pill--documentary { color: var(--cyan); background: rgba(34,211,238,0.1); border-color: rgba(34,211,238,0.3); }
+.al-pill--brand { color: var(--orange); background: rgba(249,115,22,0.1); border-color: rgba(249,115,22,0.3); }
+.al-pill--explainer { color: var(--blue); background: rgba(59,130,246,0.1); border-color: rgba(59,130,246,0.3); }
+.al-pill--textui { color: var(--purple); background: rgba(168,85,247,0.1); border-color: rgba(168,85,247,0.3); }
 
 .al-empty { text-align: center; color: var(--muted); padding: 48px 0; }
 

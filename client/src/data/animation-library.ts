@@ -13,7 +13,7 @@
 export interface AnimationStyle {
   id: string;
   name: string;
-  category: "Transition" | "Product" | "Stylised" | "Camera";
+  category: "Documentary" | "Explainer" | "Brand" | "Text & UI";
   tool: string;
   imagePrompt: string;
   motionPrompt: string;
@@ -24,114 +24,114 @@ export interface AnimationStyle {
 
 export const ANIMATION_STYLES: AnimationStyle[] = [
   {
-    id: "morph",
-    name: "Object Morph",
-    category: "Transition",
-    tool: "Kling (start + end frame)",
+    id: "vox-documentary",
+    name: "Vox Documentary",
+    category: "Documentary",
+    tool: "Nano Banana 3 + Kling",
     imagePrompt:
-      "Clean studio product shot of [SUBJECT] centred on a seamless pastel backdrop, soft key light from the left, gentle shadow, 9:16, photorealistic",
+      "Collage-style documentary frame about [SUBJECT]: torn paper textures, black-and-white archival photo cut-outs, a bold yellow highlight marker stroke, film grain, off-white paper background, 16:9",
     motionPrompt:
-      "[SUBJECT] smoothly melts and reshapes into the object in the end frame, fluid continuous transformation, no cuts, camera locked, soft studio lighting stays constant",
-    tip: "Generate the end frame with the same backdrop and lighting, or the morph will flicker.",
+      "Paper cut-outs slide in one by one with a slight overshoot, the yellow highlight draws on across the key element, a slow push-in on the whole collage, subtle grain flicker, documentary pacing",
+    tip: "Keep one accent colour only. The calm, newsprint look is what makes it read as documentary.",
   },
   {
-    id: "liquid",
-    name: "Liquid Splash Reveal",
-    category: "Product",
-    tool: "Kling / Veo",
+    id: "diagram-explainer",
+    name: "Diagram Explainers",
+    category: "Explainer",
+    tool: "Nano Banana 3 + Kling",
     imagePrompt:
-      "[SUBJECT] floating mid-air above a glossy surface, dark gradient background, rim light, droplets frozen around it, high-speed photography look, 9:16",
+      "Clean flat diagram explaining [SUBJECT]: labelled parts connected by thin arrows, simple line icons, white background, two brand colours, generous spacing, 16:9 infographic style",
     motionPrompt:
-      "A wave of colourful liquid crashes in from the bottom of the frame and wraps around [SUBJECT], splash slows to slow motion, then falls away to reveal the product clean and shining",
-    tip: "Match the liquid colour to the brand colour of the client.",
+      "Arrows draw on from left to right, each label pops in after its arrow arrives, icons scale up softly from 90% to 100%, camera stays locked, smooth easing",
+    tip: "Animate in reading order. One new idea per beat of the voiceover.",
   },
   {
-    id: "exploded",
-    name: "Exploded View",
-    category: "Product",
-    tool: "Kling / Seedance",
+    id: "apple-style",
+    name: "Apple Style",
+    category: "Brand",
+    tool: "Nano Banana 3 + Kling",
     imagePrompt:
-      "Technical hero shot of [SUBJECT] on a dark background, crisp reflections, centred, ultra detailed, 9:16",
+      "Minimal premium hero shot of [SUBJECT] on a pure black background, single soft rim light, glossy reflections, large empty space for a short headline, 16:9",
     motionPrompt:
-      "[SUBJECT] separates into its individual parts which float outward in slow motion and hover in place, then snap back together into the complete product, camera slowly orbits",
-    tip: "Works best on products with clear parts: bottles, electronics, shoes.",
+      "Very slow rotation of [SUBJECT] while a soft light sweep glides across its surface, gentle dolly-in, everything else perfectly still, elegant and quiet",
+    tip: "Less is more: slow motion, lots of black space, and a headline of three words at most.",
   },
   {
-    id: "infinite-zoom",
-    name: "Infinite Zoom",
-    category: "Camera",
-    tool: "Kling / Higgsfield",
+    id: "3d-documentary",
+    name: "3D Documentary",
+    category: "Documentary",
+    tool: "Nano Banana 3 + Kling",
     imagePrompt:
-      "Wide shot of a person holding [SUBJECT] in a bright city street, shallow depth of field, natural daylight, 9:16",
+      "Photoreal 3D render of [SUBJECT] as a museum-style scale model on a dark plinth, dramatic volumetric light, floating annotation lines pointing to key details, cinematic, 16:9",
     motionPrompt:
-      "Continuous fast push-in toward [SUBJECT], the camera flies into the product and through its surface into a new world inside, seamless single shot, motion blur on the edges",
-    tip: "Chain two clips: use the last frame of clip one as the start frame of clip two.",
+      "Slow cinematic orbit around the model, annotation lines extend and labels fade in, dust particles drift through the light beam, shallow depth of field",
+    tip: "Great for history, how-it-works and 'inside the factory' stories.",
   },
   {
-    id: "earth-zoom",
-    name: "Earth Zoom-Out",
-    category: "Camera",
-    tool: "Kling / Veo",
+    id: "maps",
+    name: "Maps",
+    category: "Explainer",
+    tool: "Nano Banana 3 + Kling",
     imagePrompt:
-      "Top-down close-up of [SUBJECT] on a café table, morning light, realistic, 9:16",
+      "Stylised map showing [SUBJECT], muted terrain colours, one highlighted country or city, thin dotted route line, small location pin, subtle paper texture, 16:9",
     motionPrompt:
-      "Camera rises straight up from [SUBJECT], pulling back through the rooftops, the city, the clouds, until the whole Earth is visible from space, one continuous smooth shot",
-    tip: "Great as a hook — the first second must already be moving.",
+      "Camera starts zoomed out, then flies in toward the highlighted location while the dotted route draws itself, the pin drops in with a small bounce",
+    tip: "Match the route to the voiceover so the line arrives exactly when the place is named.",
   },
   {
-    id: "toy-diorama",
-    name: "Toy Diorama",
-    category: "Stylised",
-    tool: "Nano Banana (image) + Kling",
+    id: "2d-storytelling",
+    name: "2D Storytelling",
+    category: "Explainer",
+    tool: "Nano Banana 3 + Kling",
     imagePrompt:
-      "[SUBJECT] as a miniature collectible toy inside a tiny handcrafted diorama, tilt-shift look, soft warm light, plastic and felt textures, 9:16",
+      "Flat 2D illustrated scene about [SUBJECT]: friendly characters, bold simple shapes, limited warm colour palette, clean outlines, storybook composition, 16:9",
     motionPrompt:
-      "Tiny figures in the diorama come to life and move around [SUBJECT], gentle camera slide from left to right, miniature tilt-shift depth of field",
-    tip: "Ask for 'tilt-shift' and 'miniature' to keep the toy scale believable.",
+      "Characters move with simple looping actions, background layers drift slowly for parallax, small elements bob gently, playful but smooth animation",
+    tip: "Reuse the same character design across scenes so the story feels connected.",
   },
   {
-    id: "paper-cut",
-    name: "Paper Cut-Out",
-    category: "Stylised",
-    tool: "Nano Banana (image) + Kling",
+    id: "premium-saas",
+    name: "Premium SaaS",
+    category: "Text & UI",
+    tool: "Nano Banana 3 + Kling",
     imagePrompt:
-      "[SUBJECT] made from layered coloured paper cut-outs, handcrafted paper scene with depth, soft shadows between layers, 9:16",
+      "Floating app dashboard for [SUBJECT] on a dark gradient background, glassmorphism cards, soft glow, crisp UI typography, slight 3D tilt, 16:9 product marketing style",
     motionPrompt:
-      "Paper layers slide and pop up one by one around [SUBJECT] like a pop-up book, stop-motion feel at 12 fps, slight paper wobble",
-    tip: "Add '12 fps stop-motion' — smooth motion breaks the handmade feel.",
+      "UI cards float up and settle into place, numbers count up, a cursor glides in and clicks a button that glows, camera slowly tilts to straight-on",
+    tip: "Use real-looking data in the UI. Fake lorem ipsum kills the premium feel.",
   },
   {
-    id: "clay",
-    name: "Claymation",
-    category: "Stylised",
-    tool: "Nano Banana (image) + Kling",
+    id: "luxury-business",
+    name: "Luxury Business Edit",
+    category: "Brand",
+    tool: "Nano Banana 3 + Kling",
     imagePrompt:
-      "[SUBJECT] sculpted from soft plasticine clay with visible fingerprints, colourful clay set, studio lighting, 9:16",
+      "High-contrast luxury lifestyle frame about [SUBJECT]: deep blacks, warm gold highlights, sharp suit or supercar details, moody cinematic lighting, bold serif headline space, 16:9",
     motionPrompt:
-      "[SUBJECT] squishes, stretches and bounces playfully, clay stop-motion animation, slightly jerky frame timing, background stays still",
-    tip: "Keep the motion simple: one squish or bounce per clip reads best.",
+      "Fast punch-in on the subject, a gold light flare streaks across, motion-blur whip to a sharp hold, confident and energetic pacing",
+    tip: "Cut on the beat of the music. Fast in, then hold for the headline.",
   },
   {
-    id: "crash-zoom",
-    name: "Hyperspeed Crash Zoom",
-    category: "Transition",
-    tool: "Kling / Higgsfield",
+    id: "kinetic-text",
+    name: "Kinetic Text",
+    category: "Text & UI",
+    tool: "Nano Banana 3 (frame) + Premiere or After Effects",
     imagePrompt:
-      "Dynamic shot of [SUBJECT] on a neon-lit street at night, wet reflections, cinematic, 9:16",
+      "Bold typographic poster with the words '[SUBJECT]' in huge heavy sans-serif letters, one word highlighted in a bright accent colour, clean dark background, 9:16",
     motionPrompt:
-      "Extremely fast crash zoom toward [SUBJECT] with speed lines and motion blur, then a hard stop with a small camera shake, energetic",
-    tip: "Cut on the hard stop — it makes a perfect beat-synced transition.",
+      "Words slam in one at a time with a quick scale-down and slight rotation, the highlighted word gets a colour flash, the whole layout shakes briefly on the final word",
+    tip: "Type the exact line in [SUBJECT]. Keep each line to four words or fewer.",
   },
   {
-    id: "orbit",
-    name: "Levitating 360 Orbit",
-    category: "Product",
-    tool: "Kling / Seedance",
+    id: "widgets-popups",
+    name: "Widgets & Pop-Ups",
+    category: "Text & UI",
+    tool: "Nano Banana 3 (frame) + Premiere or After Effects",
     imagePrompt:
-      "[SUBJECT] levitating above a reflective pedestal, minimal dark studio, soft gradient glow behind it, 9:16, photorealistic",
+      "Set of clean UI pop-up elements about [SUBJECT]: notification bubble, stat card with a big number, checkmark badge, rounded corners, soft shadow, transparent-looking background, 9:16",
     motionPrompt:
-      "[SUBJECT] floats and slowly rotates while the camera orbits 360 degrees around it, light sweeps across its surface, smooth and premium",
-    tip: "Loop it: trim so the last frame matches the first.",
+      "Each widget pops in with a springy bounce, the number counts up, the checkmark draws itself, widgets slide out sideways after two seconds",
+    tip: "Place widgets inside the safe zone and next to the speaker, never over their face.",
   },
 ];
 
@@ -143,4 +143,4 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
 export const HIGGSFIELD_URL = "https://higgsfield.ai/nano-banana/3";
 export const IS_AFFILIATE = false;
 
-export const CATEGORIES = ["All", "Transition", "Product", "Camera", "Stylised"] as const;
+export const CATEGORIES = ["All", "Documentary", "Explainer", "Brand", "Text & UI"] as const;
