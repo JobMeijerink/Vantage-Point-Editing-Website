@@ -8,6 +8,7 @@ import NotFound from "@/pages/not-found";
 import PremiereGuide from "@/pages/PremiereGuide";
 import Privacy from "@/pages/Privacy";
 import AffiliateDisclosure from "@/pages/AffiliateDisclosure";
+import AnimationLibrary from "@/pages/AnimationLibrary";
 
 function Router() {
   return (
@@ -16,6 +17,8 @@ function Router() {
       <Route path="/premiere-pro-guide" component={PremiereGuide} />
       <Route path="/privacy" component={Privacy} />
       <Route path="/affiliate-disclosure" component={AffiliateDisclosure} />
+      {/* Hidden: not linked anywhere, noindex. Share the link with students only. */}
+      <Route path="/animation-library-k7v3q" component={AnimationLibrary} />
       <Route component={NotFound} />
     </Switch>
   );
