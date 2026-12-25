@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { ANIMATION_STYLES, CATEGORIES, HIGGSFIELD_URL, IS_AFFILIATE, type AnimationStyle } from "@/data/animation-library";
+import type { AnimationPrompt } from "@/data/animation-prompts";
 import "./animation-library.css";
 
 const SAVED_KEY = "vpe-anim-saved";
@@ -93,6 +94,59 @@ function CopyBlock({ label, text }: { label: string; text: string }) {
   );
 }
 
+function PromptRow({ prompt }: { prompt: AnimationPrompt }) {
+  const [expanded, setExpanded] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const copy = async () => {
+    await copyText(prompt.text);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 1500);
+  };
+  return (
+    <li className="al-prompt">
+      <div className="al-prompt-head">
+        <h4>
+          <span className="al-prompt-num">{prompt.n}</span> {prompt.title}
+        </h4>
+        <button
+          className={`al-btn-copy ${copied ? "is-done" : ""}`}
+          onClick={copy}
+          aria-label={`Copy prompt: ${prompt.title}`}
+        >
+          {copied ? "Copied ✓" : "Copy prompt"}
+        </button>
+      </div>
+      <p className="al-prompt-story">{prompt.story}</p>
+      <div className="al-prompt-meta">
+        <span>{prompt.seconds} sec</span>
+        {prompt.needsReference && <span className="al-prompt-ref">Attach your own image or clips</span>}
+        <button aria-expanded={expanded} onClick={() => setExpanded((e) => !e)}>
+          {expanded ? "Hide prompt" : "Read prompt"}
+        </button>
+      </div>
+      {expanded && <pre className="al-prompt-text">{prompt.text}</pre>}
+    </li>
+  );
+}
+
+function PromptList({ prompts, failed }: { prompts?: AnimationPrompt[]; failed: boolean }) {
+  if (failed) return <p className="al-tool">The prompts didn't load. Refresh the page to try again.</p>;
+  if (!prompts) return <p className="al-tool">Loading prompts…</p>;
+  return (
+    <>
+      <p className="al-tool">
+        Paste into Claude Code or another AI agent that can run Blender on your computer. Change the names, text and
+        numbers to fit your own video.
+      </p>
+      <ul className="al-prompts">
+        {prompts.map((p) => (
+          <PromptRow key={p.n} prompt={p} />
+        ))}
+      </ul>
+    </>
+  );
+}
+
 async function copyText(text: string) {
   try {
     await navigator.clipboard.writeText(text);
@@ -152,6 +206,20 @@ export default function AnimationLibrary() {
   const [subject, setSubject] = useState("");
   const [saved, setSaved] = useState<string[]>(loadSaved);
   const [open, setOpen] = useState<AnimationStyle | null>(null);
+  const [view, setView] = useState<"prompts" | "quick">("prompts");
+  const [prompts, setPrompts] = useState<Record<string, AnimationPrompt[]> | null>(null);
+  const [promptsFailed, setPromptsFailed] = useState(false);
+
+  useEffect(() => {
+    import("@/data/animation-prompts")
+      .then((m) => setPrompts(m.ANIMATION_PROMPTS))
+      .catch(() => setPromptsFailed(true));
+  }, []);
+
+  const openStyle = (s: AnimationStyle) => {
+    setView("prompts");
+    setOpen(s);
+  };
 
   useEffect(() => {
     document.title = "Animation Library | Vantage Point Editing";
@@ -209,7 +277,7 @@ export default function AnimationLibrary() {
           <h1>
             Viral Animation <span className="al-rainbow">Library</span>
           </h1>
-          <p>Pick a style, add your subject, copy the prompts.</p>
+          <p>100 ready-made prompts in 10 styles. Pick a style, or add your own subject.</p>
           <label className="al-subject">
             <span>Your subject</span>
             <input
@@ -235,7 +303,7 @@ export default function AnimationLibrary() {
         ) : (
           <div className="al-grid">
             {list.map((s, i) => (
-              <article key={s.id} className="al-card" onClick={() => setOpen(s)}>
+              <article key={s.id} className="al-card" onClick={() => openStyle(s)}>
                 <div className="al-card-media">
                   <Media style={s} />
                   <span className="al-num">{String(i + 1).padStart(2, "0")}</span>
@@ -272,10 +340,24 @@ export default function AnimationLibrary() {
             <div className="al-modal-body">
               <span className={`al-pill al-pill--${open.category.toLowerCase().replace(/[^a-z]/g, "")}`}>{open.category}</span>
               <h2>{open.name}</h2>
-              <p className="al-tool">Best in: {open.tool}</p>
-              <CopyBlock label="1 · Start Frame" text={fill(open.imagePrompt, subject)} />
-              <CopyBlock label="2 · Motion" text={fill(open.motionPrompt, subject)} />
-              <EditPanel key={open.id} style={open} subject={subject} />
+              <div className="al-tabs al-view">
+                <button className={view === "prompts" ? "is-active" : ""} onClick={() => setView("prompts")}>
+                  Full prompts <span className="al-count">10</span>
+                </button>
+                <button className={view === "quick" ? "is-active" : ""} onClick={() => setView("quick")}>
+                  Your subject
+                </button>
+              </div>
+              {view === "prompts" ? (
+                <PromptList key={open.id} prompts={prompts?.[open.id]} failed={promptsFailed} />
+              ) : (
+                <>
+                  <p className="al-tool">Best in: {open.tool}</p>
+                  <CopyBlock label="1 · Start Frame" text={fill(open.imagePrompt, subject)} />
+                  <CopyBlock label="2 · Motion" text={fill(open.motionPrompt, subject)} />
+                  <EditPanel key={open.id} style={open} subject={subject} />
+                </>
+              )}
               <div className="al-tip">
                 <strong>Tip:</strong> {open.tip}
               </div>
