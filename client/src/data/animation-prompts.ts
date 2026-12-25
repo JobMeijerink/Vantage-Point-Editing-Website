@@ -2512,7 +2512,7 @@ Recreate the orange drawing board with hairline arcs, tick marks and a ray pivot
       needsReference: true,
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
-Set “Every cut counts.” as editable deep-blue words with the kerning from the reference. Open on a loose gap between Every and counts. Ease outward as cut slides up through the baseline and the other two words close in around it. Curve the pointer in from below, stop at the upper left of cut and drag to its lower right. Grow a real dashed selection box out from that pinned corner, tinting only the letters inside it. The Zane name tag trails the pointer by two frames and settles beneath it. End on a clean selection that doesn't cover the full stop.
+Set “Every cut counts.” as editable deep-blue words with the kerning from the reference. Open on a loose gap between Every and counts. Ease outward as cut slides up through the baseline and the other two words close in around it. Curve the pointer in from below, stop at the upper left of cut and drag to its lower right. Grow a real dashed selection box out from that pinned corner, tinting only the letters inside it. The VPE name tag trails the pointer by two frames and settles beneath it. End on a clean selection that doesn't cover the full stop.
 
 Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
     },
@@ -2580,25 +2580,25 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
   "widgets-popups": [
     {
       n: 91,
-      title: "ZANEFLIX",
+      title: "VPEFLIX",
       story: "A streaming service intro opens into a scrolling carousel. The cursor stops on Apple Style and the preview fills the screen.",
       seconds: 7.5,
       needsReference: true,
       text: `10 / WIDGETS & POP-UPS
 
-ZANEFLIX • From the loading screen to the movie
+VPEFLIX • From the loading screen to the movie
 
-Render a 7.5-second UHD animation to use as a creator's intro. The streaming service is fictional and is called ZANEFLIX. The name is the joke. Handle everything else like the launch film for a premium product. Do it as one flowing shot where every camera move has a reason. Design for 16:9 at 3840 × 2160, with 450 interface frames at 60 fps and a 48 kHz stereo mix. Work locally. No AI video, cloud rendering or paid generation.
+Render a 7.5-second UHD animation to use as a creator's intro. The streaming service is fictional and is called VPEFLIX. The name is the joke. Handle everything else like the launch film for a premium product. Do it as one flowing shot where every camera move has a reason. Design for 16:9 at 3840 × 2160, with 450 interface frames at 60 fps and a 48 kHz stereo mix. Work locally. No AI video, cloud rendering or paid generation.
 
-If the ZANEFLIX source kit is attached, unpack a working copy, read README.txt and use its renderer, footage, assets and timing as your starting point. On macOS, run its local build where supported. If you need a different implementation, use native drawing or a WebGL renderer with a deterministic frame clock. Keep the artwork, text, pointer and projected panels separate. Use the footage supplied. For a custom version, swap in three landscape clips and two supporting stills. Ask me for any missing clips rather than making up replacements.
+If the VPEFLIX source kit is attached, unpack a working copy, read README.txt and use its renderer, footage, assets and timing as your starting point. On macOS, run its local build where supported. If you need a different implementation, use native drawing or a WebGL renderer with a deterministic frame clock. Keep the artwork, text, pointer and projected panels separate. Use the footage supplied. For a custom version, swap in three landscape clips and two supporting stills. Ask me for any missing clips rather than making up replacements.
 
 OPENING / 0.00–1.53 seconds
 
-On near-black navy, reveal the eight letters of ZANEFLIX across the centre. Use extra-bold sans-serif capitals with tight tracking. Stagger the letters left to right, about three frames apart. They start almost edge-on, offset up and down alternately. Unfold them onto a shared baseline as the wide letter spacing tightens. The letters settle once, and the final X catches a thin moving reflection. End with ZANE in pearl white and FLIX in glacial blue fading to cobalt. The word takes up just over half the width. A thin light races along a loading bar underneath. Hold the word long enough to read, then move the camera through a soft focus shift into the home screen.
+On near-black navy, reveal the seven letters of VPEFLIX across the centre. Use extra-bold sans-serif capitals with tight tracking. Stagger the letters left to right, about three frames apart. They start almost edge-on, offset up and down alternately. Unfold them onto a shared baseline as the wide letter spacing tightens. The letters settle once, and the final X catches a thin moving reflection. End with VPE in pearl white and FLIX in glacial blue fading to cobalt. The word takes up just over half the width. A thin light races along a loading bar underneath. Hold the word long enough to read, then move the camera through a soft focus shift into the home screen.
 
 HOME / 1.23–2.10 seconds
 
-Put the same wordmark in the upper left. Centre a dark glass capsule containing Home, Movies, Series and My List. Add a thin search icon and a small Z avatar on the right. For both the hero and the Animation card, use the same title-free shot of the centre-parted character with square glasses in a navy hoodie holding a glowing cube. Put the film on the right of the hero, with a dark falloff under the text. On the left, set ZANEFLIX ORIGINAL, then PARADOX, a compact metadata line, and a white Play now button with a round plus beside it.
+Put the same wordmark in the upper left. Centre a dark glass capsule containing Home, Movies, Series and My List. Add a thin search icon and a small V avatar on the right. For both the hero and the Animation card, use the same title-free shot of the centre-parted character with square glasses in a navy hoodie holding a glowing cube. Put the film on the right of the hero, with a dark falloff under the text. On the left, set VPEFLIX ORIGINAL, then PARADOX, a compact metadata line, and a white Play now button with a round plus beside it.
 
 Under Explore Collections, raise five 16:9 tiles up from the bottom edge. Rotate each one in from an oblique starting angle, starting four frames apart. Play the hero footage inside Animation. Use the book and key for Fantasy, the purple phone for Apple Style, the boat for Travel and the bank for History. Bring the pointer in before the final tile has settled. CAMERA AND SCROLL / 1.90–4.70 seconds
 
@@ -2652,7 +2652,7 @@ Build a see-through purple tile, a seven-point spline and a play counter using t
 
 Build the composer, pills, dropdown, row highlight, checkmark and cursor as separate bevelled layers. Keep the text editable. Keep the faint character grid behind the interface, with the camera nearly square to it.
 
-Frames 1–32. Open on the closed composer with “Zane Hoyer library” already typed in. Drift closer as the cursor sweeps up from below, eases onto Model and clicks. Squash the pill briefly, pivot the chevron and unfold the menu from its top edge with a small damped settle.
+Frames 1–32. Open on the closed composer with “VPE animation library” already typed in. Drift closer as the cursor sweeps up from below, eases onto Model and clicks. Squash the pill briefly, pivot the chevron and unfold the menu from its top edge with a small damped settle.
 
 Frames 33–73. Move the pointer through Claude Opus 5.5 and Fable 5.2 down to GPT 6.3 ASTRA. One soft highlight follows the pointer from row to row, two frames behind. It picks up the violet-blue gradient as the pointer slows down.
 
