@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ANIMATION_STYLES, CATEGORIES, HIGGSFIELD_URL, IS_AFFILIATE, type AnimationStyle } from "@/data/animation-library";
+import { ANIMATION_STYLES, CATEGORIES, HIGGSFIELD_AFFILIATE_URL, HIGGSFIELD_URL, type AnimationStyle } from "@/data/animation-library";
 import type { AnimationPrompt } from "@/data/animation-prompts";
 import type { Match } from "@/data/animation-search";
 import "./animation-library.css";
@@ -101,8 +101,8 @@ const slug = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, "-").
 /** Describe a change to the example image, then continue in Nano Banana 3 with everything ready to paste. */
 function NanoBanana({ prompt, idea }: { prompt: AnimationPrompt; idea: string }) {
   const [changes, setChanges] = useState(idea && `Make it about: ${idea}`);
-  const [sent, setSent] = useState(false);
-  const go = async () => {
+  const [sent, setSent] = useState<"new" | "existing" | null>(null);
+  const go = async (account: "new" | "existing") => {
     const save = document.createElement("a");
     save.href = prompt.image;
     save.download = `${slug(prompt.title)}.webp`;
@@ -110,9 +110,9 @@ function NanoBanana({ prompt, idea }: { prompt: AnimationPrompt; idea: string })
     const copied = copyText(
       `Edit the attached image. ${changes.trim()}\n\nKeep the same visual style, composition, lighting, framing and 16:9 format.`,
     );
-    window.open(HIGGSFIELD_URL, "_blank", "noopener,noreferrer");
+    window.open(account === "new" ? HIGGSFIELD_AFFILIATE_URL : HIGGSFIELD_URL, "_blank", "noopener");
     await copied;
-    setSent(true);
+    setSent(account);
   };
   return (
     <div className="al-edit">
@@ -125,17 +125,22 @@ function NanoBanana({ prompt, idea }: { prompt: AnimationPrompt; idea: string })
         placeholder="What should change? E.g. make the background mint green and swap the coins for coffee beans"
         rows={2}
       />
+      <p className="al-edit-note" aria-live="polite">
+        {sent === "new"
+          ? "Image saved and request copied. Create your Higgsfield account, open Nano Banana 3 there, then attach the image and paste."
+          : sent === "existing"
+            ? "Image saved and request copied. Attach the image, paste and generate."
+            : "Both buttons save the image, copy your request and open Higgsfield. Generating uses Higgsfield credits."}
+      </p>
       <div className="al-edit-row">
-        <p className="al-edit-note">
-          {sent
-            ? "Image saved and request copied. In Higgsfield: sign in, attach the image, paste and generate."
-            : "Saves the image, copies your request and opens Higgsfield. Attach, paste, generate."}{" "}
-          Uses Higgsfield credits.{IS_AFFILIATE && " This is an affiliate link."}
-        </p>
-        <button className="al-btn-edit" disabled={!changes.trim()} onClick={go}>
-          Open Nano Banana 3 ↗
+        <button className="al-btn-edit" disabled={!changes.trim()} onClick={() => go("new")}>
+          I'm new to Higgsfield ↗
+        </button>
+        <button className="al-btn-ghost" disabled={!changes.trim()} onClick={() => go("existing")}>
+          I have an account ↗
         </button>
       </div>
+      <p className="al-edit-note">“I'm new to Higgsfield” is an affiliate link. I earn a commission if you purchase through this link.</p>
     </div>
   );
 }

@@ -89,12 +89,13 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
   },
 ];
 
-/**
- * Where "Edit in Nano Banana 3" sends students.
- * To earn commission, swap in your own Higgsfield affiliate link
- * (e.g. "https://higgsfield.ai/nano-banana/3?fpr=YOUR-CODE") and set IS_AFFILIATE to true.
- */
+/** Direct link for students who already have a Higgsfield account. */
 export const HIGGSFIELD_URL = "https://higgsfield.ai/nano-banana/3";
-export const IS_AFFILIATE = false;
+
+/**
+ * Affiliate link for new accounts. Keep it exactly as shown in the affiliate dashboard:
+ * Higgsfield only pays for the homepage link, not for links to a specific page.
+ */
+export const HIGGSFIELD_AFFILIATE_URL = "https://higgsfield.ai?fpr=vpe-7205e5";
 
 export const CATEGORIES = ["All", "Documentary", "Explainer", "Brand", "Text & UI"] as const;
