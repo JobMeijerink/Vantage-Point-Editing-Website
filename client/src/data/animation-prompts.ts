@@ -14,6 +14,8 @@ export interface AnimationPrompt {
   seconds: number;
   needsReference: boolean;
   image: string;
+  /** Finished animation, silent. Prompts without one show the still image. */
+  video?: string;
   text: string;
 }
 
@@ -26,6 +28,7 @@ export const ANIMATION_PROMPTS: Record<string, AnimationPrompt[]> = {
       seconds: 6,
       needsReference: false,
       image: "/animation-library/p001.webp",
+      video: "/animation-library/v001.mp4",
       text: `Make an overhead documentary animation, six seconds long, titled “The Birth of Banking.” Render it locally. Hand over a playable film, a stereo effects track as a separate file and an editable project. Build it in a new scene so the project I have open is left untouched.
 
 If I attach a style frame, treat its composition, paper texture, print, lettering and proportions as the end shot. If I attach a ready-made Blender project, start from the scene and camera already in it. If I attach neither, design the still from the visual brief that follows and get my approval on it before you animate. If I've already signed off on the artwork, skip straight to production.
@@ -106,6 +109,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p003.webp",
+      video: "/animation-library/v003.mp4",
       text: `Make “After Sunset” as a finished 16:9 animation of 5 seconds, all in one continuous shot. After dark, two ticket prices split apart. A sliding ruler comes to rest on July and measures the €67 difference. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -472,6 +476,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 6,
       needsReference: true,
       image: "/animation-library/p011.webp",
+      video: "/animation-library/v011.mp4",
       text: `Turn my attached archival anatomy artwork into a single continuous six-second 3D documentary shot. The hero is the open notebook at the bottom of the image. The illustration, eraser, paper texture, typography and notebook all have to come from the artwork I supplied.
 
 The final hold must keep the image's original composition. Render locally only. No generative video models and no spending of cloud credits.
@@ -876,6 +881,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 3,
       needsReference: false,
       image: "/animation-library/p021.webp",
+      video: "/animation-library/v021.mp4",
       text: `Make “Time to Work”, a three-second, Apple-style product animation, as one continuous shot. Stage it as one coordinated reveal. While a 3D phone spins up into a violet studio, a round clock pops out of the moving screen and expands into a floating glass widget. During that same move, two waves spread out behind the phone. As the waves glide to a stop, the checkmark confirms the action. Hand over the finished animation and the editable source. Do all work locally. Look for a Blender install you can reach or a connected local Blender MCP. Use a new scene, leave open work alone and save into a new file. If I supply the animated Time-to-Work-Fast.blend, work on a copy and keep its materials, curves, camera and timing. If you start from an older six-second scene, retime every track separately to match the cues below.
 
 If neither applies, build it from the specs below. If Blender isn't available, use local WebGL with real geometry, shaders and repeatable frame stepping. Don't buy credits, render in the cloud or generate AI video.
@@ -1214,6 +1220,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p031.webp",
+      video: "/animation-library/v031.mp4",
       text: `Make “Book of the Oracle”, a single continuous four-second 3D documentary shot. An ornate antique key rises out of the fold of an open astronomy book resting on a stone plinth. Five vellum pages flip as the key lifts and spins. The key slows to a diagonal hover inside a beam of temple sunlight. Make the strange action believable through the weight of the metal, the flex of thin paper and contact shadows that move.
 
 Work locally, in a new scene. Leave existing projects untouched and save to new paths. Look for a local Blender install or a connected local Blender MCP. Use Cycles on the available GPU if you can. If that's not possible, use local WebGL with real mesh geometry, physically based materials and repeatable frame stepping. No paid services, cloud rendering or generative video.
@@ -1634,6 +1641,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p041.webp",
+      video: "/animation-library/v041.mp4",
       text: `Make Eastern Mediterranean, a four-second 3D documentary map animation in a single shot. The camera trails a miniature yacht over deep blue water, sweeps up past Cyprus and lands on Syria. A gold line runs around the border as the country lifts, a red locator pin drops, and then two flag panels and the words “NEW LEADERSHIP” appear over the terrain. Use the map I supply as the visual reference.
 
 Production
@@ -2042,6 +2050,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p051.webp",
+      video: "/animation-library/v051.mp4",
       text: `Turn my uploaded neon illustration into a four-second 2D scene in a single shot, titled “Signal in the Rain”. The huge projected woman notices the small man standing on the wet walkway. She blinks, lowers her index finger and sends a short pulse of light through the rain. He doesn't move. Keep the gap between them. No cars, no dialogue and no captions.
 
 The supplied image is the actual source artwork. If it's missing, ask me to attach it. Keep faces, anatomy, clothing, colour palette, outlines and the printed halftone texture consistent. This is a local multiplane 2D animation. Build editable, timed layers in native code, using Core Graphics on a Mac or an equally high-quality vector and bitmap compositor. Final encoding can be done in Blender's video sequencer. No AI video, outside paid services or regenerating the frame. Leave my original files untouched. Study the full-resolution artwork before drawing any masks. For this pilot, the reference is 5504 × 3072. Fit every path and pivot to the real drawing. In the matching artwork, measured from the top left, the near eye is at about (2100, 900), the two index-finger pivots are at (2944, 1924) and (3192, 1914), and the tip is near (3476, 1914). If I supply the native project, use it. For any other artwork, re-trace the matching shapes. Check every moving edge at full resolution.
@@ -2198,6 +2207,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 3.5,
       needsReference: true,
       image: "/animation-library/p061.webp",
+      video: "/animation-library/v061.mp4",
       text: `PREMIUM SAAS / ZENITH Hover, click and flip 360°
 
 Make a single continuous 3.5-second 3D product shot, 16:9 at 30 fps, frames 1–105. A wave of flipping tiles turns into an interactive launcher. The hand tries two options before choosing Z. The click sends the Z through one full end-over-end flip and releases a bright amber pulse. The final pose matches the attached Zenith reference.
@@ -2372,6 +2382,7 @@ Open close on the black quantity control, set to zero. Press the plus end in, an
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p071.webp",
+      video: "/animation-library/v071.mp4",
       text: `THREE MOVES AHEAD / 08 / V3 / ILLUSTRATED STORYTELLING
 
 Make a playable four-second animation, 16:9 at 30 fps. Use my attached blue illustration of five anonymous figures with centre-parted hair, square glasses and a glowing puzzle cube. The people, poses, blue rim light and graphic style all stay the same. The text reads exactly “Think three” on the first line and “moves ahead.” on the second. Solve the puzzle with seven linked turns grouped into three rhythmic phrases.
@@ -2532,6 +2543,7 @@ Trace the five points and the smooth cyan curve precisely. Open close to the fir
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p081.webp",
+      video: "/animation-library/v081.mp4",
       text: `Make a playable five-second kinetic typography ad for a video editing app. Build it in native animation code on a 16:9 canvas at 30 fps, 150 frames. The only text on screen is “Cut the pauses” and then “Keep the rhythm.” The second line keeps its full stop. If the Keep-the-Rhythm-Blue source kit is attached, work on a copy. Keep its artwork, type, motion and stereo cue. If not, build it from these directions. No AI video generation and no paid services.
 
 LOOK
@@ -2676,6 +2688,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 7.5,
       needsReference: true,
       image: "/animation-library/p091.webp",
+      video: "/animation-library/v091.mp4",
       text: `10 / WIDGETS & POP-UPS
 
 VPEFLIX • From the loading screen to the movie

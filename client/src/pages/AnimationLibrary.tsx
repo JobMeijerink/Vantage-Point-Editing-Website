@@ -37,21 +37,27 @@ function Logo() {
   );
 }
 
+const stillOnly = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/** Silent looping clip. Loads and plays only while it is on screen. */
+function Clip({ src, poster, label, className }: { src: string; poster?: string; label?: string; className?: string }) {
+  const ref = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const video = ref.current;
+    if (!video || stillOnly()) return;
+    video.muted = true;
+    const seen = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) video.play().catch(() => {});
+      else video.pause();
+    });
+    seen.observe(video);
+    return () => seen.disconnect();
+  }, [src]);
+  return <video ref={ref} className={className} src={src} poster={poster} aria-label={label} muted loop playsInline preload="none" />;
+}
+
 function CardMedia({ style }: { style: AnimationStyle }) {
-  if (style.video) {
-    return (
-      <video
-        className="al-media"
-        src={style.video}
-        poster={style.thumbnail}
-        muted
-        loop
-        playsInline
-        onMouseEnter={(e) => e.currentTarget.play().catch(() => {})}
-        onMouseLeave={(e) => e.currentTarget.pause()}
-      />
-    );
-  }
+  if (style.video) return <Clip className="al-media" src={style.video} poster={style.thumbnail} />;
   if (style.thumbnail) return <img className="al-media" src={style.thumbnail} alt="" />;
   return (
     <div className="al-media al-placeholder">
@@ -96,6 +102,12 @@ function CopyButton({ text, label }: { text: string; label: string }) {
 
 /** Small version of a prompt's image: p001.webp -> t001.webp */
 const thumb = (p: AnimationPrompt) => p.image.replace("/p", "/t");
+const Thumb = ({ prompt }: { prompt: AnimationPrompt }) => (
+  <span className="al-thumb">
+    <img src={thumb(prompt)} alt="" loading="lazy" />
+    {prompt.video && <i>▶</i>}
+  </span>
+);
 const slug = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 /** Describe a change to the example image, then continue in Nano Banana 3 with everything ready to paste. */
@@ -459,8 +471,12 @@ export default function AnimationLibrary() {
             <div className="al-scroll" ref={scroller}>
               <div className="al-preview">
                 {current ? (
-                  <button className="al-preview-open" onClick={() => setZoomed(true)} aria-label={`Open image: ${current.title}`}>
-                    <img key={current.n} src={current.image} style={{ backgroundImage: `url(${thumb(current)})` }} alt={current.title} />
+                  <button className="al-preview-open" onClick={() => setZoomed(true)} aria-label={`Open full screen: ${current.title}`}>
+                    {current.video ? (
+                      <Clip key={current.n} src={current.video} poster={current.image} label={current.title} />
+                    ) : (
+                      <img key={current.n} src={current.image} style={{ backgroundImage: `url(${thumb(current)})` }} alt={current.title} />
+                    )}
                     <span className="al-preview-hint">Click to enlarge</span>
                   </button>
                 ) : (
@@ -495,7 +511,7 @@ export default function AnimationLibrary() {
                         <div className="al-picker">
                           {otherMatches.map((m) => (
                             <button key={m.prompt.n} onClick={() => openMatch(m)}>
-                              <img src={thumb(m.prompt)} alt="" loading="lazy" />
+                              <Thumb prompt={m.prompt} />
                               <span>
                                 <b>{m.prompt.n}</b> {m.prompt.title}
                               </span>
@@ -513,7 +529,7 @@ export default function AnimationLibrary() {
                           aria-current={i === picked}
                           onClick={() => pick(i)}
                         >
-                          <img src={thumb(p)} alt="" loading="lazy" />
+                          <Thumb prompt={p} />
                           <span>
                             <b>{p.n}</b> {p.title}
                           </span>
@@ -540,7 +556,11 @@ export default function AnimationLibrary() {
 
       {open && zoomed && current && (
         <div className="al-zoom" role="dialog" aria-modal="true" aria-label={current.title} onClick={() => setZoomed(false)}>
-          <img src={current.image} alt={current.title} />
+          {current.video ? (
+            <Clip key={current.n} src={current.video} poster={current.image} label={current.title} />
+          ) : (
+            <img src={current.image} alt={current.title} />
+          )}
           <button className="al-close" onClick={() => setZoomed(false)} aria-label="Close image">
             ✕
           </button>
