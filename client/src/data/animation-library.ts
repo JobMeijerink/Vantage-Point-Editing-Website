@@ -33,6 +33,7 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
     motionPrompt:
       "Paper cut-outs slide in one by one with a slight overshoot, the yellow highlight draws on across the key element, a slow push-in on the whole collage, subtle grain flicker, documentary pacing",
     tip: "Keep one accent colour only. The calm, newsprint look is what makes it read as documentary.",
+    thumbnail: "/animation-library/cover-vox-documentary.webp"
   },
   {
     id: "diagram-explainer",
@@ -44,6 +45,7 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
     motionPrompt:
       "Arrows draw on from left to right, each label pops in after its arrow arrives, icons scale up softly from 90% to 100%, camera stays locked, smooth easing",
     tip: "Animate in reading order. One new idea per beat of the voiceover.",
+    thumbnail: "/animation-library/cover-diagram-explainer.webp"
   },
   {
     id: "apple-style",
@@ -55,6 +57,7 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
     motionPrompt:
       "Very slow rotation of [SUBJECT] while a soft light sweep glides across its surface, gentle dolly-in, everything else perfectly still, elegant and quiet",
     tip: "Less is more: slow motion, lots of black space, and a headline of three words at most.",
+    thumbnail: "/animation-library/cover-apple-style.webp"
   },
   {
     id: "3d-documentary",
@@ -66,6 +69,7 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
     motionPrompt:
       "Slow cinematic orbit around the model, annotation lines extend and labels fade in, dust particles drift through the light beam, shallow depth of field",
     tip: "Great for history, how-it-works and 'inside the factory' stories.",
+    thumbnail: "/animation-library/cover-3d-documentary.webp"
   },
   {
     id: "maps",
@@ -77,6 +81,7 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
     motionPrompt:
       "Camera starts zoomed out, then flies in toward the highlighted location while the dotted route draws itself, the pin drops in with a small bounce",
     tip: "Match the route to the voiceover so the line arrives exactly when the place is named.",
+    thumbnail: "/animation-library/cover-maps.webp"
   },
   {
     id: "2d-storytelling",
@@ -88,6 +93,7 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
     motionPrompt:
       "Characters move with simple looping actions, background layers drift slowly for parallax, small elements bob gently, playful but smooth animation",
     tip: "Reuse the same character design across scenes so the story feels connected.",
+    thumbnail: "/animation-library/cover-2d-storytelling.webp"
   },
   {
     id: "premium-saas",
@@ -99,6 +105,7 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
     motionPrompt:
       "UI cards float up and settle into place, numbers count up, a cursor glides in and clicks a button that glows, camera slowly tilts to straight-on",
     tip: "Use real-looking data in the UI. Fake lorem ipsum kills the premium feel.",
+    thumbnail: "/animation-library/cover-premium-saas.webp"
   },
   {
     id: "luxury-business",
@@ -110,6 +117,7 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
     motionPrompt:
       "Fast punch-in on the subject, a gold light flare streaks across, motion-blur whip to a sharp hold, confident and energetic pacing",
     tip: "Cut on the beat of the music. Fast in, then hold for the headline.",
+    thumbnail: "/animation-library/cover-luxury-business.webp"
   },
   {
     id: "kinetic-text",
@@ -121,6 +129,7 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
     motionPrompt:
       "Words slam in one at a time with a quick scale-down and slight rotation, the highlighted word gets a colour flash, the whole layout shakes briefly on the final word",
     tip: "Type the exact line in [SUBJECT]. Keep each line to four words or fewer.",
+    thumbnail: "/animation-library/cover-kinetic-text.webp"
   },
   {
     id: "widgets-popups",
@@ -132,6 +141,7 @@ export const ANIMATION_STYLES: AnimationStyle[] = [
     motionPrompt:
       "Each widget pops in with a springy bounce, the number counts up, the checkmark draws itself, widgets slide out sideways after two seconds",
     tip: "Place widgets inside the safe zone and next to the speaker, never over their face.",
+    thumbnail: "/animation-library/cover-widgets-popups.webp"
   },
 ];
 

@@ -13,6 +13,7 @@ export interface AnimationPrompt {
   story: string;
   seconds: number;
   needsReference: boolean;
+  image: string;
   text: string;
 }
 
@@ -24,6 +25,7 @@ export const ANIMATION_PROMPTS: Record<string, AnimationPrompt[]> = {
       story: "Coins roll in as a bank print drops onto graph paper, and hand-lettered labels tell the story.",
       seconds: 6,
       needsReference: false,
+      image: "/animation-library/p001.webp",
       text: `Make an overhead documentary animation, six seconds long, titled “The Birth of Banking.” Render it locally. Hand over a playable film, a stereo effects track as a separate file and an editable project. Build it in a new scene so the project I have open is left untouched.
 
 If I attach a style frame, treat its composition, paper texture, print, lettering and proportions as the end shot. If I attach a ready-made Blender project, start from the scene and camera already in it. If I attach neither, design the still from the visual brief that follows and get my approval on it before you animate. If I've already signed off on the artwork, skip straight to production.
@@ -62,6 +64,7 @@ Render 180 frames at 3840 × 2160 and 30 fps. Keep all of the original texture d
       story: "A biplane flies across the split in an aviator's portrait. As it flies, its path draws a timeline linking two dates.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p002.webp",
       text: `Make “The Aviator” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A biplane flies across the split in an aviator's portrait. As it flies, its path draws a timeline linking two dates. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -102,6 +105,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "After dark, two ticket prices split apart. A sliding ruler comes to rest on July and measures the €67 difference.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p003.webp",
       text: `Make “After Sunset” as a finished 16:9 animation of 5 seconds, all in one continuous shot. After dark, two ticket prices split apart. A sliding ruler comes to rest on July and measures the €67 difference. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -142,6 +146,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A ripped newspaper clipping drops onto the grid. Just as the camera comes to rest, a yellow stroke highlights the two key words.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p004.webp",
       text: `Animate the attached editorial frame using Blender. A single silent shot: 4s, 16:9, 30 fps. Put the backing sheet, torn clipping, ink and yellow highlight on separate pieces. The masthead, date, line breaks and small columns stay exactly as printed.
 
 Open skimming along the torn edge. Slide the clipping into position on a diagonal, with only the leading corner curling so its shadow shrinks as it lands. Ease the camera to overhead while it slides. Follow the slash in bloomberg/markets down to the last line. At 2.2s, run a slightly uneven yellow stroke left to right behind “market ‘turmoil’”. Leave a thin dry streak running through the ink. Bring the camera to a stop right after the stroke and hold the complete composition for one second.
@@ -154,6 +159,7 @@ Build it with real paper geometry and editable masks. No AI-generated video. Bef
       story: "A fish splits into five neat sections. The orange cut faces rotate toward the camera, followed by their labels.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p005.webp",
       text: `Make “The Catch” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A fish splits into five neat sections. The orange cut faces rotate toward the camera, followed by their labels. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -194,6 +200,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "One minute of radio unrolls and splits into three strips. Their lengths turn out to be music, speech and station IDs.",
       seconds: 4,
       needsReference: false,
+      image: "/animation-library/p006.webp",
       text: `Make “On Air” as a finished 16:9 animation of 4 seconds, all in one continuous shot. One minute of radio unrolls and splits into three strips. Their lengths turn out to be music, speech and station IDs. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -230,6 +237,7 @@ On a single scale, the lengths must be exactly 33, 21 and 6 seconds. No stretchy
       story: "A high-precision 3D sonar transducer builds itself above a seabed depth contour, then sends out a pulse that locks the depth at −82.4 m.",
       seconds: 4,
       needsReference: false,
+      image: "/animation-library/p007.webp",
       text: `Make “Sounding Line” as a finished 16:9 animation of 4 seconds, all in one continuous shot. A high-precision 3D sonar transducer builds itself above a seabed depth contour, then sends out a pulse that locks the depth at −82.4 m. Hand over a working, locally rendered animation along with the editable project files.
 
 SETUP
@@ -338,6 +346,7 @@ Open the exported files again and confirm all 120 frames, the exact 4-second run
       story: "A spinning record snags on a beat and breaks apart into a festival budget, each label attached to its own slice.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p008.webp",
       text: `Make “The Festival Split” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A spinning record snags on a beat and breaks apart into a festival budget, each label attached to its own slice. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -378,6 +387,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A late-night radio show assembles itself on newsprint. Two presenter cards take turns in focus until a headline ties them together.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p009.webp",
       text: `Make “The Night Shift” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A late-night radio show assembles itself on newsprint. Two presenter cards take turns in focus until a headline ties them together. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -418,6 +428,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "Two career histories are drawn behind a pair of commuters. As the yearly totals appear, their briefcases come to rest.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p010.webp",
       text: `Make “Two Careers” as a finished 16:9 animation of 5 seconds, all in one continuous shot. Two career histories are drawn behind a pair of commuters. As the yearly totals appear, their briefcases come to rest. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -460,6 +471,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "Under an anatomical plate, a well-used notebook flips open and the research question types itself onto the page.",
       seconds: 6,
       needsReference: true,
+      image: "/animation-library/p011.webp",
       text: `Turn my attached archival anatomy artwork into a single continuous six-second 3D documentary shot. The hero is the open notebook at the bottom of the image. The illustration, eraser, paper texture, typography and notebook all have to come from the artwork I supplied.
 
 The final hold must keep the image's original composition. Render locally only. No generative video models and no spending of cloud credits.
@@ -496,6 +508,7 @@ Before you deliver, compare the last frame against my source. Check the page cor
       story: "A blue cord tightens across four photos from an expedition. The clue from January 1913 shows a single figure vanishing into the fog.",
       seconds: 6,
       needsReference: false,
+      image: "/animation-library/p012.webp",
       text: `Make “The Lost Expedition” as a finished 16:9 animation of 6 seconds, all in one continuous shot. A blue cord tightens across four photos from an expedition. The clue from January 1913 shows a single figure vanishing into the fog. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -534,6 +547,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A journal opens on a weekend getaway. Taped photos bend, the rings catch the light and a single blueberry rolls into place.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p013.webp",
       text: `Make “Weekend Log” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A journal opens on a weekend getaway. Taped photos bend, the rings catch the light and a single blueberry rolls into place. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -574,6 +588,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A moving playhead draws eleven production milestones out of a single line. The pace shifts at the shoot.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p014.webp",
       text: `Make “From Script to Screen” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A moving playhead draws eleven production milestones out of a single line. The pace shifts at the shoot. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -614,6 +629,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A brass compass settles on a heading and unfolds a desert map. A red trail snakes toward the western gate.",
       seconds: 6,
       needsReference: false,
+      image: "/animation-library/p015.webp",
       text: `Make “Desert Archive” as a finished 16:9 animation of 6 seconds, all in one continuous shot. A brass compass settles on a heading and unfolds a desert map. A red trail snakes toward the western gate. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -654,6 +670,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A trout glides onto the page of a field guide. A skimming highlight runs along its pink stripe while the habitat drawings appear.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p016.webp",
       text: `Make “Rainbow Trout” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A trout glides onto the page of a field guide. A skimming highlight runs along its pink stripe while the habitat drawings appear. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -694,6 +711,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "Two paths race from footage to a rough cut, join up, then split again for finishing.",
       seconds: 4,
       needsReference: false,
+      image: "/animation-library/p017.webp",
       text: `Make “The Editing Process” as a finished 16:9 animation of 4 seconds, all in one continuous shot. Two paths race from footage to a rough cut, join up, then split again for finishing. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -732,6 +750,7 @@ Make sure the upper and lower paths never merge into each other at any point. Ev
       story: "A date cursor sweeps across a winter production. Overlapping tasks build up into a schedule that ends on delivery in April.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p018.webp",
       text: `Make “The Shoot Schedule” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A date cursor sweeps across a winter production. Overlapping tasks build up into a schedule that ends on delivery in April. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -772,6 +791,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A satellite signal weaves through six photos mounted on frosted glass. A shadow crosses at the exact moment the astronaut loses contact.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p019.webp",
       text: `Make “The Last Signal” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A satellite signal weaves through six photos mounted on frosted glass. A shadow crosses at the exact moment the astronaut loses contact. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -812,6 +832,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A time rail opens onto ten years of garden goals. Four green discs grow to show how much of each target has been reached.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p020.webp",
       text: `Make “City In Bloom” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A time rail opens onto ten years of garden goals. Four green discs grow to show how much of each target has been reached. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -854,6 +875,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A phone spins into position while a glass widget springs out and two soft waves ripple behind it.",
       seconds: 3,
       needsReference: false,
+      image: "/animation-library/p021.webp",
       text: `Make “Time to Work”, a three-second, Apple-style product animation, as one continuous shot. Stage it as one coordinated reveal. While a 3D phone spins up into a violet studio, a round clock pops out of the moving screen and expands into a floating glass widget. During that same move, two waves spread out behind the phone. As the waves glide to a stop, the checkmark confirms the action. Hand over the finished animation and the editable source. Do all work locally. Look for a Blender install you can reach or a connected local Blender MCP. Use a new scene, leave open work alone and save into a new file. If I supply the animated Time-to-Work-Fast.blend, work on a copy and keep its materials, curves, camera and timing. If you start from an older six-second scene, retime every track separately to match the cues below.
 
 If neither applies, build it from the specs below. If Blender isn't available, use local WebGL with real geometry, shaders and repeatable frame stepping. Don't buy credits, render in the cloud or generate AI video.
@@ -888,6 +910,7 @@ If the look hasn't been approved yet, review the last frame before rendering in 
       story: "A 25-minute preset stretches out into a running timer. The mint ring winds round until it matches the clock.",
       seconds: 3,
       needsReference: false,
+      image: "/animation-library/p022.webp",
       text: `Make “Focus Timer” as a finished 16:9 animation of 3 seconds, all in one continuous shot. A 25-minute preset stretches out into a running timer. The mint ring winds round until it matches the clock. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -924,6 +947,7 @@ Confirm that 18:45 is 75% of 25 minutes. The ending hold is a freeze frame. Opti
       story: "Three creative tools fan out from behind a black film card. A sweeping highlight brings the microphone, camera and storage cloud to life.",
       seconds: 4,
       needsReference: false,
+      image: "/animation-library/p023.webp",
       text: `Make “The Studio Bundle” as a finished 16:9 animation of 4 seconds, all in one continuous shot. Three creative tools fan out from behind a black film card. A sweeping highlight brings the microphone, camera and storage cloud to life. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -964,6 +988,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "As the amount rolls up, a violet coin turns into place. The glass button presses in and sends light running around its rim.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p024.webp",
       text: `Recreate the attached transfer card in Blender, with glass, text and icon on separate layers. A single silent shot: 4s, 16:9, 30 fps.
 
 Open close on the violet coin as it turns in from its edge. Follow its reflection along the bevel while the camera arcs back to a straight-on view. During the move, unmask the recipient and roll the amount up to $12,450.80 using clipped columns of digits. The decimal point stays put. 4.82 ETH and the fee rows settle just after it. At 2.5s, press “Hold to confirm” in over four frames. Send purple light around its rim, let it release with one small rebound, then hold on the exact reference for half a second. The original text stays sharp. No success screen. Key the easing by hand. No AI-generated video. Before the 4K render, send a 720p preview and a .blend with everything packed.`,
@@ -974,6 +999,7 @@ Open close on the violet coin as it turns in from its edge. Follow its reflectio
       story: "A progress bar dashes to 45 minutes and lights up Thursday. As the streak hits 28, the note does a short, weighted bounce.",
       seconds: 3,
       needsReference: false,
+      image: "/animation-library/p025.webp",
       text: `Make “Listening Streak” as a finished 16:9 animation of 3 seconds, all in one continuous shot. A progress bar dashes to 45 minutes and lights up Thursday. As the streak hits 28, the note does a short, weighted bounce. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1012,6 +1038,7 @@ Friday through Sunday stay empty, and “45 / 60 min” stays as is. The progres
       story: "A strip of ten tools folds into a grid. A ripple moves through the icons, which cut, draw and mix as it passes.",
       seconds: 4,
       needsReference: false,
+      image: "/animation-library/p026.webp",
       text: `Make “Motion Suite” as a finished 16:9 animation of 4 seconds, all in one continuous shot. A strip of ten tools folds into a grid. A ripple moves through the icons, which cut, draw and mix as it passes. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1052,6 +1079,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A lens picks Video out of a scrolling list. A beat later its play icon catches up and the words snap into focus.",
       seconds: 3,
       needsReference: false,
+      image: "/animation-library/p027.webp",
       text: `Make “Made in Frame” as a finished 16:9 animation of 3 seconds, all in one continuous shot. A lens picks Video out of a scrolling list. A beat later its play icon catches up and the words snap into focus. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1092,6 +1120,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A fast swipe carries the cards past the centre. The teal Modes card snaps back and the glass controls catch up.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p028.webp",
       text: `Recreate the attached carousel in Blender, with separate rounded cards, clipped wallpapers, glass controls and editable labels. A single silent shot: 4s, 16:9, 30 fps.
 
 Open close on the coral card. Swipe the strip to the right while the camera drifts a little left and back. Each wallpaper trails slightly inside its mask. Link the active dot to the strip position so it slides exactly one step left. Coast slightly past the teal card, then spring back once. The linked Modes pill follows three frames behind. The controls stay anchored at the bottom. As the card locks in, run a teal reflection across Personalize to the plus button, which dips and bounces back. For the final half-second, hold the reference crop, including both partly visible cards. No AI-generated video. Before the 4K render, send a 720p preview and a .blend with everything packed.`,
@@ -1102,6 +1131,7 @@ Open close on the coral card. Swipe the strip to the right while the camera drif
       story: "A field of floating camera gear drifts past the lens. Focus brackets lock onto each item and clear a space for Gear Search.",
       seconds: 4,
       needsReference: false,
+      image: "/animation-library/p029.webp",
       text: `Make “Gear Search” as a finished 16:9 animation of 4 seconds, all in one continuous shot. A field of floating camera gear drifts past the lens. Focus brackets lock onto each item and clear a space for Gear Search. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1140,6 +1170,7 @@ Make sure no bracket overlaps the text, no gear appears twice and the magnifier 
       story: "A pointer catches the chevron, opens a project menu and closes it again with a soft mechanical click.",
       seconds: 3,
       needsReference: false,
+      image: "/animation-library/p030.webp",
       text: `Make “Start a Project” as a finished 16:9 animation of 3 seconds, all in one continuous shot. A pointer catches the chevron, opens a project menu and closes it again with a soft mechanical click. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1182,6 +1213,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A brass key rises out of the binding while five pages turn, spins, and comes to rest in a beam of sunlight.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p031.webp",
       text: `Make “Book of the Oracle”, a single continuous four-second 3D documentary shot. An ornate antique key rises out of the fold of an open astronomy book resting on a stone plinth. Five vellum pages flip as the key lifts and spins. The key slows to a diagonal hover inside a beam of temple sunlight. Make the strange action believable through the weight of the metal, the flex of thin paper and contact shadows that move.
 
 Work locally, in a new scene. Leave existing projects untouched and save to new paths. Look for a local Blender install or a connected local Blender MCP. Use Cycles on the available GPU if you can. If that's not possible, use local WebGL with real mesh geometry, physically based materials and repeatable frame stepping. No paid services, cloud rendering or generative video.
@@ -1228,6 +1260,7 @@ Export 120 unbroken frames at native 3840 × 2160 and 30 fps, with natural motio
       story: "A rescue roster scrolls to Scout. A reflection on the helmet leads into a three-quarter portrait as the scout grabs her harness.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p032.webp",
       text: `Make “Alpine Rescue” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A rescue roster scrolls to Scout. A reflection on the helmet leads into a three-quarter portrait as the scout grabs her harness. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1270,6 +1303,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "The camera moves past a climber in the foreground to discover a tiny summit diorama. As the valley sharpens, a miniature hiker throws both arms up.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p033.webp",
       text: `Make “Summit Club” as a finished 16:9 animation of 5 seconds, all in one continuous shot. The camera moves past a climber in the foreground to discover a tiny summit diorama. As the valley sharpens, a miniature hiker throws both arms up. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1308,6 +1342,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "An analogue tuner locks onto FM 88. Its warm picture comes on in curved glass and reaches the headphones on the other side of the desk.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p034.webp",
       text: `Make “Signal 88” as a finished 16:9 animation of 5 seconds, all in one continuous shot. An analogue tuner locks onto FM 88. Its warm picture comes on in curved glass and reaches the headphones on the other side of the desk. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1348,6 +1383,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A grey rental van pulls into the last space. As the camera finds its spot, the final van turns electric yellow.",
       seconds: 4,
       needsReference: false,
+      image: "/animation-library/p035.webp",
       text: `Make “The Last Rental” as a finished 16:9 animation of 4 seconds, all in one continuous shot. A grey rental van pulls into the last space. As the camera finds its spot, the final van turns electric yellow. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1388,6 +1424,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "Leaves part to uncover a forgotten arcade cabinet. A joystick springs back and wakes a tiny spaceship on the screen.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p036.webp",
       text: `Make “Forest Arcade” as a finished 16:9 animation of 5 seconds, all in one continuous shot. Leaves part to uncover a forgotten arcade cabinet. A joystick springs back and wakes a tiny spaceship on the screen. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1430,6 +1467,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A blue handheld racing game springs to life. A tiny car takes a bend as the camera turns over a repair bench.",
       seconds: 4,
       needsReference: false,
+      image: "/animation-library/p037.webp",
       text: `Make “Pocket Racer” as a finished 16:9 animation of 4 seconds, all in one continuous shot. A blue handheld racing game springs to life. A tiny car takes a bend as the camera turns over a repair bench. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1470,6 +1508,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "An empty office chair swivels out of the way to reveal a security camera feed. The monitor shows this exact same desk, waiting.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p038.webp",
       text: `Make “Terminal 04” as a finished 16:9 animation of 5 seconds, all in one continuous shot. An empty office chair swivels out of the way to reveal a security camera feed. The monitor shows this exact same desk, waiting. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1510,6 +1549,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "Gliding past a brass telescope reveals a tabletop explorer. Three tiny flags mark the route while the explorer lowers his binoculars.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p039.webp",
       text: `Make “The Surveyor” as a finished 16:9 animation of 5 seconds, all in one continuous shot. Gliding past a brass telescope reveals a tabletop explorer. Three tiny flags mark the route while the explorer lowers his binoculars. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1550,6 +1590,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A record key clicks down and two spools start turning. A VU needle jumps as the camera rises above a desk covered in evidence.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p040.webp",
       text: `Make “The Last Tape” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A record key clicks down and two spools start turning. A VU needle jumps as the camera rises above a desk covered in evidence. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1592,6 +1633,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "Follow a yacht past Cyprus as the camera rises to reveal Syria traced in gold.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p041.webp",
       text: `Make Eastern Mediterranean, a four-second 3D documentary map animation in a single shot. The camera trails a miniature yacht over deep blue water, sweeps up past Cyprus and lands on Syria. A gold line runs around the border as the country lifts, a red locator pin drops, and then two flag panels and the words “NEW LEADERSHIP” appear over the terrain. Use the map I supply as the visual reference.
 
 Production
@@ -1630,6 +1672,7 @@ Use a quiet stereo water wash panning left, a broad rush of air during the climb
       story: "A cyan line works its way around Iceland's fjords while a drifting patch of moonlight reveals the ice caps.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p042.webp",
       text: `Make “Iceland After Dark” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A cyan line works its way around Iceland's fjords while a drifting patch of moonlight reveals the ice caps. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1670,6 +1713,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A surveillance camera sweeps across a harbour pier. Six amber brackets close in around a rooftop and confirm the signal.",
       seconds: 4,
       needsReference: false,
+      image: "/animation-library/p043.webp",
       text: `Make “Signal Acquired” as a finished 16:9 animation of 4 seconds, all in one continuous shot. A surveillance camera sweeps across a harbour pier. Six amber brackets close in around a rooftop and confirm the signal. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1708,6 +1752,7 @@ Scrub through the final camera correction. The hexagon must stay centred on a si
       story: "A field of lights rises to form the shape of Australia. One pulse travels across the dots and brings up the country label.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p044.webp",
       text: `Make “Australia” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A field of lights rises to form the shape of Australia. One pulse travels across the dots and brings up the country label. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1750,6 +1795,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A navigation arrow rounds the first bend while a quicker amber trace scouts the streets ahead and drops the pin.",
       seconds: 4,
       needsReference: false,
+      image: "/animation-library/p045.webp",
       text: `Make “The Night Route” as a finished 16:9 animation of 4 seconds, all in one continuous shot. A navigation arrow rounds the first bend while a quicker amber trace scouts the streets ahead and drops the pin. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1790,6 +1836,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A small plane banks over a chain of islands. A white itinerary line links four stops to a tiny lodge beneath a palm tree.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p046.webp",
       text: `Make “Island Hop” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A small plane banks over a chain of islands. A white itinerary line links four stops to a tiny lodge beneath a palm tree. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1826,6 +1873,7 @@ Make sure the plane stays with the lower-right ring and all four route dots sit 
       story: "A low camera skims over violet mountain ridges. As it climbs, the two islands of Aotearoa throw separate shadows onto white.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p047.webp",
       text: `Make “New Zealand” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A low camera skims over violet mountain ridges. As it climbs, the two islands of Aotearoa throw separate shadows onto white. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1866,6 +1914,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A low-pressure centre draws the eye across the North Atlantic. Short wind trails curve into the nested contours as the chart opens out.",
       seconds: 6,
       needsReference: false,
+      image: "/animation-library/p048.webp",
       text: `Make “North Atlantic” as a finished 16:9 animation of 6 seconds, all in one continuous shot. A low-pressure centre draws the eye across the North Atlantic. Short wind trails curve into the nested contours as the chart opens out. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1906,6 +1955,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A paper map unfolds into a miniature Paris. Bridges join over the river as the camera flies between the tower's legs.",
       seconds: 6,
       needsReference: false,
+      image: "/animation-library/p049.webp",
       text: `Make “Paris In Relief” as a finished 16:9 animation of 6 seconds, all in one continuous shot. A paper map unfolds into a miniature Paris. Bridges join over the river as the camera flies between the tower's legs. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1948,6 +1998,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "Italy rises in brushed gold out of a dark atlas. A low raking light travels from the Alps down to Sicily as the camera climbs.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p050.webp",
       text: `Make “The Italian Peninsula” as a finished 16:9 animation of 5 seconds, all in one continuous shot. Italy rises in brushed gold out of a dark atlas. A low raking light travels from the Alps down to Sicily as the camera climbs. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1990,6 +2041,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       story: "A neon projection blinks and brings her finger down. A pulse of light crosses the rain toward a solitary figure.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p051.webp",
       text: `Turn my uploaded neon illustration into a four-second 2D scene in a single shot, titled “Signal in the Rain”. The huge projected woman notices the small man standing on the wet walkway. She blinks, lowers her index finger and sends a short pulse of light through the rain. He doesn't move. Keep the gap between them. No cars, no dialogue and no captions.
 
 The supplied image is the actual source artwork. If it's missing, ask me to attach it. Keep faces, anatomy, clothing, colour palette, outlines and the printed halftone texture consistent. This is a local multiplane 2D animation. Build editable, timed layers in native code, using Core Graphics on a Mac or an equally high-quality vector and bitmap compositor. Final encoding can be done in Blender's video sequencer. No AI video, outside paid services or regenerating the frame. Leave my original files untouched. Study the full-resolution artwork before drawing any masks. For this pilot, the reference is 5504 × 3072. Fit every path and pivot to the real drawing. In the matching artwork, measured from the top left, the near eye is at about (2100, 900), the two index-finger pivots are at (2944, 1924) and (3192, 1914), and the tip is near (3476, 1914). If I supply the native project, use it. For any other artwork, re-trace the matching shapes. Check every moving edge at full resolution.
@@ -2024,6 +2076,7 @@ Render fine diagonal rain at three depths. Speed, brightness and streak length c
       story: "A moon in motion slides behind the portrait and catches the brass rim as it comes out.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p052.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Put the chalkboard, orbit, walnut plaque, brass oval and portrait on separate pieces. Open close on the moon at lower left. Truck right and ease back as it travels along the chalk ellipse behind the solid frame. The far moons drift more slowly. As the moon comes out at the top, run one warm reflection along the bevel and pull focus to Eliza's eyes. The nameplate's two lines settle on that light cue. Her portrait stays still, the orbit stays unbroken and the handwritten notes stay fixed to the board.
@@ -2036,6 +2089,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "At 5 AM, Rudolph Messenger walks across a rain-soaked ferry landing toward a glowing phone booth. An operator tells the story line by line.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p053.webp",
       text: `Make “Greywater” in a new local Blender scene. One unbroken 4-second shot, 16:9, 30 fps. The last frame matches my attached still. Work on a 640 × 360 pixel-art grid with nearest-neighbour sampling. Keep the rain-darkened blues, the red FERRY neon and the cold light of the PHONE booth.
 
 Split the mountains, fog, ferry building, booth, wet pavement and foreground cables into depth layers. Fill in the scenery that is hidden. From frame 1, track gently right with Rudolph, with the nearby poles sliding past faster than the hills. Ease to a stop as he reaches the booth.
@@ -2052,6 +2106,7 @@ Make “5 AM.” amber. The operator blinks once, her tiny waveform pulses with 
       story: "A gust of wind parts the grass just as the ORBIT CINEMA sign powers up.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p054.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Open just below the tips of the grass. A moving gust bends three staggered rows of blades from left to right. Rise through the gap and glide toward the nearest corner of the building as focus shifts to the sign. Rebuild the three bars and ORBIT CINEMA as separate amber tubes. The bars light up in quick succession, then the wordmark catches with one short voltage dip. Warm light spills across the ribbed siding. Slow the camera to a stop while the closest grass springs back and the distant clouds hardly move.
@@ -2064,6 +2119,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "We skim along the hangar wall and rise over the roofline to reveal the chapter title.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p055.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Model shallow corrugations, mounted cream letters and the lamps on the roof. Open skimming the face of the first A, moving fast up the wall. Arc out to reveal AERON, with real shadows sliding across the ribs. Time the thin shadow of an aircraft to race across the wall as the camera clears the roof. Use that shadow edge to reveal THE FIRST FLIGHT from below the roofline. The orange chapter strip snaps sideways briefly, with a tiny recoil. End square to the sign, with the sun just touching its right edge.
@@ -2076,6 +2132,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "The clock ticks forward and a warm signal travels from the dial to the listener.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p056.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Open with the glowing radio dial in focus and the listener's shoulder soft. Slide from the dial into the central aisle of the composition, letting the metal microphone pass close across the lens. Move a fine tuning needle past its mark and ease it back. When it locks, brighten the dial and run the reflection across the rim of the headphones. The listener leans in by a few millimetres as the clock hand ticks forward one notch. Pull focus to the headphones and settle beneath the circle of light. Desk and background stay calm.
@@ -2088,6 +2145,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "Four paper tickets feed into the ring and a silver token lands on the beat.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p057.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Build four punched paper tickets, a printed red disc and a bevelled silver token with a recessed crescent. Open overhead as the disc winds back a little and turns a quarter turn. Feed the tickets in along its radius four frames apart, overlap their braking and let the perforated ends flex once. As the final ticket engages, spin the token down from edge-on to flat, with a brief wobble on contact. Follow it in with a small move along the axis. Draw the two chalk arrows along their curves, revealing the exact exchange labels as they arrive.
@@ -2100,6 +2158,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A baby elephant reaches up toward a boy, and their huge shadows almost touch.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p058.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Put the projector, boy, calf and wall on separate pieces. Build matching shadow silhouettes driven by the same joint controls as the figures in front. Track gently right through the blue beam as the boy shifts his weight onto his planted hand and lowers his head. The calf raises its trunk in a delayed curl that travels from base to tip. The enlarged shadows almost meet before the real silhouettes do. Add a small follow-through in one ear and a puff of dust inside the cone of light. Come to rest on the tiny blue gap between them. Pin both pairs of feet and the boy's fingers. Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
@@ -2110,6 +2169,7 @@ Put the projector, boy, calf and wall on separate pieces. Build matching shadow 
       story: "A focus pull across an old room brings the ice photo into sharp detail.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p059.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Build the plaster wall, three shallow wooden frames and the reflections on their glass. Put the dried flowers, coat and finely matted braid on separate pieces. Open just behind the flowers, then slide right and a little forward over her shoulder. Pull focus from the ship to the ice photo at lower right as her head tilts a few degrees toward it.
@@ -2122,6 +2182,7 @@ The braid settles against the collar a beat later. A cool window reflection slid
       story: "A racing headline brakes behind Vera as her helmet catches the last of the light.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p060.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Put the pit lane, tyre stacks, rider, helmet and text on separate pieces. Open tight on the orange helmet. Track quickly left and outward along the garage perspective, with the foreground tyres passing the lens faster than the far bays. Sweep CATCH VERA in from the left behind her head, tighten its letter spacing slightly as it brakes, then settle at the reference spacing. Lock the smaller NOBODY COULD strip in on the rebound. End with a single glint rolling off the helmet. Keep the orange duotone edges, and the rider's hands stay firmly on the helmet.
@@ -2136,6 +2197,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "Tiles flip over in a wave. A cursor tries two options, then clicks the Z and sends it through a full turn.",
       seconds: 3.5,
       needsReference: true,
+      image: "/animation-library/p061.webp",
       text: `PREMIUM SAAS / ZENITH Hover, click and flip 360°
 
 Make a single continuous 3.5-second 3D product shot, 16:9 at 30 fps, frames 1–105. A wave of flipping tiles turns into an interactive launcher. The hand tries two options before choosing Z. The click sends the Z through one full end-over-end flip and releases a bright amber pulse. The final pose matches the attached Zenith reference.
@@ -2194,6 +2256,7 @@ To start, render only a 1344 × 756 motion test with sound. Check that the finge
       story: "The growth curve carries us through Record, Edit and Share and ends on the final data point.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p062.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Recreate the interface with editable text, exact masks and real depth.
 
 Model the monitor, its stand and the inset panel. Open close beside the left bezel. Move along the screen and pull back as the purple curve draws from its real starting point, carrying a small blue dot. Reveal the shaded area right beneath the moving dot. At each change of slope in the curve, the three starbursts turn a quarter turn, revealing Record, Edit and Share in overlapping beats at different depths.
@@ -2206,6 +2269,7 @@ Arrive at a straight-on view as the dot settles and the 24K tag unfolds from its
       story: "A tap on the headphones sends a pulse through a room of floating portraits.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p063.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Recreate the interface with editable text, exact masks and real depth.
 
 Build a central headphone puck and separate circular portrait insets along a shallow arc. Open near the two front portraits, drifting between them toward the hub. Press the hub in and let its cyan rim brighten when it releases. Send that pressure wave out through the portraits, each delayed by its distance. Each portrait lifts slightly, tilts toward the hub, then settles with one soft rebound. Pull focus through the front row onto the outline of the headphones. Keep every face crop and the soft pairs in the distance. The light fades back into the original pool of blue.
@@ -2218,6 +2282,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A pulse turns into a waveform, gets cleaned up and exits through the export arrow.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p064.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Recreate the interface with editable text, exact masks and real depth.
 
 Model bevelled dark keycaps above a dotted work surface. Glide low along the keyboard diagonal, starting from the paperclip. A quick press of Record sends a cyan pulse down the first connector. When it reaches Clean up, reshape the noisy bars into a balanced waveform while the key sinks and bounces back. Carry the pulse on into Export, where the arrow travels out of its box and comes back along the same line. Rise into the reference angle during that final move. The wires stay plugged into their moving keys, and shadows stay tight on contact.
@@ -2230,6 +2295,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "The Render button squashes in and releases a huge 3X behind the glass.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p065.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Recreate the interface with editable text, exact masks and real depth.
 
 Open right up close on the bevel of the coral Render button. Rebuild its frosted face over separate white 3 and X shapes. Press the button in over four frames. As it springs back, dolly out fast while the 3 rolls up through a tight mask and the X slides out from behind the opposite edge. They land just two frames apart. On the rebound, sweep one soft highlight through the glass from the upper right. Render stays optically centred and readable the whole time, even over the bright strokes.
@@ -2242,6 +2308,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A ripple through a row of glass folders lifts three music tracks into the light.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p066.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Recreate the interface with editable text, exact masks and real depth.
 
 Instance thin, rounded, see-through folders with etched music symbols and a bit of air between them. Dolly alongside the row at tab height. Send a short crest along the stack by lifting neighbouring folders three frames apart, tipping them slightly as their top edges catch the light. Slow the camera beside the central group. Those folders stay raised at the three reference heights while the ripple fades out. The waveform in the Sound library pill echoes the final lift, then rests. No intersections, ghost edges or blown-out highlights through the stacked glass.
@@ -2254,6 +2321,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A search field opens out from the caret and a thread of colour races the typed query.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p067.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Recreate the interface with editable text, exact masks and real depth.
 
 Recreate the reference as sharp UI layers. Lock the exact Google wordmark above a short blinking caret. The white field widens out from the caret with a slight spring at the corners. Ease the camera out very subtly while the paperclip, film icon and Search footage slide out from behind one shared mask. Type “Find a clip” in two quick bursts with a natural pause at the space. Run a soft rainbow highlight once around the rim, ending at the blue send button. Its arrow lifts two pixels with a buoyant feel. Stop before it submits. Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
@@ -2264,6 +2332,7 @@ Recreate the reference as sharp UI layers. Lock the exact Google wordmark above 
       story: "One moving pool of light carries the coastline from Dawn through to Dusk.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p068.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Recreate the interface with editable text, exact masks and real depth.
 
 Build four white rounded mounts, each with its own inset coastal photo, label and tinted shadow. Open close on the pink Dawn horizon and glide to the right. As the lens passes, each following card hinges up from its bottom edge, with the next one already moving before the last has settled. Beneath them, carry a soft pool of reflected colour that shifts from pink through turquoise and gold into blue. Widen out to the alternating heights as you land on Dusk. The labels stay pinned, the horizons stay level and the moving photos are overscanned inside their masks.
@@ -2276,6 +2345,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A carousel of Nordic destinations glides past Norway and clicks gently onto Sweden.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p069.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Recreate the interface with editable text, exact masks and real depth.
 
 Each destination gets its own rounded photo plane, gradient, Explore button and contact shadow. Open tight on the red cabin in Norway. Move the camera slightly against a fast swipe of the row to the left. Sweden overshoots the centre by a few pixels before the row pulls back into its detent. As it brakes, lift that card, deepen its soft green reflection and nudge the chevron forward once. Widen out to show the four original crops with measured falloff at the edges. Country names and controls stay razor-sharp, and only the landscapes move inside their masks.
@@ -2288,6 +2358,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A tap on the quantity button brings two pears into the card, with a little bounce in the leaf.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p070.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Recreate the interface with editable text, exact masks and real depth.
 
 Open close on the black quantity control, set to zero. Press the plus end in, and on release roll the digit up to 1 through a fixed-height mask. In that same move, the white card extends to the left. The back pear rolls out of the opening first, the front one rocks gently against it, and the leaf follows through on its own pivot. Ease back to reveal the product name, Locally grown and $4.50 in a single clean baseline wipe. 1 means one two-pack. The price stays put and both pear shadows stay grounded. Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
@@ -2300,6 +2371,7 @@ Open close on the black quantity control, set to zero. Press the plus end in, an
       story: "As light sweeps across five pairs of square glasses, seven quick turns solve the glowing cube.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p071.webp",
       text: `THREE MOVES AHEAD / 08 / V3 / ILLUSTRATED STORYTELLING
 
 Make a playable four-second animation, 16:9 at 30 fps. Use my attached blue illustration of five anonymous figures with centre-parted hair, square glasses and a glowing puzzle cube. The people, poses, blue rim light and graphic style all stay the same. The text reads exactly “Think three” on the first line and “moves ahead.” on the second. Solve the puzzle with seven linked turns grouped into three rhythmic phrases.
@@ -2340,6 +2412,7 @@ Send a silent 1440 × 810 preview. Check all 120 frames, the slice order, the ha
       story: "The phone drains the last bar of energy out of a motionless silhouette.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p072.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Follow the art direction. Split artwork, lighting and type into separate layers.
 
 Isolate the phone, wrist, profile, fine hair edges and battery icon. Open near the phone as her wrist tilts it toward her face. Sweep a soft violet cone of light up her jaw while the camera follows in a short arc, stopping on her temple. The battery drains in three uneven steps, speeding up on the second. Each drop briefly boosts the glow of the phone. End on the thin red sliver, with one faint pulse reflected in loose strands of hair. Her chin stays anchored to her hand, and the dark space on the right stays empty.
@@ -2352,6 +2425,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "Under the desk lamp the laptop opens, and then BLOCK clicks into place below the handwritten title.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p073.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Follow the art direction. Split artwork, lighting and type into separate layers.
 
 Build the laptop base, hinge, lid, recessed screen, lamp and can as separate geometry. Open low across the desk with the lid closed. Raise it briskly around the rear hinge, braking just past upright with a small return. Rise and ease back in time with it. The lamp reflection slides down the bezel and across the can. In the final third of the lift, reveal Creative along its script strokes. Underneath, lock the green BLOCK letters together in rows of pixels, with a two-frame squash as they land. Bring in RETRY and a single glint. The base stays planted and the screen perspective stays accurate.
@@ -2364,6 +2438,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "The gold knight finds its square and the strategy board locks into place around it.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p074.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Follow the art direction. Split artwork, lighting and type into separate layers.
 
 Build three staggered rows of rounded cobalt timeline clips on a matte navy wall. Sink a fine waveform into the face of each one. Open close on the single gold segment as the blue rows slide in opposite directions. Follow its final move up to the gold knight. Lift the hand and piece together as a single grip, moving sideways then upward in a softened L.
@@ -2378,6 +2453,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A glass ring sweeps past the lens while three mineral specimens turn toward the light.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p075.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Follow the art direction. Split artwork, lighting and type into separate layers.
 
 Build three thick specimen cards with recessed black windows, separately masked mineral artwork and inset labels. Open looking through the nearer see-through ring. Pull back on a slight arc as the cards fan out from behind Emerald. Tilt Quartz and Amber inward at different speeds, letting their window edges hide the specimens naturally. The middle card drifts a little higher. Run one thin softbox reflection across the crystal facets, from silver through green to gold, then settle. The minerals stay rigid, the two corner rings stay soft, and the names and numbers stay exact.
@@ -2390,6 +2466,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A pulse travels from video to audio and leaves the email tile ready to go.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p076.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Follow the art direction. Split artwork, lighting and type into separate layers.
 
 Recreate three mint glass tiles with graphic insets sitting above a thin signal rail. Open on the play triangle tipping forward as though it's being pressed. Follow its light down to the first node and track right with a pulse travelling along the rail. As it passes the second node, the microphone rises inside its glass and the cradle follows two frames later. The envelope flap tips open a little, then settles shut again in anticipation. Ease back into the gently angled row, with only the first two nodes lit. The italic captions stay locked to the centre of their tiles.
@@ -2402,6 +2479,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "Five streams of footage, audio and graphics come together into a mountain rough cut.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p077.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Follow the art direction. Split artwork, lighting and type into separate layers.
 
 Separate all five input cards and draw their exact curved paths into one shared socket. Open near the play control on Captions. Pressing it sets off five packets of light that leave at staggered times, with speeds matched to their different path lengths. Move alongside the middle packet. As all five arrive within three frames of each other, their combined light opens the Rough cut monitor from a thin vertical slit. Reveal the mountain clip with a short scrub along the timeline. Slow into the wide composition as the glow at the socket fades. Every cable stays attached and all six titles stay readable.
@@ -2414,6 +2492,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A dashed line moves the focus from finding the problem to building the offer.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p078.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Follow the art direction. Split artwork, lighting and type into separate layers.
 
 Model the two offset plum panels and the flowing violet ribbon far behind them. Open close on 01 Find the problem. Send a bright stitch down the dashed line in the centre. Track down with it while the ribbon rolls across the background the other way. When it arrives, draw 02 out of the seam, widening its panel from the middle and revealing Build the offer behind the leading edge. The lower panel glides toward the lens and settles once. Pull focus onto its text as the first panel softly recedes. The gap and connector stay intact.
@@ -2426,6 +2505,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "The camera climbs a glowing ladder and catches on the second rung.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p079.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Follow the art direction. Split artwork, lighting and type into separate layers.
 
 Build two parallel icy rails with solid, evenly spaced rungs along the reference diagonal. Open low, close enough that one rung passes across the lens. Speed up along the rails, using that wipe to bring the next section into view. Ease a little past it, then catch back onto 2 with the weight of a footstep. Send a small ripple of brightness up both rails. The ladder stays on the right. As the lens settles, reveal the white serif caption “Proof of concept” leftward from the nearer left rail through a clean mask. The numeral stays inside its section, the caption stays level and the bloom stays off the letter edges.
@@ -2438,6 +2518,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "The retention curve runs through the figures and leaves 64% at the waterline.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p080.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Follow the art direction. Split artwork, lighting and type into separate layers.
 
 Trace the five points and the smooth cyan curve precisely. Open close to the first rise and keep the camera paced with a bright leading point. Feed a see-through gradient in beneath the line as it travels. Each fine guide extends downward when the line touches it. As the curve turns downward, roll the big digits through clipped vertical columns, slowing into 64% at the lowest point. Use the moving area as a true occlusion matte over the lower digits. The tail sweeps up to the right as the camera eases out wide. Viewers still watching stays steady and sharp. Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
@@ -2450,6 +2531,7 @@ Trace the five points and the smooth cyan curve precisely. Open close to the fir
       story: "Blue text and three app icons bounce into place over a soft, shifting background.",
       seconds: 5,
       needsReference: false,
+      image: "/animation-library/p081.webp",
       text: `Make a playable five-second kinetic typography ad for a video editing app. Build it in native animation code on a 16:9 canvas at 30 fps, 150 frames. The only text on screen is “Cut the pauses” and then “Keep the rhythm.” The second line keeps its full stop. If the Keep-the-Rhythm-Blue source kit is attached, work on a copy. Keep its artwork, type, motion and stereo cue. If not, build it from these directions. No AI video generation and no paid services.
 
 LOOK
@@ -2474,6 +2556,7 @@ For smooth motion, use five temporal samples over a short shutter. Sync a light 
       story: "A pink caret splits the sentence and leaves a trail of colour through its second half.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p082.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Build two editable text runs on a single baseline, with a separate glowing pink caret. Open with “An idea” in the centre. The caret blinks, leans into its move, then pushes the first phrase left as it travels right. Reveal “takes shape” right behind the moving edge, with the caret's light leaving a lilac-to-pink gradient in the letters. On a shorter stroke back, park it exactly between idea and takes. Ease the camera out as the line gets wider. Keep the glow localised so the letters stay sharp.
@@ -2486,6 +2569,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "Inside a glass capsule, the word move slides along on its own momentum.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p083.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Set “Made to” as one bold line and “move” as a separate flowing italic underneath. Open close as the top line travels a few pixels past centre and eases back. Use its returning baseline to pull a narrow strip of glass down. The italic word glides left through the strip's mask, and its momentum stretches only the trailing edge of the glass.
@@ -2500,6 +2584,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A rotating drafting line singles out the words right and angle.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p084.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Recreate the orange drawing board with hairline arcs, tick marks and a ray pivoting from the origin at lower-left. Open near that pivot. Follow the ray outward as it rotates briskly, revealing grid lines wherever it crosses them. Slow down at the headline. Reveal “Find the” on the horizontal guide, then let the intersections pull two tight ivory wipes around “right” and “angle.” on their own lines. Only those letters turn orange as each wipe passes over them. End perpendicular to the board. The fine rules stay stable with no shimmer. Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
@@ -2510,6 +2595,7 @@ Recreate the orange drawing board with hairline arcs, tick marks and a ray pivot
       story: "A cursor draws one precise selection around cut, and the sentence closes up around it.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p085.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Set “Every cut counts.” as editable deep-blue words with the kerning from the reference. Open on a loose gap between Every and counts. Ease outward as cut slides up through the baseline and the other two words close in around it. Curve the pointer in from below, stop at the upper left of cut and drag to its lower right. Grow a real dashed selection box out from that pinned corner, tinting only the letters inside it. The VPE name tag trails the pointer by two frames and settles beneath it. End on a clean selection that doesn't cover the full stop.
@@ -2522,6 +2608,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A solid cursor presses an amber dial and three sliders spring into sync.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p086.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Model a thick, bevelled orange puck, three recessed slots with sliding caps and a solid ivory pointer with a chamfered edge. Open in a skimming macro view. Swing the puck to face-on as the camera pulls out and Keep it and in sync slide apart to make space. Arc the pointer up from below, stopping its tip exactly on the lower-right rim. The puck tips back under the contact. The caps come together, then bounce back into the staggered positions shown as the pressure releases. Show a tight contact shadow that moves. End with the pointer touching the surface, never going through it.
@@ -2534,6 +2621,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A folded ribbon turns into the faro logo and draws out the wordmark next to it.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p087.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Trace the white folded logo as connected ribbon faces with real hinge axes and shaded undersides. Open on the bottom fold. Unroll upward, with each next fold already opening as the one before it slows. Use the last crease to reveal faro continuously from left to right, keeping the original letterforms. Arc the camera from a slight side angle round to square-on. The empty space beneath the name widens into a frosted capsule, revealing Start a draft. A soft diagonal band of light finishes crossing the blue background after the logo has stopped.
@@ -2546,6 +2634,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "Drifting landscape layers slide into alignment behind a single sharp line of text.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p088.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Split sky, distant ridge, water and foreground into soft landscape layers with clean edge extensions. Truck sideways so the grass moves past faster than the far slope. Bring two thin vertical guides in toward the centre, catching the two horizontal rules just above and below the horizon. When they meet, reveal the faint glass rectangle between them. Bring Somewhere between scenes into focus through its bottom mask, with scenes trailing by a subtle two frames. The camera eases to a stop as the lines line up. The landscape stays out of focus and the white text stays perfectly sharp.
@@ -2558,6 +2647,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A mint cursor types First draft and sweeps back to the first letter.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p089.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Build a thin rounded input outline, a real run of text and a slim mint insertion bar with directional light falloff. Open close on the left corner. Move along with the caret as it types First draft, with uneven gaps between keystrokes, a short pause at the space and a quicker last pair. The highlight follows it across the letters. When it jumps decisively back to the start, drift the lens left slightly slower than the caret. Stop just in front of the F and pulse once. The right end of the field stays offscreen, as framed.
@@ -2570,6 +2660,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A fast-moving counter ticks past its mark and settles exactly on 1,000.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p090.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Build a single moving strip of hundred increments, with the major ticks mechanically aligned to the centres of the numbers. The thin copper index and MILESTONE stay fixed. Open tight, with the strip already moving left. The hundreds whip by at first, then slow down through 900. Carry 1,000 just past the index, then pull it back with a short magnetic snap. Link size, contrast and focus continuously to distance from the centre so the numbers on either side soften without popping. Ease the camera out as First thousand rises a few pixels into focus. Land exactly on the long tick with the comma showing.
@@ -2584,6 +2675,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A streaming service intro opens into a scrolling carousel. The cursor stops on Apple Style and the preview fills the screen.",
       seconds: 7.5,
       needsReference: true,
+      image: "/animation-library/p091.webp",
       text: `10 / WIDGETS & POP-UPS
 
 VPEFLIX • From the loading screen to the movie
@@ -2624,6 +2716,7 @@ Render the 4K movie, then check the frame count, duration, audio and cursor cont
       story: "As the balance rolls into place, two contactless cards slide out of a wallet.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p092.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Build a matte wallet with two rounded cards in a real recessed pocket. Open tight on the contactless symbol of the mint card while a highlight runs across the arcs. Raise the wallet and ease the lens back. Slide the teal 1280 card up behind the mint 6432 card, pulling the front card along slightly before gravity settles it lower.
@@ -2638,6 +2731,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "Seven beats draw the weekly play count across a violet glass chart.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p093.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Build a see-through purple tile, a seven-point spline and a play counter using tabular figures. Open on the dot furthest left. Follow a glowing bead across the chart, slowing slightly over each peak and speeding up downhill. Pin each dot as it's reached and let its vertical rule trail toward the right day. The total rolls up in step with the bead's progress. At the final Sunday peak, land exactly on 84,216 and let the tiny waveform at the top echo the last two rises. Ease back to the whole tile with +12.4% easy to read. Keep the real peaks and dips. Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
@@ -2648,6 +2742,7 @@ Build a see-through purple tile, a seven-point spline and a play counter using t
       story: "A cursor chooses GPT 6.3 ASTRA. A checkmark lands and a violet-to-blue pulse runs around the edges of the prompt box.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p094.webp",
       text: `Make “Astra Model Picker” locally in a new Blender scene. A single continuous shot: 4s, 16:9, 30 fps. The attached still is the moment of selection, at frame 78. Match its exact wording, icons, ink-black glass, fine border and violet-to-blue lighting. Keep any edits I've made to the reference.
 
 Build the composer, pills, dropdown, row highlight, checkmark and cursor as separate bevelled layers. Keep the text editable. Keep the faint character grid behind the interface, with the camera nearly square to it.
@@ -2666,6 +2761,7 @@ Frames 94–120. Fade out the echoes, ease back and hold the selected state for 
       story: "An illuminated temperature dial turns and cold light rises up beneath 12°.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p095.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Model a rounded square of smoked glass, a recessed arc of fine ticks and a thin needle on a pivot. Open close on a row of ticks moving past. Pull back as the needle sweeps clockwise, slowing past its target and coming back a fraction. Roll the digits from 8 to 12 in separate masked columns, carrying over to the tens place at 10. Time a cool band of light rising through the silver numbers to the needle slowing down. Settle on Autumn and 12°, with the degree symbol pinned and the bottom rim bright but still detailed.
@@ -2678,6 +2774,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "Four kit tiles unfold around a shared seam, and each piece of gear settles in its own way.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p096.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Make four separate rounded panels with clipped ivory product layers, separate text and arrow buttons. Open close to the cross where the tiles meet. Unfold the left and right pairs from that seam with a short diagonal delay while the camera rises to overhead. Each item gets one restrained follow-through as it unfolds. The camera reels turn, the mic boom flexes, a reflection sweeps across the light grid and the tripod head settles. Slide the two-line names out from beneath their panel masks at the same time. Keep the gutters equal and the deliberate product crops as they are.
@@ -2690,6 +2787,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A stack of route photos fans out to show three ways home.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p097.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Make three thick white photo mounts with rounded corners, each with its own printed landscape. Open overhead on a single neatly aligned stack. Push the desert print upward as the valley and coast prints swing apart around different bottom corners. The coast print passes nearer the lens and throws a moving shadow onto the desert print. Tilt the camera gently back to level as the side prints settle at opposite angles. Use the space they open up to reveal “The scenic way home.” and draw the outline of Explore routes once around its label. Match the overlap order shown exactly.
@@ -2702,6 +2800,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "A glass selector slides along the toolbar and the scissors snip shut on Trim.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p098.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Model a black pill-shaped rail and a thick lavender lens with rounded bevels. Open from a low angle over the film icon. Flick the lens briskly toward audio, then let it spring back into the middle notch. Follow its first move and ease into a fixed overhead view before it comes back. As the lens passes over each still icon, it magnifies it slightly. When it lands in the centre, rotate the two halves of the scissors around their shared screw for one snip and reveal Trim underneath. The white glyphs stay readable through the glass and the grid doesn't move at all. Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
@@ -2712,6 +2811,7 @@ Model a black pill-shaped rail and a thick lavender lens with rounded bevels. Op
       story: "A glass switch glides through Auto and cools down the whole interface as it lands on Night.",
       seconds: 4,
       needsReference: true,
+      image: "/animation-library/p099.webp",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Build a frosted three-position track on a soft grey surface. Open with the clear thumb resting on Day. Pull it back a few pixels before it slides over to Auto. The horizon icon catches a quick band of warm light, then the thumb speeds into Night without pausing. Move the camera slightly right with the thumb and ease out wide as the lavender core lights up from the crescent. Squash the rim slightly when it arrives and let the shadow settle. All labels stay locked in place. End with Day and Auto dimmed and the moon perfectly sharp.
@@ -2724,6 +2824,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       story: "The road curves beneath a fixed marker as the next left turn comes into view.",
       seconds: 5,
       needsReference: true,
+      image: "/animation-library/p100.webp",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Build a shallow road in perspective inside a rounded matte. Open close behind the white navigation marker, keeping it fixed while the road slides along beneath. Follow the cyan spline through a gentle curve, banking only the road camera by a degree or two. Count down from 400 m in steps of ten metres.

@@ -105,6 +105,7 @@ function PromptRow({ prompt }: { prompt: AnimationPrompt }) {
   return (
     <li className="al-prompt">
       <div className="al-prompt-head">
+        <img className="al-prompt-thumb" src={prompt.image} alt="" loading="lazy" />
         <h4>
           <span className="al-prompt-num">{prompt.n}</span> {prompt.title}
         </h4>
@@ -124,7 +125,12 @@ function PromptRow({ prompt }: { prompt: AnimationPrompt }) {
           {expanded ? "Hide prompt" : "Read prompt"}
         </button>
       </div>
-      {expanded && <pre className="al-prompt-text">{prompt.text}</pre>}
+      {expanded && (
+        <>
+          <img className="al-prompt-full" src={prompt.image} alt={`Example frame: ${prompt.title}`} loading="lazy" />
+          <pre className="al-prompt-text">{prompt.text}</pre>
+        </>
+      )}
     </li>
   );
 }
