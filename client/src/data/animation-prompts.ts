@@ -522,6 +522,7 @@ Before you deliver, compare the last frame against my source. Check the page cor
       seconds: 6,
       needsReference: false,
       image: "/animation-library/p012.webp",
+      video: "/animation-library/v012.mp4",
       text: `Make “The Lost Expedition” as a finished 16:9 animation of 6 seconds, all in one continuous shot. A blue cord tightens across four photos from an expedition. The clue from January 1913 shows a single figure vanishing into the fog. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -561,6 +562,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p013.webp",
+      video: "/animation-library/v013.mp4",
       text: `Make “Weekend Log” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A journal opens on a weekend getaway. Taped photos bend, the rings catch the light and a single blueberry rolls into place. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -644,6 +646,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 6,
       needsReference: false,
       image: "/animation-library/p015.webp",
+      video: "/animation-library/v015.mp4",
       text: `Make “Desert Archive” as a finished 16:9 animation of 6 seconds, all in one continuous shot. A brass compass settles on a heading and unfolds a desert map. A red trail snakes toward the western gate. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -685,6 +688,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p016.webp",
+      video: "/animation-library/v016.mp4",
       text: `Make “Rainbow Trout” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A trout glides onto the page of a field guide. A skimming highlight runs along its pink stripe while the habitat drawings appear. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -808,6 +812,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p019.webp",
+      video: "/animation-library/v019.mp4",
       text: `Make “The Last Signal” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A satellite signal weaves through six photos mounted on frosted glass. A shadow crosses at the exact moment the astronaut loses contact. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1289,6 +1294,7 @@ Export 120 unbroken frames at native 3840 × 2160 and 30 fps, with natural motio
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p032.webp",
+      video: "/animation-library/v032.mp4",
       text: `Make “Alpine Rescue” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A rescue roster scrolls to Scout. A reflection on the helmet leads into a three-quarter portrait as the scout grabs her harness. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1332,6 +1338,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p033.webp",
+      video: "/animation-library/v033.mp4",
       text: `Make “Summit Club” as a finished 16:9 animation of 5 seconds, all in one continuous shot. The camera moves past a climber in the foreground to discover a tiny summit diorama. As the valley sharpens, a miniature hiker throws both arms up. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1371,6 +1378,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p034.webp",
+      video: "/animation-library/v034.mp4",
       text: `Make “Signal 88” as a finished 16:9 animation of 5 seconds, all in one continuous shot. An analogue tuner locks onto FM 88. Its warm picture comes on in curved glass and reaches the headphones on the other side of the desk. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1412,6 +1420,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 4,
       needsReference: false,
       image: "/animation-library/p035.webp",
+      video: "/animation-library/v035.mp4",
       text: `Make “The Last Rental” as a finished 16:9 animation of 4 seconds, all in one continuous shot. A grey rental van pulls into the last space. As the camera finds its spot, the final van turns electric yellow. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1453,6 +1462,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p036.webp",
+      video: "/animation-library/v036.mp4",
       text: `Make “Forest Arcade” as a finished 16:9 animation of 5 seconds, all in one continuous shot. Leaves part to uncover a forgotten arcade cabinet. A joystick springs back and wakes a tiny spaceship on the screen. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1496,6 +1506,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 4,
       needsReference: false,
       image: "/animation-library/p037.webp",
+      video: "/animation-library/v037.mp4",
       text: `Make “Pocket Racer” as a finished 16:9 animation of 4 seconds, all in one continuous shot. A blue handheld racing game springs to life. A tiny car takes a bend as the camera turns over a repair bench. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1537,6 +1548,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p038.webp",
+      video: "/animation-library/v038.mp4",
       text: `Make “Terminal 04” as a finished 16:9 animation of 5 seconds, all in one continuous shot. An empty office chair swivels out of the way to reveal a security camera feed. The monitor shows this exact same desk, waiting. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1578,6 +1590,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p039.webp",
+      video: "/animation-library/v039.mp4",
       text: `Make “The Surveyor” as a finished 16:9 animation of 5 seconds, all in one continuous shot. Gliding past a brass telescope reveals a tabletop explorer. Three tiny flags mark the route while the explorer lowers his binoculars. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1619,6 +1632,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p040.webp",
+      video: "/animation-library/v040.mp4",
       text: `Make “The Last Tape” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A record key clicks down and two spools start turning. A VU needle jumps as the camera rises above a desk covered in evidence. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1702,6 +1716,7 @@ Use a quiet stereo water wash panning left, a broad rush of air during the climb
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p042.webp",
+      video: "/animation-library/v042.mp4",
       text: `Make “Iceland After Dark” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A cyan line works its way around Iceland's fjords while a drifting patch of moonlight reveals the ice caps. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1743,6 +1758,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 4,
       needsReference: false,
       image: "/animation-library/p043.webp",
+      video: "/animation-library/v043.mp4",
       text: `Make “Signal Acquired” as a finished 16:9 animation of 4 seconds, all in one continuous shot. A surveillance camera sweeps across a harbour pier. Six amber brackets close in around a rooftop and confirm the signal. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1906,6 +1922,7 @@ Make sure the plane stays with the lower-right ring and all four route dots sit 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p047.webp",
+      video: "/animation-library/v047.mp4",
       text: `Make “New Zealand” as a finished 16:9 animation of 5 seconds, all in one continuous shot. A low camera skims over violet mountain ridges. As it climbs, the two islands of Aotearoa throw separate shadows onto white. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -1989,6 +2006,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 6,
       needsReference: false,
       image: "/animation-library/p049.webp",
+      video: "/animation-library/v049.mp4",
       text: `Make “Paris In Relief” as a finished 16:9 animation of 6 seconds, all in one continuous shot. A paper map unfolds into a miniature Paris. Bridges join over the river as the camera flies between the tower's legs. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -2032,6 +2050,7 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
       seconds: 5,
       needsReference: false,
       image: "/animation-library/p050.webp",
+      video: "/animation-library/v050.mp4",
       text: `Make “The Italian Peninsula” as a finished 16:9 animation of 5 seconds, all in one continuous shot. Italy rises in brushed gold out of a dark atlas. A low raking light travels from the Alps down to Sicily as the camera climbs. Hand over a working, locally rendered animation along with the editable project files.
 
 Setup
@@ -2111,6 +2130,7 @@ Render fine diagonal rain at three depths. Speed, brightness and streak length c
       seconds: 5,
       needsReference: true,
       image: "/animation-library/p052.webp",
+      video: "/animation-library/v052.mp4",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Put the chalkboard, orbit, walnut plaque, brass oval and portrait on separate pieces. Open close on the moon at lower left. Truck right and ease back as it travels along the chalk ellipse behind the solid frame. The far moons drift more slowly. As the moon comes out at the top, run one warm reflection along the bevel and pull focus to Eliza's eyes. The nameplate's two lines settle on that light cue. Her portrait stays still, the orbit stays unbroken and the handwritten notes stay fixed to the board.
@@ -2124,6 +2144,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p053.webp",
+      video: "/animation-library/v053.mp4",
       text: `Make “Greywater” in a new local Blender scene. One unbroken 4-second shot, 16:9, 30 fps. The last frame matches my attached still. Work on a 640 × 360 pixel-art grid with nearest-neighbour sampling. Keep the rain-darkened blues, the red FERRY neon and the cold light of the PHONE booth.
 
 Split the mountains, fog, ferry building, booth, wet pavement and foreground cables into depth layers. Fill in the scenery that is hidden. From frame 1, track gently right with Rudolph, with the nearby poles sliding past faster than the hills. Ease to a stop as he reaches the booth.
@@ -2141,6 +2162,7 @@ Make “5 AM.” amber. The operator blinks once, her tiny waveform pulses with 
       seconds: 5,
       needsReference: true,
       image: "/animation-library/p054.webp",
+      video: "/animation-library/v054.mp4",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Open just below the tips of the grass. A moving gust bends three staggered rows of blades from left to right. Rise through the gap and glide toward the nearest corner of the building as focus shifts to the sign. Rebuild the three bars and ORBIT CINEMA as separate amber tubes. The bars light up in quick succession, then the wordmark catches with one short voltage dip. Warm light spills across the ribbed siding. Slow the camera to a stop while the closest grass springs back and the distant clouds hardly move.
@@ -2168,6 +2190,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 5,
       needsReference: true,
       image: "/animation-library/p056.webp",
+      video: "/animation-library/v056.mp4",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Open with the glowing radio dial in focus and the listener's shoulder soft. Slide from the dial into the central aisle of the composition, letting the metal microphone pass close across the lens. Move a fine tuning needle past its mark and ease it back. When it locks, brighten the dial and run the reflection across the rim of the headphones. The listener leans in by a few millimetres as the clock hand ticks forward one notch. Pull focus to the headphones and settle beneath the circle of light. Desk and background stay calm.
@@ -2195,6 +2218,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 5,
       needsReference: true,
       image: "/animation-library/p058.webp",
+      video: "/animation-library/v058.mp4",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Put the projector, boy, calf and wall on separate pieces. Build matching shadow silhouettes driven by the same joint controls as the figures in front. Track gently right through the blue beam as the boy shifts his weight onto his planted hand and lowers his head. The calf raises its trunk in a delayed curl that travels from base to tip. The enlarged shadows almost meet before the real silhouettes do. Add a small follow-through in one ear and a puff of dust inside the cone of light. Come to rest on the tiny blue gap between them. Pin both pairs of feet and the boy's fingers. Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
@@ -2206,6 +2230,7 @@ Put the projector, boy, calf and wall on separate pieces. Build matching shadow 
       seconds: 5,
       needsReference: true,
       image: "/animation-library/p059.webp",
+      video: "/animation-library/v059.mp4",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Retain the painted textures. Split the image into depth layers and fill in the edges hidden behind them.
 
 Build the plaster wall, three shallow wooden frames and the reflections on their glass. Put the dried flowers, coat and finely matted braid on separate pieces. Open just behind the flowers, then slide right and a little forward over her shoulder. Pull focus from the ship to the ice photo at lower right as her head tilts a few degrees toward it.
@@ -2671,6 +2696,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p086.webp",
+      video: "/animation-library/v086.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Model a thick, bevelled orange puck, three recessed slots with sliding caps and a solid ivory pointer with a chamfered edge. Open in a skimming macro view. Swing the puck to face-on as the camera pulls out and Keep it and in sync slide apart to make space. Arc the pointer up from below, stopping its tip exactly on the lower-right rim. The puck tips back under the contact. The caps come together, then bounce back into the staggered positions shown as the pressure releases. Show a tight contact shadow that moves. End with the pointer touching the surface, never going through it.
