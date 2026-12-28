@@ -2569,6 +2569,7 @@ For smooth motion, use five temporal samples over a short shutter. Sync a light 
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p082.webp",
+      video: "/animation-library/v082.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Build two editable text runs on a single baseline, with a separate glowing pink caret. Open with “An idea” in the centre. The caret blinks, leans into its move, then pushes the first phrase left as it travels right. Reveal “takes shape” right behind the moving edge, with the caret's light leaving a lilac-to-pink gradient in the letters. On a shorter stroke back, park it exactly between idea and takes. Ease the camera out as the line gets wider. Keep the glow localised so the letters stay sharp.
@@ -2582,6 +2583,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p083.webp",
+      video: "/animation-library/v083.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Set “Made to” as one bold line and “move” as a separate flowing italic underneath. Open close as the top line travels a few pixels past centre and eases back. Use its returning baseline to pull a narrow strip of glass down. The italic word glides left through the strip's mask, and its momentum stretches only the trailing edge of the glass.
@@ -2597,6 +2599,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p084.webp",
+      video: "/animation-library/v084.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Recreate the orange drawing board with hairline arcs, tick marks and a ray pivoting from the origin at lower-left. Open near that pivot. Follow the ray outward as it rotates briskly, revealing grid lines wherever it crosses them. Slow down at the headline. Reveal “Find the” on the horizontal guide, then let the intersections pull two tight ivory wipes around “right” and “angle.” on their own lines. Only those letters turn orange as each wipe passes over them. End perpendicular to the board. The fine rules stay stable with no shimmer. Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
@@ -2608,6 +2611,7 @@ Recreate the orange drawing board with hairline arcs, tick marks and a ray pivot
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p085.webp",
+      video: "/animation-library/v085.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Set “Every cut counts.” as editable deep-blue words with the kerning from the reference. Open on a loose gap between Every and counts. Ease outward as cut slides up through the baseline and the other two words close in around it. Curve the pointer in from below, stop at the upper left of cut and drag to its lower right. Grow a real dashed selection box out from that pinned corner, tinting only the letters inside it. The VPE name tag trails the pointer by two frames and settles beneath it. End on a clean selection that doesn't cover the full stop.
@@ -2634,6 +2638,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p087.webp",
+      video: "/animation-library/v087.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Trace the white folded logo as connected ribbon faces with real hinge axes and shaded undersides. Open on the bottom fold. Unroll upward, with each next fold already opening as the one before it slows. Use the last crease to reveal faro continuously from left to right, keeping the original letterforms. Arc the camera from a slight side angle round to square-on. The empty space beneath the name widens into a frosted capsule, revealing Start a draft. A soft diagonal band of light finishes crossing the blue background after the logo has stopped.
@@ -2647,6 +2652,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 5,
       needsReference: true,
       image: "/animation-library/p088.webp",
+      video: "/animation-library/v088.mp4",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Split sky, distant ridge, water and foreground into soft landscape layers with clean edge extensions. Truck sideways so the grass moves past faster than the far slope. Bring two thin vertical guides in toward the centre, catching the two horizontal rules just above and below the horizon. When they meet, reveal the faint glass rectangle between them. Bring Somewhere between scenes into focus through its bottom mask, with scenes trailing by a subtle two frames. The camera eases to a stop as the lines line up. The landscape stays out of focus and the white text stays perfectly sharp.
@@ -2660,6 +2666,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p089.webp",
+      video: "/animation-library/v089.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Build a thin rounded input outline, a real run of text and a slim mint insertion bar with directional light falloff. Open close on the left corner. Move along with the caret as it types First draft, with uneven gaps between keystrokes, a short pause at the space and a quicker last pair. The highlight follows it across the letters. When it jumps decisively back to the start, drift the lens left slightly slower than the caret. Stop just in front of the F and pulse once. The right end of the field stays offscreen, as framed.
@@ -2673,6 +2680,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p090.webp",
+      video: "/animation-library/v090.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Reproduce the reference letterforms, spacing and colours in editable text.
 
 Build a single moving strip of hundred increments, with the major ticks mechanically aligned to the centres of the numbers. The thin copper index and MILESTONE stay fixed. Open tight, with the strip already moving left. The hundreds whip by at first, then slow down through 900. Carry 1,000 just past the index, then pull it back with a short magnetic snap. Link size, contrast and focus continuously to distance from the centre so the numbers on either side soften without popping. Ease the camera out as First thousand rises a few pixels into focus. Land exactly on the long tick with the comma showing.
@@ -2730,6 +2738,7 @@ Render the 4K movie, then check the frame count, duration, audio and cursor cont
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p092.webp",
+      video: "/animation-library/v092.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Build a matte wallet with two rounded cards in a real recessed pocket. Open tight on the contactless symbol of the mint card while a highlight runs across the arcs. Raise the wallet and ease the lens back. Slide the teal 1280 card up behind the mint 6432 card, pulling the front card along slightly before gravity settles it lower.
@@ -2745,6 +2754,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 5,
       needsReference: true,
       image: "/animation-library/p093.webp",
+      video: "/animation-library/v093.mp4",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Build a see-through purple tile, a seven-point spline and a play counter using tabular figures. Open on the dot furthest left. Follow a glowing bead across the chart, slowing slightly over each peak and speeding up downhill. Pin each dot as it's reached and let its vertical rule trail toward the right day. The total rolls up in step with the bead's progress. At the final Sunday peak, land exactly on 84,216 and let the tiny waveform at the top echo the last two rises. Ease back to the whole tile with +12.4% easy to read. Keep the real peaks and dips. Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
@@ -2756,6 +2766,7 @@ Build a see-through purple tile, a seven-point spline and a play counter using t
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p094.webp",
+      video: "/animation-library/v094.mp4",
       text: `Make “Astra Model Picker” locally in a new Blender scene. A single continuous shot: 4s, 16:9, 30 fps. The attached still is the moment of selection, at frame 78. Match its exact wording, icons, ink-black glass, fine border and violet-to-blue lighting. Keep any edits I've made to the reference.
 
 Build the composer, pills, dropdown, row highlight, checkmark and cursor as separate bevelled layers. Keep the text editable. Keep the faint character grid behind the interface, with the camera nearly square to it.
@@ -2775,6 +2786,7 @@ Frames 94–120. Fade out the echoes, ease back and hold the selected state for 
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p095.webp",
+      video: "/animation-library/v095.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Model a rounded square of smoked glass, a recessed arc of fine ticks and a thin needle on a pivot. Open close on a row of ticks moving past. Pull back as the needle sweeps clockwise, slowing past its target and coming back a fraction. Roll the digits from 8 to 12 in separate masked columns, carrying over to the tens place at 10. Time a cool band of light rising through the silver numbers to the needle slowing down. Settle on Autumn and 12°, with the degree symbol pinned and the bottom rim bright but still detailed.
@@ -2801,6 +2813,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p097.webp",
+      video: "/animation-library/v097.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Make three thick white photo mounts with rounded corners, each with its own printed landscape. Open overhead on a single neatly aligned stack. Push the desert print upward as the valley and coast prints swing apart around different bottom corners. The coast print passes nearer the lens and throws a moving shadow onto the desert print. Tilt the camera gently back to level as the side prints settle at opposite angles. Use the space they open up to reveal “The scenic way home.” and draw the outline of Explore routes once around its label. Match the overlap order shown exactly.
@@ -2814,6 +2827,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p098.webp",
+      video: "/animation-library/v098.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Model a black pill-shaped rail and a thick lavender lens with rounded bevels. Open from a low angle over the film icon. Flick the lens briskly toward audio, then let it spring back into the middle notch. Follow its first move and ease into a fixed overhead view before it comes back. As the lens passes over each still icon, it magnifies it slightly. When it lands in the centre, rotate the two halves of the scissors around their shared screw for one snip and reveal Trim underneath. The white glyphs stay readable through the glass and the grid doesn't move at all. Let the actions overlap, all with smooth easing. End on the reference composition and keep it still for 12 frames. Before the 4K render, send a 720p preview and a .blend with everything packed. If Blender isn't available, give me a bpy script I can run. No AI-generated video.`,
@@ -2825,6 +2839,7 @@ Model a black pill-shaped rail and a thick lavender lens with rounded bevels. Op
       seconds: 4,
       needsReference: true,
       image: "/animation-library/p099.webp",
+      video: "/animation-library/v099.mp4",
       text: `Bring this attachment to life in a new Blender scene. 4s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Build a frosted three-position track on a soft grey surface. Open with the clear thumb resting on Day. Pull it back a few pixels before it slides over to Auto. The horizon icon catches a quick band of warm light, then the thumb speeds into Night without pausing. Move the camera slightly right with the thumb and ease out wide as the lavender core lights up from the crescent. Squash the rim slightly when it arrives and let the shadow settle. All labels stay locked in place. End with Day and Auto dimmed and the moon perfectly sharp.
@@ -2838,6 +2853,7 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
       seconds: 5,
       needsReference: true,
       image: "/animation-library/p100.webp",
+      video: "/animation-library/v100.mp4",
       text: `Bring this attachment to life in a new Blender scene. 5s, 16:9, 30 fps. Put the widget on its own editable layers over a clean background plate.
 
 Build a shallow road in perspective inside a rounded matte. Open close behind the white navigation marker, keeping it fixed while the road slides along beneath. Follow the cyan spline through a gentle curve, banking only the road camera by a degree or two. Count down from 400 m in steps of ten metres.
