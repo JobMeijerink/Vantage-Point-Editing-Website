@@ -497,8 +497,9 @@ export default function AnimationLibrary() {
                 )}
               </div>
               <p className="al-preview-note">
-                These are previews, not Blender renders. They show the style and the idea of the movement. If you spot a
-                glitch, let me know.
+                {current?.blender
+                  ? "This preview was made in Blender. If you spot a glitch, let me know."
+                  : "These are previews, not Blender renders. They show the style and the idea of the movement. If you spot a glitch, let me know."}
               </p>
 
               <div className="al-modal-body">

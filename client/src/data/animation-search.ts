@@ -8,7 +8,7 @@ import { ANIMATION_STYLES } from "./animation-library";
 import { ANIMATION_PROMPTS, type AnimationPrompt } from "./animation-prompts";
 
 const KEYWORDS: Record<number, string> = {
-  1: "bank banking money finance history economy coins currency loan credit gold old paper collage origin invention business wealth",
+  1: "film editing editor video cut splice cinema movie reel strip scissors tape history origin invention old paper collage desk ticket",
   2: "biography person portrait life story pilot plane aviation woman dates timeline history hero founder profile famous born died",
   3: "line chart graph price prices cost compare comparison difference ticket train travel fare cheap expensive months year data statistics trend drop rise rising increase decrease versus inflation bitcoin stocks value years",
   4: "news newspaper headline article press highlight marker quote stock market finance crisis breaking announcement",

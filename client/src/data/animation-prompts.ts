@@ -16,6 +16,8 @@ export interface AnimationPrompt {
   image: string;
   /** Finished animation, silent. Prompts without one show the still image. */
   video?: string;
+  /** True when the preview is a real Blender render instead of a moved still. */
+  blender?: boolean;
   text: string;
 }
 
@@ -23,43 +25,56 @@ export const ANIMATION_PROMPTS: Record<string, AnimationPrompt[]> = {
   "vox-documentary": [
     {
       n: 1,
-      title: "The Birth of Banking",
-      story: "Coins roll in as a bank print drops onto graph paper, and hand-lettered labels tell the story.",
+      title: "How Editing Began",
+      story: "A film strip races past, scissors cut it in two and a strip of tape joins the shots again.",
       seconds: 6,
       needsReference: false,
       image: "/animation-library/p001.webp",
       video: "/animation-library/v001.mp4",
-      text: `Make an overhead documentary animation, six seconds long, titled “The Birth of Banking.” Render it locally. Hand over a playable film, a stereo effects track as a separate file and an editable project. Build it in a new scene so the project I have open is left untouched.
+      blender: true,
+      text: `Make an overhead documentary animation, six seconds long, titled “How Editing Began.” Build and render it locally in Blender. Hand over a playable film, a stereo effects track as a separate file and the editable project. Work in a new scene so the project I have open stays untouched.
 
-If I attach a style frame, treat its composition, paper texture, print, lettering and proportions as the end shot. If I attach a ready-made Blender project, start from the scene and camera already in it. If I attach neither, design the still from the visual brief that follows and get my approval on it before you animate. If I've already signed off on the artwork, skip straight to production.
+If I attach a style frame, treat its composition, materials, lettering and proportions as the end shot. If I attach nothing, build the still from the visual brief below and show it to me for approval before you animate.
 
 VISUAL BRIEF
 
-The frame is filled with warm ivory grid paper. Along the left edge, a dark fountain pen lies at a diagonal. In the centre, place a sepia architectural engraving of a six-column bank, set in a scuffed mount with dog-eared corners. The mount takes up roughly half the frame width. On the left, a halftone portrait pokes out. On the right, a worn bank statement sits at an angle, tucked partly beneath the print. Four antique gold coins pick up a wide reflection from a window. Give it the texture of ink soaked into paper, with small, soft contact shadows. The light source is upper left. Contrast should be strong enough that it still reads as a thumbnail.
+We look straight down on an old film editor's desk. A deep blue cutting mat with pale grid lines, ruler numbers and fine knife scratches fills the frame. A strip of film runs across the middle from edge to edge. It has real sprocket holes, a glossy surface and small amber edge print. The left half shows a small car crossing a mountain valley in warm sepia. The right half shows a striped lighthouse at night in cool grey, with its beam turning a little further in every frame. The two shots meet left of centre, under one short vertical piece of orange-yellow splicing tape with zigzag ends.
 
-Along the top, letter exactly “THE BIRTH OF” in expressive black brush script, underlined twice. Next to it, set “BANKING” in black on a yellow paper strip that sits slightly askew. Under the print, add a second yellow strip that reads exactly “DEPOSITS • LOANS • CREDIT”. Keep that spelling and punctuation as written. Ledger details should stay decorative and in the background.
+A large steel film reel lies on the strip at the right. It has five openings that show the wound film, a brass ring at the hub and a brushed finish. A cutting log in blue handwriting sticks out from the top right corner. A red “ADMIT ONE” cinema ticket and torn kraft paper sit at the lower left.
+
+At the top, letter exactly “HOW EDITING” in rough white paint marker with two underlines. Next to it, place “BEGAN” in black on an orange-yellow tape strip that sits slightly askew. At the bottom, add a longer strip that reads exactly “CUT • SPLICE • REPEAT”. Keep that spelling and punctuation.
+
+Light it like late afternoon. Warm sun from the upper left throws the soft diagonal shadow of a window frame over everything, with cooler light filling the shadows. Use one accent colour only: the orange-yellow of the tape.
 
 PRODUCTION
 
-See whether a local Blender connection is available and render a small test still. If the connector isn't there, look for a local Blender executable that works. If neither works, fall back to a local WebGL or native 3D renderer with textured meshes, a perspective camera and cast shadows. If no local renderer works at all, tell me what's blocking you. Do not start any paid, hosted or generative video job.
+Check whether a local Blender connection is available and render a small test still first. If there is no connection, look for a Blender installation you can run in the background. If neither works, tell me what is blocking you. Do not start any paid, hosted or generative video job.
 
-Put the paper, pen, photos, statement, bank mount, yellow strips and each coin on its own piece. Rebuild any paper and print that is hidden and gets uncovered when objects move. Apply the supplied artwork as textures on the matching pieces. The coins need real thickness, reeded edges and bevels. The mounting board stays stiff, while the loose end of each strip curls as it comes to rest. Reveal the lettering with a separate ink mask for each stroke. Shoot with one continuous overhead camera that has a slight rotation easing out to level.
+Draw the film frames, mat, papers and lettering yourself as textures. Do not copy existing film stills. Model the reel, scissors, film strip, tape pieces and papers as separate objects with real thickness. Build the film as two strips that meet exactly at the cut, so they can come apart. Put the words in the surface of the tape, so they bend along with it. Metal parts, film and paper keep their shape. Only the tape curls, and the loose film ends lift slightly.
+
+Use one continuous overhead camera with a 50 mm lens. It starts turned by about seven degrees and slowly comes level.
 
 TIMING AT 30 FPS
 
-Frames 1–33. Open close in over the desk. Two scraps of paper slide in from opposite sides. The mounted bank print drops into the centre, rotates a little, catches once on the pile and comes to rest. The camera pulls back along with it.
+Frames 1–36. Open close above the strip while it races past from left to right like film in a projector. A countdown leader flashes by first, then the lighthouse frames. It slows down with motion blur and stops with the join in view.
 
-Frames 34–79. Slip the statement in beneath the right edge. Write “THE BIRTH OF” from left to right, then place “BANKING” as the final word completes. Draw the two underline strokes in opposite directions.
+Frames 26–60. The reel slides in from the right, lands on the film, wobbles briefly and keeps turning slowly. The papers slide in from the corners. The camera pulls back.
 
-Frames 69–105. Stagger the four coins so they land at frames 69, 78, 90 and 101. Give each a different spin and tilt. Every contact produces a short bounce followed by a wobble that dies away. Shadows must stay on the surfaces they belong to.
+Frames 45–85. Write “HOW EDITING” letter by letter. Drop the “BEGAN” tape beside it and let its curved ends flatten. Draw the two underlines.
 
-Frames 86–141. Bring the lower strip curling up from below, flatten it, and write the three terms rhythmically. The whole headline stays visible as the final term comes in.
+Frames 68–99. Scissors come in from below with open blades while the camera moves closer. They close exactly on the join between the two shots, and the cut is finished at frame 97.
 
-Frames 142–180. The camera comes to rest on the approved overhead composition. Keep at least the final 20 frames static for editing.
+Frames 97–120. The ends lift and the two halves move apart, so the mat shows between them. The scissors leave at the lower left. The halves slide back together.
+
+Frames 115–132. The splicing tape drops onto the join, bends over the edges of the film and presses flat.
+
+Frames 126–160. The lower strip lands and unrolls to the right. Write its three words with an even rhythm while the camera pulls back to the full composition.
+
+Frames 161–180. Hold the finished frame completely still for editing.
 
 EXPORT AND CHECK
 
-Render 180 frames at 3840 × 2160 and 30 fps. Keep all of the original texture detail. Deliver a clean H.264 MP4, a synced six-second 48 kHz stereo WAV of paper, ink and coin sounds, and the project with textures packed in. Review the compressed video at the entrance, the first contact, the title reveal, the coin bounces and the final hold. Fix any cut-off lettering, duplicated objects, exposed cutouts, sliding shadows or flicker before you hand it over. Be honest about any limitations.`,
+Render 180 frames at 3840 × 2160 and 30 fps with motion blur. Deliver a clean H.264 MP4, a synced six-second 48 kHz stereo WAV with film rattle, metal, marker, scissors and tape sounds, and the project with its textures packed in. Look at the finished video at the opening, the moment the reel lands, the cut, the splice and the final hold. Fix cut-off letters, objects that pass through each other, sliding shadows and flicker before you hand it over. Be honest about any limitations.`,
     },
     {
       n: 2,
