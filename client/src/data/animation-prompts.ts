@@ -2163,39 +2163,58 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
   "2d-storytelling": [
     {
       n: 51,
-      title: "Signal in the Rain",
-      story: "A neon projection blinks and brings her finger down. A pulse of light crosses the rain toward a solitary figure.",
-      seconds: 4,
-      needsReference: true,
+      title: "Almost Home",
+      story: "A small fox carries his lantern through a snowy forest, until the cottage windows light up one after another.",
+      seconds: 5,
+      needsReference: false,
       image: "/animation-library/p051.webp",
       video: "/animation-library/v051.mp4",
-      text: `Turn my uploaded neon illustration into a four-second 2D scene in a single shot, titled “Signal in the Rain”. The huge projected woman notices the small man standing on the wet walkway. She blinks, lowers her index finger and sends a short pulse of light through the rain. He doesn't move. Keep the gap between them. No cars, no dialogue and no captions.
+      blender: true,
+      text: `Make a five-second illustrated story titled “Almost Home.” A small fox carries a lantern through a snowy forest at night, until the windows of a cottage light up one after another. It should look like layered cut paper, not like a 3D film. Build and render it locally in Blender as one continuous shot. Hand over a playable film and the editable project. Work in a new scene so the project I have open stays untouched.
 
-The supplied image is the actual source artwork. If it's missing, ask me to attach it. Keep faces, anatomy, clothing, colour palette, outlines and the printed halftone texture consistent. This is a local multiplane 2D animation. Build editable, timed layers in native code, using Core Graphics on a Mac or an equally high-quality vector and bitmap compositor. Final encoding can be done in Blender's video sequencer. No AI video, outside paid services or regenerating the frame. Leave my original files untouched. Study the full-resolution artwork before drawing any masks. For this pilot, the reference is 5504 × 3072. Fit every path and pivot to the real drawing. In the matching artwork, measured from the top left, the near eye is at about (2100, 900), the two index-finger pivots are at (2944, 1924) and (3192, 1914), and the tip is near (3476, 1914). If I supply the native project, use it. For any other artwork, re-trace the matching shapes. Check every moving edge at full resolution.
+If I attach a style frame, treat its composition, materials, lettering and proportions as the end shot. If I attach nothing, build the still from the visual brief below and show it to me for approval before you animate.
 
-Build the depth before animating the gesture
+VISUAL BRIEF
 
-• Trace the woman, the front strand of hair, her forearm and hand, the man, the walkway, the overhead trusses, the front gantry and the railings as separate pieces. The face stays rigid; use the wrist and the roots of the hair as registration points. Extend the city behind every edge that gets uncovered, matching the shapes, colours, grain and windows. Get rid of any duplicate silhouettes.
+We see a flat, side-on winter landscape in cut paper with a fine paper grain. The night sky fades from deep blue at the top to a soft pink line above the hills. A large cream moon hangs above the cottage, with a gentle glow around it and small stars in the sky.
 
-• Use a single camera for every layer. The woman sits at the reference distance of 1.0. Put the sky at 3.9, the three groups of towers at 2.67, 1.89 and 1.34, the rear supports at 1.44 and 1.14, the hair at 0.943, her hand at 0.826 and the front gantry at 0.817. Sideways movement scales with the inverse of distance. As the camera pulls back, the fingertip passes across the towers, the far skyline drifts slowly and the nearby railing sweeps past fastest. Check the perspective at the start, at the widest point and at the end.
+A little fox walks on a path of pale snow. He has an orange coat, a cream chest and tail tip, dark legs and a teal scarf. From his mouth hangs a small lantern that throws warm light on the snow and the nearest trees. Behind him stand three rows of blue pines with snow on their branches. The farther away they are, the paler and bluer they get. A few dark, bare trunks stand very close to the camera.
 
-• Project the railing posts along a line that recedes into depth and join the top beam between its moving supports. The neon stays fixed to its beam. Foreground elements cover the skyline naturally. Look for holes behind the posts, sliding feet, doubled outlines and hair coming loose.
+At the right, on a low hill, stands a wooden cottage with a thick layer of snow on the roof, three windows, a door and a chimney. At the upper left, letter exactly “Almost home.” in a warm cream italic serif. Keep the full stop.
 
-Camera and timing at 30 fps
+The palette is blue, lilac and cream. Orange belongs only to the fox, the lantern and the windows.
 
-• Open mid-movement, with both her eye and his face in view. Frame roughly 68 percent of the artwork's width, centred near (2980, 1595), with a roll of about 2.5 degrees counterclockwise. Ease out to a wide shot that shows the wet walkway. His shoes stay planted on the wet deck. Keep this camera path through the whole depth pass. Level the frame as it widens.
+PRODUCTION
 
-• At frames 19 and 23, the pink overhead light dips for a moment. Use local light spill, never flashes across the whole frame.
+Check whether a local Blender connection is available and render a small test still first. If there is no connection, look for a Blender installation you can run in the background. If neither works, tell me what is blocking you. Do not start any paid, hosted or generative video job.
 
-• Frames 30–41. Animate a single coordinated blink. By frame 34, the near upper eyelash has closed along the natural curve of the eye. The far lashes follow with a smaller movement. Hold for a moment, then open smoothly. Keep the brow, the dots on the cheek and the shape of the eye. The catchlight comes back.
+Build every shape as a flat cut-out with its own even colour and no shading from lights. Place the shapes at real distances from the camera, so the layers slide past each other at different speeds when it moves. Blur the trunks closest to the lens a little.
 
-• Frames 38–72. As the camera eases out wide, lower the pointing finger from a slightly raised starting pose. Rotate it around two joints, with smooth weighting on each transition and the fingertip following a fraction behind. The thumb, palm and other fingers stay fixed relative to the forearm. Uncover the extended skyline behind the moving finger. Keep the print on the skin and the rim light. Check for seams through the whole move.
+Build the fox as a paper puppet from separate rigid pieces: body, head, ears, tail, scarf, lantern and four legs with knees. No piece may bend or melt. Each paw stays exactly where it lands until it lifts again. The lantern swings from its handle and follows the steps a moment later. Make the light with soft, transparent glow shapes.
 
-• Frame 70. At the lowest point of the gesture, a small, hot pink-white glint flares at the fingertip with a thin horizontal reflection. The pink neon responds, and light catches his coat and the wet ground. The finger bounces back slightly and settles. The gap between the two figures stays visible.
+TIMING AT 30 FPS
 
-• Up to frame 120, ease back in toward her eye line and fingertip. End with a quiet hold on the characters while the camera and the weather keep moving.
+Frames 1–90. Open while the fox is already walking to the right. The camera follows at the same speed. Dark trunks sweep past in the foreground, and the hills behind hardly move.
 
-Render fine diagonal rain at three depths. Speed, brightness and streak length change with distance. Animate faint ripples in the puddles, distant pinpoint lights and a few soft bands of projected light moving across the hair. Keep the darker empty space around the man. Add an original stereo mix of rain, a faint distant electrical hum, two short relay clicks and a restrained resonant tone timed to the glint. Leave room for a voice-over. For review, deliver a 1920 × 1080 motion test with sound and a 3840 × 2160 still at the light cue. Once approved, render straight from the source at 3840 × 2160, 30 fps, 120 frames. Export a MOV with 48 kHz stereo audio, a silent H.264 MP4, a separate WAV and the editable project files. Open the results again, check that the timing is continuous, and examine the eye, finger, skyline and bridge edges at the tightest framing.`,
+Frames 64–130. The camera moves on ahead of the fox and pulls back a little, until the cottage and the moon are in view.
+
+Frames 90–106. The fox slows down and stops. His lantern keeps swinging softly.
+
+Frames 100–118. The windows light up one after another: right, attic, left. Each one flickers briefly and then glows steadily. Warm light falls on the snow in front of the door.
+
+Frames 104–120. The fox lifts his head and looks at the house. His tail moves once or twice and he blinks.
+
+Frames 112–132. “Almost home.” fades in. Soft smoke starts to rise from the chimney.
+
+Frames 132–150. Hold the composition. Only the snow and the smoke keep moving.
+
+Snow falls gently from the first frame to the last, in three depths.
+
+EXPORT AND CHECK
+
+Render 150 frames at 3840 × 2160 and 30 fps with motion blur. Deliver a clean H.264 MP4 and the project with its textures packed in. Look at the finished video at the opening, in the middle of a step, when a trunk crosses the fox, when the windows light up and during the final hold. Fix paws that slide over the snow, gaps between the pieces of the puppet, trunks that hide the fox for too long, words that touch the treetops and snowflakes that pop in or out before you hand it over. Be honest about any limitations.
+
+To use this for another subject, keep the paper layers, the walking puppet and the light that comes on at the end. Choose your own character, the place it crosses and the moment it arrives.`,
     },
     {
       n: 52,
@@ -2329,63 +2348,62 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
   "premium-saas": [
     {
       n: 61,
-      title: "Zenith",
-      story: "Tiles flip over in a wave. A cursor tries two options, then clicks the Z and sends it through a full turn.",
-      seconds: 3.5,
-      needsReference: true,
+      title: "Best Month Yet",
+      story: "One click on a switch, and the numbers, line, ring and bars of a whole dashboard come to life.",
+      seconds: 5,
+      needsReference: false,
       image: "/animation-library/p061.webp",
       video: "/animation-library/v061.mp4",
-      text: `PREMIUM SAAS / ZENITH Hover, click and flip 360°
+      blender: true,
+      text: `Make a five-second product animation titled “Best Month Yet.” One click on a switch brings a whole business dashboard to life. Build and render it locally in Blender as one continuous shot. Hand over a playable film and the editable project. Work in a new scene so the project I have open stays untouched.
 
-Make a single continuous 3.5-second 3D product shot, 16:9 at 30 fps, frames 1–105. A wave of flipping tiles turns into an interactive launcher. The hand tries two options before choosing Z. The click sends the Z through one full end-over-end flip and releases a bright amber pulse. The final pose matches the attached Zenith reference.
+If I attach a style frame, treat its composition, materials, lettering and proportions as the end shot. If I attach nothing, build the still from the visual brief below and show it to me for approval before you animate.
 
-WORK LOCALLY
+VISUAL BRIEF
 
-Look for local Blender or an available Blender MCP connection. Start a new scene and leave any open work untouched. If the Zenith project is attached, work on a copy of that scene and its animation. If not, build editable geometry and keyframes following the directions below. If Blender can't run here, provide a standalone Blender Python script and explain how to run it. No generative video and no paid rendering. The reference is for art direction only. Every bit of geometry, light and motion must be rendered from the scene.
+A clean dashboard window floats above a deep green background. It is a real object: a pale mint plate with thick rounded corners, on which six white cards lie like tiles with soft shadows. We look at it almost straight from the front, with a slight tilt that shows the thickness.
 
-DESIGN THE HERO FRAME
+At the top it says “Overview” on the left and “March” in a small pill on the right. The cards contain:
+Revenue: “$48,260”, a small mint pill with “+18%”, and a thick green line that climbs to the upper right above a soft green area
+Monthly goal: “82%”, “of $59,000” and a green ring that is filled to 82 percent
+New customers: “312”, “this week” and seven rounded bars from Monday to Sunday, with Saturday the highest and darkest
+Auto invoices: a switch that is on, with “Sends itself” below the name
+Paid on time: “26 of 26” with a full bar
+Next payout: “$12,400” and “Friday”
 
-Frame 86 matches the reference. The middle keycap hovers above a grid of near-black tiles with soft bevels. Fit five columns and three rows, with the outer tiles cropped. Leave thin channels between the tiles, roughly 1.3 percent of the frame width. Graduated amber light glows up through the channels. Put the two brightest pools just behind the keycap's upper-left and lower-right corners, fading into deep espresso toward the frame edges. Use subtle soft rays and warm reflections on the bevelled rims.
+A dark label above the end of the line says “Best month yet”. Use a friendly geometric sans serif in near-black green. Emerald green is the only accent colour. Do not use a real brand or logo.
 
-Make a slightly warm ivory keycap about a fifth of the frame width, with rounded corners, a copper-tinted side wall and a capital Z that is truly recessed. The recess has a rounded lip, vertical walls and a satin taupe floor. Use a clean, geometric Z with heavy horizontal strokes. Keep broad flat areas between the bevels. Check for shading seams before you animate.
+PRODUCTION
 
-Build a solid, hand-shaped interface pointer with a long raised index finger, three rounded curled fingers, a thumb and a short cuff. Give it a pearl enamel front and back, a thin metallic trim and a dark titanium core. The fingertips stay distinct while it spins. In the end, the fingertip sits visually over the upper-right edge of the widget and doesn't cover the letter. The hand is about 14 percent of the frame across. Light with a large softbox above left, a strip light, a softer fill on the right and a warm bounce from behind.
+Check whether a local Blender connection is available and render a small test still first. If there is no connection, look for a Blender installation you can run in the background. If neither works, tell me what is blocking you. Do not start any paid, hosted or generative video job.
 
-Only once the icons recede, fade in small, light monospaced labels along the top. Put “Project:” above “ZENITH” on the left, “Services:” above “DESIGN” in the centre and “Field:” above “DIGITAL” on the right. At bottom centre, set “A new era of digital clarity” above “and innovation.” Add small four-part marks in both lower corners. Use precise vector lettering and keep every label clear of the action.
+Model every part as a solid object with real thickness: cards, switch, bars, ring, line and pointer. Use soft satin plastic and one large softbox from the upper left. All text is sharp and lies just above the surface of its card, so it never sinks in. All numbers must be right and must match each other.
 
-BUILD THE LAUNCHER
+Let the numbers count up in whole, believable steps. Revenue starts at $31,840, so the goal starts at 54 percent. The line, the ring and the bars grow along their own shape and are never stretched. Use a 48 mm camera with a shallow depth of field at the start and everything sharp at the end.
 
-Every tile gets a dark satin back, a thin copper seam and its own horizontal pivot through the middle. Mount a shallow, bevelled metal symbol on each face. Use the following rows, left to right.
+TIMING AT 30 FPS
 
-Play · Cloud · Layers · Calendar · Grid
+Frames 1–40. Open low and close above the switch, while the cards drop into place one by one and settle with a small bounce. The revenue line is only partly drawn.
 
-Search · Analytics · Recessed Z · Mail · Chat
+Frames 16–46. A dark pointer with a white rim glides in and stops at the switch.
 
-Plus · Spark · Waveform · Lightning · Menu
+Frames 48–60. The pointer presses. The knob slides to the right and the switch turns green at frame 52. Two thin green rings spread out from it.
 
-The symbols stay quieter than the cursor. Use real thickness, contact shadows and broad reflections. The recessed Z stays on the middle key for the whole shot. Keep the small project labels hidden during the opening interaction.
+Frames 54–80. A wave runs through the dashboard. Each card lifts briefly and lands again, the closest ones first.
 
-MOTION AT 30 FPS
+Frames 58–104. All numbers count up together while the line, the ring, the bars and the progress bar fill. The camera rises and pulls back at the same time.
 
-Frames 1–20. Open mid-movement with the camera pitched at 28 degrees and turned 22 degrees to the side. Flip each tile 180 degrees from back to front, moving diagonally from top left to bottom right. Neighbouring tiles start roughly two frames apart. The first flip begins four frames before the cut. Each face lands in ten frames, overshoots by four degrees and then settles. Pull back a little and ease the camera toward a level view.
+Frames 98–126. “+18%” pops up first, followed by “Best month yet” above the end of the line.
 
-Frames 7–38. As the last tiles finish turning, sweep the hand in from the lower right. Spin it one full turn around its local vertical axis using continuous Euler rotation. Slow it into a clear pointing pose. Point the fingertip at Lightning on 21 and at Mail on 30. Raise each hovered tile and tilt it toward the finger. Turn its dark face orange and catch the raised icon in warm light. The tile sinks back as soon as the finger moves away. The pointer moves in one smooth arc.
+Frames 104–134. The camera eases to a stop in front of the complete dashboard.
 
-Frames 36–50. The hand curves to the left. The Z tilts up on 43, the tiles beside it move apart slightly and the camera levels. Touch just inside the upper-right rim on 47 and push the fingertip and key down together until 50. Squash the key to 93.5 percent of its final scale. The orange channels dim at the lowest point. The contact stays precise and the Z stays readable.
+Frames 138–150. Hold the finished frame completely still for editing.
 
-Frames 51–70. Let the key spring toward the lens. At 60, it reaches 114.5 percent of final scale, tilted back 32 degrees, turned 31 degrees to the side and rolled 10 degrees clockwise. The hand recoils up and to the right, leaving a small gap past the turning key. Ease it back to the rim by frame 76. Send one amber pulse from behind the Z outward through the seams. The neighbouring tiles tilt away and spread out by nine percent. When the pulse reaches each icon, shrink it and pull it smoothly back into its tile. The grid itself stays visible.
+EXPORT AND CHECK
 
-Animate the whole centre keycap as a rigid child of the lifting widget. After the click, rotate only this child around its local horizontal X axis on a continuous Euler curve. Use these angles, in degrees, relative to the parent's tilt.
+Render 150 frames at 3840 × 2160 and 30 fps with motion blur. Deliver a clean H.264 MP4 and the project with its textures packed in. Look at the finished video when the cards land, at the click, halfway through the counting, when the label appears and during the final hold. Fix numbers that don’t add up, text that disappears into a card, bars that stretch, a pointer that covers the switch and cards that pass through each other before you hand it over. Be honest about any limitations.
 
-Frame 51 → 0°, 54 → −16°, 57 → −79°, 60 → −176°, 63 → −271°, 66 → −337°, 70 → −360°. Ease in and out of a single turn with no pause halfway. The copper rim and dark satin back catch the light. Stay at −360° until the end. Make sure the turning edges clear the fingertip. Keep the opening grid flips and the cursor spin separate from this rotation.
-
-Frames 65–105. The Z rebounds through 97.8 percent scale at 71 and 100.7 percent at 82. It settles at 86, tilted back 26 degrees, turned 22 degrees to the side and rolled six degrees clockwise. Ease the surrounding panels back and let the typography come in. Hold the reference pose with a gentle float through to 105. Keep motion blur restrained, and keep the text, the contact and the final silhouette sharp.
-
-SOUND AND REVIEW
-
-Create an original 48 kHz stereo cue with a short travelling flutter over the flips, a whoosh of air on the spin and three light rising notes on the hovers. Add a fingertip tick at 47, a firmer mechanical click at 50, and a soft low pop beneath a rising glass tone on release. Add two soft swishes as the rim turns edge-on around frames 56 and 62, then a quiet landing tone as the Z comes back face up. Leave room for narration.
-
-To start, render only a 1344 × 756 motion test with sound. Check that the fingertip moves before the hover reaction, both tiles go back to rest, the click is clear, and no icon just pops out of existence. Deliver a playable review movie, an editable Blender file with portable lettering and a separate WAV. Stop and get my explicit approval of the motion before any full-resolution export. Once approved, render all 105 frames at 3840 × 2160 from the scene. Confirm the frame count, duration and audio sync.`,
+To use this for another subject, keep the click, the wave and the counting. Replace the cards with your own product and use believable data from your own field.`,
     },
     {
       n: 62,
@@ -2513,45 +2531,60 @@ Open close on the black quantity control, set to zero. Press the plus end in, an
   "luxury-business": [
     {
       n: 71,
-      title: "Three Moves Ahead",
-      story: "As light sweeps across five pairs of square glasses, seven quick turns solve the glowing cube.",
-      seconds: 4,
-      needsReference: true,
+      title: "Time Is the Asset",
+      story: "Golden gears turn close up, the camera pulls back, and the finished watch shows ten past ten beside the headline.",
+      seconds: 5,
+      needsReference: false,
       image: "/animation-library/p071.webp",
       video: "/animation-library/v071.mp4",
-      text: `THREE MOVES AHEAD / 08 / V3 / ILLUSTRATED STORYTELLING
+      blender: true,
+      text: `Make a five-second luxury brand film titled “Time Is the Asset.” It opens among the golden gears of a watch and pulls back until the finished watch shows ten past ten beside the headline. Build and render it locally in Blender as one continuous shot. Hand over a playable film and the editable project. Work in a new scene so the project I have open stays untouched.
 
-Make a playable four-second animation, 16:9 at 30 fps. Use my attached blue illustration of five anonymous figures with centre-parted hair, square glasses and a glowing puzzle cube. The people, poses, blue rim light and graphic style all stay the same. The text reads exactly “Think three” on the first line and “moves ahead.” on the second. Solve the puzzle with seven linked turns grouped into three rhythmic phrases.
+If I attach a style frame, treat its composition, materials, lettering and proportions as the end shot. If I attach nothing, build the still from the visual brief below and show it to me for approval before you animate.
 
-Build it locally. If I've attached the Three Moves V3 source kit, work on a copy and use its artwork, portrait and hoodie layers, 3D puzzle code and motion curves. Otherwise, study my image and build a layered composition in native code with a real 3D puzzle. Export with local Blender or a connected Blender tool if one is available. Leave existing projects untouched. No generative video or paid services. If rendering tools aren't available, give me runnable source and tell me what still needs rendering.
+VISUAL BRIEF
 
-ART DIRECTION
+We look down on black marble with a few thin golden veins. On the left lies a heavy watch with a polished black case, a thin gold line on the bezel, a ribbed gold crown and a black leather strap with gold stitching. There is no brand name anywhere.
 
-Work in sRGB. Keep the source's deepest blue shadows, cornflower midtones and nearly white cyan edge highlights. The faces stay featureless and graphic, with square, silver-rimmed lenses. Keep the lead figure's dark navy hoodie, folded collar and two dangling drawstrings. The cords lag a couple of frames behind the body, then settle. Trace the lead silhouette, both hands and the four figures behind on separate layers. Fill in hidden areas so the old puzzle and cut edges never show during movement. Soften the pair furthest away. Keep the original neon outline on each hand. Light the jaw and fingers briefly each time a layer locks. Sweep a thin reflection across the glasses in staggered pairs. Everything else in the frame stays calm.
+The dial is open, so we can see the movement: brushed gold gears with fine teeth, a balance wheel with a blue spring, black bridges with a polished edge, red rubies in gold settings and blue screws, all on a dark plate with a pattern of small circles. A black ring around it carries twelve raised gold markers, doubled at twelve, three, six and nine. Two gold hands with an ivory centre stand at ten past ten. A thin blue second hand points at thirty-five seconds.
 
-PUZZLE
+On the right, letter exactly “TIME IS” and “THE ASSET” on two lines in classic Roman capitals. The letters are solid, brushed gold and stand on the marble. Below them, put “Spend it like gold.” in a small ivory italic serif.
 
-Use a 3 × 3 × 3 puzzle with rigid cubies and dark navy seams. The coloured panels get small rounded corners, a soft glow in the centre and a thin rim. Every sticker stays attached to its own piece. Project each piece in perspective with correct depth sorting. Show the top and two sides. Finish with ice white on top, cobalt on the viewer's left and coral on the right. Use a right-handed lattice with coordinates of −1, 0 and +1 on each axis. Solved colours: +X coral, −X orange, +Y blue, −Y green, +Z white and −Z yellow. Create the scramble by applying the list below backwards, with every angle negated. Each move turns every piece currently in the given slice around the matching positive axis.
+Light it like an expensive product photo: mostly dark, with long, narrow softboxes that draw bright lines along the metal. Gold is the main colour. Red and blue appear only in the tiny details.
 
-PLAYBACK Frames −1 to 12 Y=0 +90°
-Frames 12 to 21 Z=+1 −90°
-Frames 21 to 32 X=+1 +90°
-Frames 32 to 46 Y=+1 −90°
-Frames 46 to 54 Z=0 +90°
-Frames 54 to 65 X=0 −90°
-Frames 65 to 80 Z=+1 +90°
+PRODUCTION
 
-Start the export at frame 1, already in motion. Speed up through the middle of each turn. Hit each boundary at exactly 90° and begin the next move straight away. The wrists and the overall roll of the puzzle carry momentum through the catches. Use a short shutter for controlled motion blur. After the last turn, let the grip settle.
+Check whether a local Blender connection is available and render a small test still first. If there is no connection, look for a Blender installation you can run in the background. If neither works, tell me what is blocking you. Do not start any paid, hosted or generative video job.
 
-CAMERA AND TYPE
+Model the movement with real geometry. Give every gear a number of teeth, let the teeth mesh and calculate each speed from that number, so neighbouring gears turn in opposite directions and never pass through each other. The hour hand moves exactly twelve times slower than the minute hand. All metal is rigid.
 
-Open tight on the moving cube and fingers. Pull back over the first 50 frames while the figures rise into a symmetrical group, the furthest pair first. Both wrists stay connected to the bottom edge. From frames 37 to 84, ease the group to the right and fade the far-left figure into dark blue to make room for the text.
+Use brushed gold for the wheels, polished gold for edges and markers, and black lacquer for the case. Use a 60 mm macro look with a very shallow depth of field at the start and a sharp picture at the end.
 
-Align both lines roughly 7% in from the left edge. Set “Think three” in white Helvetica Neue Medium and “moves ahead.” slightly larger in pale cyan Baskerville Italic. “Think” starts at frame 43, “three” at 50, “moves” at 56 and “ahead” at 64. Each word rises a short way out of soft focus, with its letters following about 0.7 frames apart. Ease through a tiny overshoot onto a crisp baseline. Bring in the full stop at frame 74 and land it with the final lock at 80. Sweep one fine highlight across the italic line. The title stays steady through frame 120 while the camera pushes in gently.
+TIMING AT 30 FPS
 
-REVIEW AND DELIVERY
+Frames 1–40. Open very close above the largest gear while everything is already turning. The camera glides past a ruby and over the teeth.
 
-Send a silent 1440 × 810 preview. Check all 120 frames, the slice order, the hand silhouettes and the exact text. Wait for approval before making a silent 3840 × 2160 H.264 master and the editable project with every asset included.`,
+Frames 34–70. The camera rises. The balance wheel, the bridges and the blue screws come into view.
+
+Frames 52–76. The black dial ring comes down past the camera and lands around the movement.
+
+Frames 72–106. The twelve gold markers drop into place clockwise, two frames apart, starting at twelve.
+
+Frames 40–122. The hands sweep round and slow down until they stand exactly at ten past ten.
+
+Frames 58–134. The camera keeps pulling back until the watch and the space beside it are in the frame.
+
+Frames 102–139. As soon as there is room for them, “TIME IS”, “THE ASSET” and the small line rise out of the marble one after another. A narrow band of light passes over the gold.
+
+Frames 104–138. The gears and the balance wheel gently come to rest.
+
+Frames 140–150. Hold the finished frame completely still for editing.
+
+EXPORT AND CHECK
+
+Render 150 frames at 3840 × 2160 and 30 fps with motion blur. Deliver a clean H.264 MP4 and the project with its textures packed in. Look at the finished video at the opening, when the dial ring passes the camera, when the markers land, when the hands stop and during the final hold. Fix gears that pass through each other, a wrong time on the dial, hands that get lost against the gold, burnt-out highlights and a headline that runs out of the frame before you hand it over. Be honest about any limitations.
+
+To use this for another subject, keep the macro opening, the long pull back and the solid headline. Replace the watch with the object that stands for your business and write your own line of up to four words.`,
     },
     {
       n: 72,
@@ -2683,29 +2716,56 @@ Trace the five points and the smooth cyan curve precisely. Open close to the fir
   "kinetic-text": [
     {
       n: 81,
-      title: "Keep the Rhythm",
-      story: "Blue text and three app icons bounce into place over a soft, shifting background.",
-      seconds: 5,
+      title: "Say Less, Mean More",
+      story: "Heavy letters slam down, shrink to one small line and make room for the words that matter.",
+      seconds: 4,
       needsReference: false,
       image: "/animation-library/p081.webp",
       video: "/animation-library/v081.mp4",
-      text: `Make a playable five-second kinetic typography ad for a video editing app. Build it in native animation code on a 16:9 canvas at 30 fps, 150 frames. The only text on screen is “Cut the pauses” and then “Keep the rhythm.” The second line keeps its full stop. If the Keep-the-Rhythm-Blue source kit is attached, work on a copy. Keep its artwork, type, motion and stereo cue. If not, build it from these directions. No AI video generation and no paid services.
+      blender: true,
+      text: `Make a four-second kinetic typography film titled “Say Less, Mean More.” The size of the words tells the story: “Say less” shrinks, “Mean more” fills the frame. Build and render it locally in Blender as one continuous shot. Hand over a playable film and the editable project. Work in a new scene so the project I have open stays untouched.
 
-LOOK
+If I attach a style frame, treat its composition, materials, lettering and proportions as the end shot. If I attach nothing, build the still from the visual brief below and show it to me for approval before you animate.
 
-Use the Mac system display font through NSFont.systemFont, or a similar modern sans serif if that's not available. Render real, tightly spaced glyphs with optical kerning. Use near-navy #071D40 on a glowing, almost white centre. Give “pauses” and “rhythm.” a vertical gradient from azure to cobalt. Along the top and bottom, animate wide, out-of-focus blue ribbons with a thin pearly highlight drifting along each fold. The text area stays calm. Draw dimensional rounded app icons with thin white edge reflections, see-through light-blue undersides and soft directional shadows. Create custom vector symbols for pause, scissors, waveform, sparkles and play. Use layers and continuous easing so every action flows into the next.
+VISUAL BRIEF
 
-MOTION AT 30 FPS, COUNTING FROM ZERO
+The film has two posters. The first is bright orange-red with the words “SAY” and “LESS.” in huge cream letters, as wide as the frame.
 
-0–34. Open partway through the reveal of “Cut”. Re-centre as “the” and a frosted horizontal capsule spring into place. Place the word “pauses” inside the capsule, beside a glossy blue pause icon. Stagger the glyphs by roughly one frame each, rising through a brief soft blur into sharp focus. The letters overshoot slightly and settle. Steer a navy cursor with a white outline toward the control.
+The second poster is warm black. At the upper left stands “SAY LESS.” as one small cream line. Below it is “MEAN” in medium-sized cream letters. At the bottom, “MORE.” takes up the full width in orange-red. All lines start at the same left edge.
 
-35–64. Click. Squash the capsule briefly and send out a fine blue ripple. Slide the pause tile left to right and flip it edge-on into a scissors symbol. Slide “pauses” to the left beneath it. Pull the line into the middle and let the scissors carry on into the next shot.
+Use one very heavy, wide sans serif in capitals. Keep both full stops. The letters are solid, about as thick as a finger, with straight sides and slightly softened edges. They lie on rough paper and throw a hard shadow to the lower right.
 
-65–91. Show two rounded audio clips with waveform bars that animate individually, blue on glass and white on blue. Leave a dotted gap between them. The scissors rise on a thin playhead. Pull the two clips together with a soft, low impact at frame 78. As the clips collapse into it, flip the scissors tile into a pulsing audio icon.
+Use only three colours: orange-red, cream and warm black.
 
-92–149. Raise the audio icon above the centred title. Fan out two smaller pearl-white icons behind it, sparkles on the left and play on the right. Stagger “Keep the rhythm.” onto a single line. Pass one small bounce from the r through to the m, then let a soft specular highlight skim across the blue letters. Land the full stop with a musical accent. Give viewers about a second to read the final layout.
+PRODUCTION
 
-For smooth motion, use five temporal samples over a short shutter. Sync a light switch click, soft air, a bass tap and rising glass tones to the action. Mix down to stereo at 48 kHz. Send a 1280 × 720 review movie with sound. Check all 150 frames and the spelling. Wait for my approval before rendering the native 3840 × 2160 version.`,
+Check whether a local Blender connection is available and render a small test still first. If there is no connection, look for a Blender installation you can run in the background. If neither works, tell me what is blocking you. Do not start any paid, hosted or generative video job.
+
+Make every letter a separate solid object, spaced exactly like the real typeface. Letters may move, turn and change size as a whole, but never bend or stretch in one direction. Light the scene with one hard sun from the upper left and a little soft fill.
+
+Point a 50 mm camera straight down at the poster. Give it a short, small knock each time a letter lands. The lines stay straight. Time every landing to a beat of 150 beats per minute, so the film can go under music.
+
+TIMING AT 30 FPS
+
+Frames 1–12. Open while the letters of “SAY” fall towards the paper from close to the lens. They land hard, four frames apart, with one tiny bounce.
+
+Frames 15–36. “LESS.” lands below it, letter by letter, three frames apart. The full stop lands last.
+
+Frames 36–44. Hold for a moment, so everyone can read it.
+
+Frames 44–66. The full stop opens into a black circle that covers the whole poster. At the same time, all the letters shrink and fly to one small line at the upper left.
+
+Frames 58–86. The letters of “MEAN” flip up from below the frame, one after another.
+
+Frames 74–110. The letters of “MORE.” grow out of nothing, turn upright and settle across the full width with a slight overshoot.
+
+Frames 112–120. Hold the finished frame completely still for editing.
+
+EXPORT AND CHECK
+
+Render 120 frames at 3840 × 2160 and 30 fps with motion blur. Deliver a clean H.264 MP4 and the project with its textures packed in. Look at the finished video at the first landing, when both words can be read, halfway through the black circle, when “MORE.” reaches full size and during the final hold. Fix uneven letter spacing, letters that overlap or get cut off, a circle that leaves a corner uncovered and a camera shake that gets in the way of reading before you hand it over. Be honest about any limitations.
+
+To use this for another subject, replace the two sentences with your own contrast in at most four words per poster. Let the size of the words show what they mean.`,
     },
     {
       n: 82,
@@ -2837,45 +2897,63 @@ Let the actions overlap, all with smooth easing. End on the reference compositio
   "widgets-popups": [
     {
       n: 91,
-      title: "VPEFLIX",
-      story: "A streaming service intro opens into a scrolling carousel. The cursor stops on Apple Style and the preview fills the screen.",
-      seconds: 7.5,
-      needsReference: true,
+      title: "Ready to Go",
+      story: "A suitcase lands in a yellow studio, and a boarding pass, weather, packing list and taxi pop out of it.",
+      seconds: 5,
+      needsReference: false,
       image: "/animation-library/p091.webp",
       video: "/animation-library/v091.mp4",
-      text: `10 / WIDGETS & POP-UPS
+      blender: true,
+      text: `Make a five-second animation titled “Ready to Go.” A blue suitcase lands in a yellow studio, and everything a traveller needs pops out of it as floating widgets. Build and render it locally in Blender as one continuous shot. Hand over a playable film and the editable project. Work in a new scene so the project I have open stays untouched.
 
-VPEFLIX • From the loading screen to the movie
+If I attach a style frame, treat its composition, materials, lettering and proportions as the end shot. If I attach nothing, build the still from the visual brief below and show it to me for approval before you animate.
 
-Render a 7.5-second UHD animation to use as a creator's intro. The streaming service is fictional and is called VPEFLIX. The name is the joke. Handle everything else like the launch film for a premium product. Do it as one flowing shot where every camera move has a reason. Design for 16:9 at 3840 × 2160, with 450 interface frames at 60 fps and a 48 kHz stereo mix. Work locally. No AI video, cloud rendering or paid generation.
+VISUAL BRIEF
 
-If the VPEFLIX source kit is attached, unpack a working copy, read README.txt and use its renderer, footage, assets and timing as your starting point. On macOS, run its local build where supported. If you need a different implementation, use native drawing or a WebGL renderer with a deterministic frame clock. Keep the artwork, text, pointer and projected panels separate. Use the footage supplied. For a custom version, swap in three landscape clips and two supporting stills. Ask me for any missing clips rather than making up replacements.
+A cobalt blue hard-shell suitcase stands in the middle of a seamless, sunny yellow studio. It has vertical ribs, four small wheels, a black handle on two metal rods and three round stickers: a sun, a mountain and waves.
 
-OPENING / 0.00–1.53 seconds
+Around it float five thick widgets with rounded corners, all turned slightly towards the suitcase:
+Upper left, a white boarding pass with two round notches, a dotted tear line and a bar code. It says “AMS” and “LIS” with a small red plane between them, “Amsterdam” and “Lisbon” above, and “Boards 09:40”, “Gate B12” and “Seat 14A” below.
+Lower left, a white card called “Packing list” with “Passport”, “Camera” and “Charger”, each with a green tick.
+Upper right, a blue weather card with “24°” and “Lisbon”, and a round sun behind a soft white cloud that stands out from the card.
+Lower right, a white card called “Your taxi” with “Outside” in green, and a small yellow car that has almost reached a house at the end of a red line.
+Above the suitcase, a dark pill with a green tick and “Ready to go”.
 
-On near-black navy, reveal the seven letters of VPEFLIX across the centre. Use extra-bold sans-serif capitals with tight tracking. Stagger the letters left to right, about three frames apart. They start almost edge-on, offset up and down alternately. Unfold them onto a shared baseline as the wide letter spacing tightens. The letters settle once, and the final X catches a thin moving reflection. End with VPE in pearl white and FLIX in glacial blue fading to cobalt. The word takes up just over half the width. A thin light races along a loading bar underneath. Hold the word long enough to read, then move the camera through a soft focus shift into the home screen.
+Use a friendly geometric sans serif. Keep the light soft and sunny, with gentle shadows on the floor. Do not use real brands.
 
-HOME / 1.23–2.10 seconds
+PRODUCTION
 
-Put the same wordmark in the upper left. Centre a dark glass capsule containing Home, Movies, Series and My List. Add a thin search icon and a small V avatar on the right. For both the hero and the Animation card, use the same title-free shot of the centre-parted character with square glasses in a navy hoodie holding a glowing cube. Put the film on the right of the hero, with a dark falloff under the text. On the left, set VPEFLIX ORIGINAL, then PARADOX, a compact metadata line, and a white Play now button with a round plus beside it.
+Check whether a local Blender connection is available and render a small test still first. If there is no connection, look for a Blender installation you can run in the background. If neither works, tell me what is blocking you. Do not start any paid, hosted or generative video job.
 
-Under Explore Collections, raise five 16:9 tiles up from the bottom edge. Rotate each one in from an oblique starting angle, starting four frames apart. Play the hero footage inside Animation. Use the book and key for Fantasy, the purple phone for Apple Style, the boat for Travel and the bank for History. Bring the pointer in before the final tile has settled. CAMERA AND SCROLL / 1.90–4.70 seconds
+Model everything as solid toys: suitcase, wheels, cards, plane, car, sun and cloud. The materials are smooth plastic with soft highlights. All text lies just above its card and stays readable.
 
-At frame 114, start a smooth 70-frame camera push toward Animation. Follow the pointer along a shallow arc. The hero and navigation fall back into soft focus as the selected tile grows from a sixth of the screen width to more than half. Move the heading toward the top centre. Show a small animated equaliser, a round Play button and the secondary title Paradox.
+The suitcase is rigid. Show its weight with the fall, two small hops and a short wobble, without squashing it. The widgets start hidden inside the suitcase and spring to their place along a small arc. Nothing may simply appear in the air. Use a 55 mm camera that starts slightly to the right and ends straight in front.
 
-Begin the first scroll-wheel move around frame 181. Slide the row left over about 42 frames and land on Fantasy / Oracle. Shift the lighting from cobalt to amber as the key rises. Give the eye time to take in the image before the next move starts. The second scroll gesture starts at frame 252 and lasts 26 frames. Keep its snappier feel. Land on Apple Style / Focus Mode. The ambient light turns violet. Both moves overshoot by 5% and recover once, gently. The cursor makes short, natural arcs while the tiles slide beneath it. GLASS DETAIL / 4.70–5.50 seconds
+TIMING AT 30 FPS
 
-Track toward the right end of the Apple Style card. It grows to roughly three quarters of the frame width. Move the heading and indicators out of the way. The featured card stays in focus and its neighbours angle away. Project the artwork, text and controls together onto each separate surface. Keep a visible gap between the rounded shapes. Use a corner radius of about 6.5% of the tile width, a thin tinted bevel, an inset reflection and a fine bright lip. Sweep a single specular highlight around the lower-right corner. On hover, the translucent Play circle expands and turns white with a dark triangle. At frame 330, the cursor presses the button and the panel dips slightly in response.
+Frames 1–27. Open while the suitcase is already falling and turning. It lands at frame 9, hops twice and settles.
 
-PAYOFF / 5.50–7.50 seconds
+Frames 26–48. The handle shoots up.
 
-Keep the exact same phone clip playing through the click. Ease the card into a full-screen rectangle by frame 374. Gradually remove the corner rounding, perspective, cursor, rim and card text. The image stays continuous. The purple phone rises as waves spread out behind it and the clock blossoms into a glass widget. “Time to Work” appears, followed by “On” and the confirmation check. Add a minimal player bar with a moving progress line, a pause icon, Focus Mode and time remaining. End on the finished widget.
+Frames 24–85. The widgets spring out of the suitcase one after another: boarding pass, weather, packing list and taxi, about nine frames apart. Each one overshoots a little and then floats.
 
-FINISH
+Frames 38–84. The plane moves between the two cities. The sun comes out from behind the cloud.
 
-Use a short shutter, with more temporal samples during the scroll moves. Keep the 30 fps source footage as is inside the 60 fps interface. Lettering stays sharp in the holds. Score the wordmark with a rising glass chord, pan the entrance taps across the row, give the first swipe a longer breath, and sync a soft click and the phone's own confirmation chime. Leave headroom for narration.
+Frames 58–101. The taxi drives along its line while the time counts down from “4 min” to “1 min” and changes to “Outside”.
 
-Render the 4K movie, then check the frame count, duration, audio and cursor contact. Check the glass edges in motion, make sure the first zoom is slower than the second swipe, and confirm that the film that opens is the purple phone. Deliver the finished movie and the editable files.`,
+Frames 70–106. The three items on the packing list are ticked off, ten frames apart.
+
+Frames 104–138. The suitcase makes one happy little jump, and “Ready to go” pops up above it.
+
+Frames 1–126. The camera slowly moves to the front and eases to a stop.
+
+Frames 140–150. Hold the finished frame completely still for editing.
+
+EXPORT AND CHECK
+
+Render 150 frames at 3840 × 2160 and 30 fps with motion blur. Deliver a clean H.264 MP4 and the project with its textures packed in. Look at the finished video at the landing, when the first widget comes out, when the list is ticked off, at the last jump and during the final hold. Fix widgets that get cut off by the frame, text that sinks into a card, a plane that covers a city, wheels below the floor and widgets that hit each other before you hand it over. Be honest about any limitations.
+
+To use this for another subject, keep the landing, the springy widgets and the final pill. Replace the suitcase with your own object and use the widgets for what your viewer needs to know about it.`,
     },
     {
       n: 92,
