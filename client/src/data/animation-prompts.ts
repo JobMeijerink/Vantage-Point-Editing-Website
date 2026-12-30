@@ -494,41 +494,63 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
   "diagram-explainer": [
     {
       n: 11,
-      title: "Anatomy Notebook",
-      story: "Under an anatomical plate, a well-used notebook flips open and the research question types itself onto the page.",
-      seconds: 6,
-      needsReference: true,
+      title: "Inside a Lens",
+      story: "A camera lens comes apart in the air and light travels through every part, until the picture lands upside down on the sensor.",
+      seconds: 5,
+      needsReference: false,
       image: "/animation-library/p011.webp",
       video: "/animation-library/v011.mp4",
-      text: `Turn my attached archival anatomy artwork into a single continuous six-second 3D documentary shot. The hero is the open notebook at the bottom of the image. The illustration, eraser, paper texture, typography and notebook all have to come from the artwork I supplied.
+      blender: true,
+      text: `Make a five-second diagram animation titled “Inside a Lens.” A camera lens comes apart in the air above an old technical drawing, and light travels through it to the sensor. Build and render it locally in Blender as one continuous shot. Hand over a playable film and the editable project. Work in a new scene so the project I have open stays untouched.
 
-The final hold must keep the image's original composition. Render locally only. No generative video models and no spending of cloud credits.
+If I attach a style frame, treat its composition, materials, lettering and proportions as the end shot. If I attach nothing, build the still from the visual brief below and show it to me for approval before you animate.
 
-Find out whether you can drive a local Blender instance. If you can, work in a new scene and don't touch my existing project. If I included a packed Blender scene, use that first. If not, take the highest-resolution version of the artwork and build the shot described below. If there's no live connection, try the local Blender executable, and after that a native local 3D renderer that supports deformable meshes and shadows. If local rendering isn't possible, tell me what's blocking it. If the source is missing, ask me for the artwork before you begin. Building the shot
+VISUAL BRIEF
 
-• Recreate the overhead view with a perspective camera. Plan everything backwards from the end frame. Project the artwork onto the desk so that every printed detail lines up by the end. Give the eraser and the mounted cell drawing only enough depth for a hint of parallax.
+The background is a sheet of warm, aged drawing paper with a faint grid, thin compass circles and a few pale coffee rings. Above it floats a black camera lens, pulled apart along one horizontal line. From left to right we see the front ring with a white engraved text and an orange line, the front glass in its black holder, the aperture with overlapping blades, the ribbed focus ring with distance numbers, the rear glass, the mount with a metal ring, and a sensor on a small green circuit board.
 
-• For the whole shot, the open base of the notebook stays locked over the figure's pelvis. Keep the diagram's original lower edge behind the book. Do not rebuild the hidden part of the body.
+On the paper, at the far left, stands a striped lighthouse drawn in ink. At the far right the same lighthouse is drawn upside down inside a square. The sensor shows that upside-down picture in colour. Orange rays leave the top of the lighthouse and blue rays leave its foot. They pass through every part, cross each other and land on opposite sides of the sensor.
 
-• Follow the angle of the binding as it is. Model three double-sided paper leaves, each animated on its own. Print the existing anatomy, cell, kidney, notes and hand studies onto the in-between sheets. The final page turn has to reveal exactly the hand-study spread from the source. The print must stay stuck to each page surface while it curls.
+At the top left, letter exactly “INSIDE A LENS” in a dark classic serif, with “Five parts, one sharp picture” in italics below it. Add five numbered labels, alternating below and above the parts:
+1 Front glass, gathers the light
+2 Aperture, decides how much gets in
+3 Focus ring, moves the glass
+4 Rear glass, bends it to one point
+5 Sensor, records it upside down
 
-• The corner rises first. The bend travels from the outer edge toward the binding, with the bottom corner trailing a little. Page length must not change through the bend. Every page throws a soft-edged, moving shadow onto the paper beneath. Don't let the sheets touch each other. Let each one spring back slightly when it lands.
+Light it with soft warm daylight from the upper left, so every part throws a gentle shadow on the paper. The metal needs clear highlights. Use orange as the accent colour and blue only for the second set of rays.
 
-• Light comes from the upper left. Use warm paper, slight light transmission, fine grain and natural motion blur. Every illustration stays fully printed. No sketch-style reveals, animated brushstrokes, new labels, extra blue marks, glow or made-up text.
+PRODUCTION
 
-Timing at 30 fps
+Check whether a local Blender connection is available and render a small test still first. If there is no connection, look for a Blender installation you can run in the background. If neither works, tell me what is blocking you. Do not start any paid, hosted or generative video job.
 
-1–38 Open close on the notebook. Turn the first page from right to left. Begin the second turn at frame 19, while the first is still settling.
+Model every part as a separate solid object with real thickness, bevelled edges and a hollow inside. Make the glass real refracting glass with a faint coloured coating. Build the aperture from separate blades that turn together. Lay the drawing and the lettering on the paper surface as textures with alpha, each at a slightly different height so none of them flicker. Put each label exactly under or above its part as the camera sees it. All parts keep their shape. They only slide along the shared axis and turn around it.
 
-39–93 Turn the final page a little slower. Reveal the two hand studies. Pull back smoothly and level the camera gently.
+Draw the rays as thin tubes that follow believable paths: they bend at the glass, narrow at the aperture and meet at the sensor. Use a 50 mm camera that looks straight down on the drawing.
 
-94–143 Type out the existing three-line question in its original italic lettering. Reveal the source lettering in small, timed steps and keep the original highlights. Nothing else on the page moves.
+TIMING AT 30 FPS
 
-145–149 Add the original “+5” note next to “75 years” as a quiet last beat. 150–180 Complete the move into the original framing and give the editor a steady hold.
+Frames 1–22. Open close on the assembled lens while it points up at the camera. The glass catches the light and the aperture blades close partway.
 
-Deliverables Deliver a clean six-second 3840 × 2160 H.264 MP4, a version with sound, a separate 48 kHz stereo WAV and the editable scene with textures packed. Sync soft page turns, short paper contacts and quiet typing. No music and no narration.
+Frames 6–66. The lens tips over until it lies level above the drawing. The camera pulls back at the same time.
 
-Before you deliver, compare the last frame against my source. Check the page corners as they lift, the binding at the top of each arc, the contact shadows and the text reveal. Look for paper passing through paper, mirrored ink, stray mask edges or gaps showing under the notebook. Open the encoded clips again and confirm all 180 frames, the duration, the audio sync and the resolution.`,
+Frames 20–80. The parts slide away from each other, front ring first, each with a small soft overshoot. The sensor glides in from outside the right edge between frames 34 and 72. The aperture blades close to their final opening.
+
+Frames 60–94. The title, the subtitle and the lighthouse are drawn from left to right in ink.
+
+Frames 78–120. The five labels are written one after another, seven frames apart.
+
+Frames 88–118. The orange and blue rays run from the lighthouse through all the parts.
+
+Frames 110–128. The picture lights up on the sensor, and the upside-down drawing appears beside it.
+
+Frames 130–150. Hold the finished frame completely still for editing.
+
+EXPORT AND CHECK
+
+Render 150 frames at 3840 × 2160 and 30 fps with motion blur. Deliver a clean H.264 MP4 and the project with its textures packed in. Look at the finished video at the opening, while the lens tips over, when the parts separate, when the rays arrive and during the final hold. Fix labels that are faded or cut off, parts that pass through each other, rays that miss the glass, sudden shadows and flicker before you hand it over. Be honest about any limitations.
+
+To use this for another subject, keep the paper, the pulled-apart object, the numbered labels and the timing. Swap the lens for your own object, name its parts and say what flows through it.`,
     },
     {
       n: 12,
@@ -908,39 +930,56 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
   "apple-style": [
     {
       n: 21,
-      title: "Time to Work",
-      story: "A phone spins into position while a glass widget springs out and two soft waves ripple behind it.",
-      seconds: 3,
+      title: "Golden Hour",
+      story: "A phone turns into view, a glass widget springs out of the screen and a small sun crosses its arc while day becomes evening.",
+      seconds: 4,
       needsReference: false,
       image: "/animation-library/p021.webp",
       video: "/animation-library/v021.mp4",
-      text: `Make “Time to Work”, a three-second, Apple-style product animation, as one continuous shot. Stage it as one coordinated reveal. While a 3D phone spins up into a violet studio, a round clock pops out of the moving screen and expands into a floating glass widget. During that same move, two waves spread out behind the phone. As the waves glide to a stop, the checkmark confirms the action. Hand over the finished animation and the editable source. Do all work locally. Look for a Blender install you can reach or a connected local Blender MCP. Use a new scene, leave open work alone and save into a new file. If I supply the animated Time-to-Work-Fast.blend, work on a copy and keep its materials, curves, camera and timing. If you start from an older six-second scene, retime every track separately to match the cues below.
+      blender: true,
+      text: `Make a four-second product animation titled “Golden Hour” in the clean style of a phone launch film. A phone turns into view, a frosted glass widget springs out of its screen, and a small sun travels along its arc while the whole scene changes from day to evening. Build and render it locally in Blender as one continuous shot. Hand over a playable film and the editable project. Work in a new scene so the project I have open stays untouched.
 
-If neither applies, build it from the specs below. If Blender isn't available, use local WebGL with real geometry, shaders and repeatable frame stepping. Don't buy credits, render in the cloud or generate AI video.
+If I attach a style frame, treat its composition, materials, lettering and proportions as the end shot. If I attach nothing, build the still from the visual brief below and show it to me for approval before you animate.
 
-Compose the final frame first
+VISUAL BRIEF
 
-• If I supply a purple phone reference, use it as the target for framing, colour and type. Rebuild each layer separately. Place an iPhone facing forward in the centre, its top 12% down from the top edge and its bottom cropped off. It should be 43% of the frame width. Shoot on a long lens. Show the curved corners, metal rim, side buttons, thin black bezel, speaker and black camera island, with a single small blue reflection in the lens.
+An upright phone of our own design stands right of centre, turned slightly to the side. It has a rounded titanium frame, thin black borders, one round camera hole and the time “18:30” at the top of the screen. The wallpaper shows soft dunes under a glowing evening sky. Do not use any real brand, logo or interface.
 
-• Build a dark plum studio with a soft violet glow high up behind the phone. The screen grades from glowing pink-lilac at the top, through saturated violet, down to deep aubergine. As the phone turns, run a thin softbox reflection along the side rail.
+In front of it floats a wide widget of thick frosted glass with large round corners and a thin bright edge. We can see the phone blurred through it. A thin white arc rises from a horizon line on the widget. The part the sun has already passed is brighter and thicker. A small glossy golden sun sits on the right side of the arc, on its way down, with a warm glow around it.
 
-• Float a lavender glass capsule across the screen, centred at 54% of frame height. It is 54% of the frame wide and 25% high. Give it a rounded lip, soft frosted transmission, a darker tint in the middle and fine lavender reflections along the edges. The phone should slightly influence the brightness seen through the glass. Add a faint shadow on the screen and a thin line of reflected light beneath it.
+Centred under the arc, letter exactly “Golden Hour” in a rounded white sans serif, with “Starts in 12 min” smaller below it. A small glass capsule at the lower right holds an orange dot and the time “18:42”.
 
-• Set “Time to Work” in a bold white modern sans serif, with a smaller pale “On” below it. Build the lettering as sharp vector outlines. Put a violet clock on the left, three small dots on the right, and a separate glass confirm button centred below at 78% of frame height. Top it off with a lilac checkmark with rounded line ends. No additional text. Animate the following overlapping tracks on a SINGLE 30 fps timeline. All frame numbers are absolute. At frame 24, the phone has to still be turning, the glass still opening and both waves still spreading.
+The background is one smooth sky: magenta at the top, coral and orange below. Keep it empty. The golden sun is the only strong accent.
 
-• Phone, frames 1–50. Raise it fast from below, with the metal rail visible at roughly 50° of yaw. Pass 23° at about frame 21. Ease to nearly square by frame 36, then let it settle. Run a thin reflection across the rim.
+PRODUCTION
 
-• Waves, frames 1–65. Send out the first circular pulse behind the moving phone, then a second one roughly six frames after. Their edges should appear from behind the phone at around frames 15 and 21. Slow them down to final radii of 37% and 30% of frame width. Keep them see-through with thin edges.
+Check whether a local Blender connection is available and render a small test still first. If there is no connection, look for a Blender installation you can run in the background. If neither works, tell me what is blocking you. Do not start any paid, hosted or generative video job.
 
-• Widget, frames 9–45. Pop a small round glass clock forward out of the angled screen. Turn its hands toward nine o'clock. From frame 20, stretch only the centre of the glass using a shape key and slide the clock into the left end. Both ends stay round and the shading stays attached.
+Model the phone, the widget and the capsule as separate solid objects with bevelled edges. Use real transmitting glass with some roughness, so it blurs whatever is behind it, plus a slight milky tint that keeps white text readable. Put the lettering on sharp layers just above the glass. Drive the sky, the wallpaper and the colour of the sun with one shared day-to-evening control, so everything changes together. The phone and the glass never bend. Use a 70 mm camera with a slightly soft background.
 
-Overshoot the target width by roughly 4% around frame 34. Settle with one small rebound.
+TIMING AT 30 FPS
 
-• Title and controls, frames 28–60. Lift and fade the whole title in while the glass expands. From frame 31, bring in the three dots two frames apart while the confirm button rises. Press the button in on frame 45, then release. Raise the title to make space for “On”. Draw the short stroke of the check, then the long one, finishing on frame 53.
+Frames 1–46. Start under a clear blue daytime sky. The phone rises from below and turns from its back to its front in one smooth move that slows down at the end.
 
-• Finish, frames 32–90. While everything else settles, run one subtle glint along the glass rim from right to left. The glint ends at frame 69. Frames 70–90 are completely still. The camera does not move.
+Frames 26–56. The widget springs out of the screen towards the camera, grows to full size, overshoots a little and settles.
 
-If the look hasn't been approved yet, review the last frame before rendering in full. Check the phone edge mid-turn, the glass outline at half extension, the title during the bounce and the checkmark at the moment of contact. Fix any clipping, flicker or stretched text. Export a clean 3840 × 2160 H.264 MP4, a MOV with sound, a separate 48 kHz stereo WAV and the editable project. Sound design: a soft lift, a glass pop around frame 33, a tiny press at frame 45 and two confirmation tones around frames 48 and 53 with a fading tail. No music and no narration. Open the exports again and confirm three seconds, 90 unbroken frames, the final hold and the audio sync.`,
+Frames 34–92. The sun appears at the left end of the arc and travels over the top to the right side. The bright line follows directly behind it.
+
+Frames 44–90. Day turns into evening. Sky, wallpaper, sun and reflections all warm up together.
+
+Frames 63–87. When the sun has passed the top of the arc, “Golden Hour” rises softly into place, followed eight frames later by “Starts in 12 min”.
+
+Frames 72–98. The small time capsule springs out at the lower right and settles.
+
+Frames 1–96. The camera drifts back slowly during all of this and eases to a stop.
+
+Frames 110–120. Hold the finished frame completely still for editing.
+
+EXPORT AND CHECK
+
+Render 120 frames at 3840 × 2160 and 30 fps with motion blur. Deliver a clean H.264 MP4 and the project with its textures packed in. Look at the finished video when the phone faces the camera, when the widget comes out of the screen, when the sun is at the top of its arc and during the final hold. Fix text that sinks into the glass, a black or flickering screen, banding in the sky and objects that pass through each other before you hand it over. Be honest about any limitations.
+
+To use this for another subject, keep the phone, the glass widget, the spring movement and the colour change. Swap the arc for your own small animation and replace the three texts.`,
     },
     {
       n: 22,
@@ -1256,51 +1295,56 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
   "3d-documentary": [
     {
       n: 31,
-      title: "Book of the Oracle",
-      story: "A brass key rises out of the binding while five pages turn, spins, and comes to rest in a beam of sunlight.",
-      seconds: 4,
-      needsReference: true,
+      title: "The Farthest Machine",
+      story: "A golden record in deep space, then the camera pulls back to an old probe drifting past a giant ringed planet.",
+      seconds: 5,
+      needsReference: false,
       image: "/animation-library/p031.webp",
       video: "/animation-library/v031.mp4",
-      text: `Make “Book of the Oracle”, a single continuous four-second 3D documentary shot. An ornate antique key rises out of the fold of an open astronomy book resting on a stone plinth. Five vellum pages flip as the key lifts and spins. The key slows to a diagonal hover inside a beam of temple sunlight. Make the strange action believable through the weight of the metal, the flex of thin paper and contact shadows that move.
+      blender: true,
+      text: `Make a five-second cinematic documentary shot titled “The Farthest Machine.” It opens on a golden record in deep space, then pulls back to reveal the old space probe that carries it, passing a giant ringed planet. Build and render it locally in Blender as one continuous shot. Hand over a playable film and the editable project. Work in a new scene so the project I have open stays untouched.
 
-Work locally, in a new scene. Leave existing projects untouched and save to new paths. Look for a local Blender install or a connected local Blender MCP. Use Cycles on the available GPU if you can. If that's not possible, use local WebGL with real mesh geometry, physically based materials and repeatable frame stepping. No paid services, cloud rendering or generative video.
+If I attach a style frame, treat its composition, materials, lettering and proportions as the end shot. If I attach nothing, build the still from the visual brief below and show it to me for approval before you animate.
 
-Source and framing
+VISUAL BRIEF
 
-• If I provide Oracle-Book-Daylight.blend, use the animated scene inside it, with its wide camera, packed geometry, materials, page prints and animation curves. If I supply the matching sound file, start it on frame 1.
+A lonely space probe in the style of the 1970s floats left of centre. It has a large white dish with thin ribs, a small mirror on struts above it, and a dark ten-sided body with cooling slats and a panel of crinkled gold foil. A thin lattice boom runs out of the left edge of the frame. A second boom carries a camera box, and a third holds a dark power unit. Long thin antennas stick out. The design is our own, without agency logos or flags.
 
-• If not, match my temple reference. Keep the original statues, far-off architecture, title, atmospheric depth and sunlight from the upper left. Project the temple as a backdrop, filling the doorway behind the original key using the surrounding stonework. Make sure no baked-in key is left behind. If both the scene and the reference are missing, ask me for the temple reference.
+On the side of the body sits a round golden record with fine grooves and a simple engraving. The words “HELLO” and “FROM EARTH” are engraved in it.
 
-• Use a 16:9 frame. Place the open book bottom centre, about 35% of the frame width in the final view. The leather board and ribbon stay in view. The key ends just right of centre, tilted roughly 34° clockwise from vertical with the crown at upper right, standing about 40% of the frame height on screen. Keep a gap between the key and the title.
+Behind the probe, on the right, hangs an enormous planet with soft bands in cream, sand and rust, and one pale storm. Its wide ring system sweeps through the frame at an angle. The planet throws a hard shadow across the ring, and the ring throws a thin shadow on the planet. The rest is nearly black, with a few stars and a hint of the Milky Way.
 
-Materials and light
+At the lower left, letter exactly “THE FARTHEST” and “MACHINE” on two lines in elegant Roman capitals with wide spacing, and “Still calling home” in small italics below them. The words never touch the probe or the planet.
 
-• Build an open oxblood leather book with separate cover boards, aged brass corners, a stitched fold, slightly uneven layers of thin ivory parchment and a slim burgundy silk ribbon. The page blocks curve at the spine. Set it on a low, dark stone plinth.
+Light it with one hard sun from the upper left and leave the shadows deep. Add only a weak warm glow that the planet sends back. Gold is the only accent colour.
 
-• Print fine astronomical plates on both sides of every page. Use round star charts, subtle red and brown borders and restrained serif type. Lock each design to its surface so it moves with the paper and reads the right way on the back. Let light come slightly through the paper at the edges, with a fine surface grain.
+PRODUCTION
 
-• Use the temple's directional light, plus a wide, soft daylight fill bouncing off the stone. Paper stays matte, the spine in shadow, and contact shadows soft but visible. No glowing book materials, orange glow, light leaking out of the seam, sparks from the pages or glowing page edges. The only particles are sparse dust already floating in the sunbeam around it.
+Check whether a local Blender connection is available and render a small test still first. If there is no connection, look for a Blender installation you can run in the background. If neither works, tell me what is blocking you. Do not start any paid, hosted or generative video job.
 
-• Model both sides of the key, with open scrollwork, a loop at the top, tiny beads, a central rosette, turned collars, an engraved shaft and notched teeth. Set polished rims against weathered gold and dark, recessed ornament. Slide a thin reflection across the bevels as the key turns.
+Model the probe from separate solid parts: dish, ribs, struts, body panels, foil, booms, instruments and record. Paint the planet, the ring and the star field yourself as textures. Do not copy existing space photographs. Make the planet truly huge and far away, so it hardly shifts while the probe quickly gets smaller. The probe is completely rigid. It turns as one object, slowly, without any wobble. Nothing in space makes dust, smoke or trails.
 
-Animate at 30 fps. Everything runs on one timeline.
+Use a 40 mm camera. Start with a very shallow depth of field and let everything become sharp as the camera moves away.
 
-• Frames 1–17. Open on the small, foreshortened key lying along the fold. Raise the crown first, tip the key upright and pull it toward the camera until it clears the book. The first page starts turning on frame 2. Push the camera in slightly, keeping the edges of the original composition.
+TIMING AT 30 FPS
 
-• Frames 18–56. Keep the spin around its axis going without the angles wrapping. Show the back and the edge. Hit the highest point at frame 44, then let the key slow to a nearly face-on view around frame 56. The key stays in front of the turning pages. Check clearance around the teeth and crown on every frame.
+Frames 1–30. Open so close that the golden record fills the frame. Light slides slowly over the grooves and the engraving. The camera begins to back away.
 
-• For the local spin around its axis, use continuous Euler degrees at the following frames. Frame 1 is −180°, 5 is −161°, 11 is −59°, 17 is 47°, 24 is 132°, 33 is 236°, 44 is 321°, 56 is 359°, 70 is 350°, 88 is 347° and 120 is 352°. Tilt, lift and axial rotation stay separately editable.
+Frames 30–62. The camera pulls back faster. The body, the gold foil, the booms and the underside of the dish come into view. The first curve of the planet appears behind them.
 
-• Turn five separate pages from right to left over frames 2–29, 10–36, 18–45, 27–56 and 38–70. Pin every page to the binding. Use a dense, deformable mesh with a curl that travels in from the outer edge. Keep the arc length constant, let the corners trail a little and settle the paper into the curved stack. The page turns overlap. The print stays put and the pages never touch.
+Frames 62–94. The camera swings around and rises a little, until the whole probe is visible against the planet and its ring.
 
-• Frames 57–120. Let the spin settle with a slight downward drift. The final page has settled by frame 70. The rest of the hover stays calm, with subtle reflections and dust in the sunlight. Review and delivery
+Frames 94–138. The camera drifts out to the final composition and eases to a stop. The probe keeps turning very slowly until then.
 
-For a new look, show me frame 51, with two pages mid-turn, for approval before rendering the full 4K sequence. If I ask, include a short motion review. Under the page turns, layer five soft paper flutters and page landings, a low room rumble, passes of air and a subtle metallic accent at the top of the lift.
+Frames 104–140. “THE FARTHEST” fades in, “MACHINE” follows seven frames later, and “Still calling home” comes last.
 
-No music and no narration.
+Frames 141–150. Hold the finished frame completely still for editing.
 
-Export 120 unbroken frames at native 3840 × 2160 and 30 fps, with natural motion blur. Deliver a clean H.264 MP4, a MOV with sound, a separate 48 kHz stereo WAV and the editable Blender file with textures packed. Open the exports again and check the duration, frame continuity, sync, paper shadows, the lower edge of the book and the final pose.`,
+EXPORT AND CHECK
+
+Render 150 frames at 3840 × 2160 and 30 fps with motion blur. Deliver a clean H.264 MP4 and the project with its textures packed in. Look at the finished video at the opening on the record, when the dish appears, when the planet is fully visible, when the title comes in and during the final hold. Fix parts that float loose, words that run through an object, a ring with wrong perspective, noisy shadows and flickering stars before you hand it over. Be honest about any limitations.
+
+To use this for another subject, keep the one small detail at the start, the long pull back and the quiet title. Choose your own object, the detail that tells its story and the place it belongs in.`,
     },
     {
       n: 32,
@@ -1686,43 +1730,58 @@ First send me the end frame as a still, plus a light 1280 × 720 preview of the 
   "maps": [
     {
       n: 41,
-      title: "Eastern Mediterranean",
-      story: "Follow a yacht past Cyprus as the camera rises to reveal Syria traced in gold.",
-      seconds: 4,
-      needsReference: true,
+      title: "The Shortcut",
+      story: "A steamship rounds Africa, the camera climbs above the whole map and a second ship takes the short way through Suez.",
+      seconds: 5,
+      needsReference: false,
       image: "/animation-library/p041.webp",
       video: "/animation-library/v041.mp4",
-      text: `Make Eastern Mediterranean, a four-second 3D documentary map animation in a single shot. The camera trails a miniature yacht over deep blue water, sweeps up past Cyprus and lands on Syria. A gold line runs around the border as the country lifts, a red locator pin drops, and then two flag panels and the words “NEW LEADERSHIP” appear over the terrain. Use the map I supply as the visual reference.
+      blender: true,
+      text: `Make a five-second 3D map animation titled “The Shortcut.” An old steamship sails around Africa to India, the camera climbs until we see the whole journey, and then a second ship takes the short way through the Suez Canal. Build and render it locally in Blender as one continuous shot. Hand over a playable film and the editable project. Work in a new scene so the project I have open stays untouched.
 
-Production
+If I attach a style frame, treat its composition, materials, lettering and proportions as the end shot. If I attach nothing, build the still from the visual brief below and show it to me for approval before you animate.
 
-First look for local Blender or a local Blender MCP. Start a new scene, don't touch existing projects and save under new filenames. Use Blender Cycles on the available GPU if you can. As a fallback, use a local WebGL renderer with mesh terrain, physical lights, shadows, depth of field and repeatable frame sampling. No paid APIs, AI video or cloud rendering. If I supply Atlas-Syria.blend, use the animated scene already in it. The matching AtlasFlight.wav starts on frame 1. If you build from scratch, treat the reference as art direction. Begin with geographic polygons for the eastern Mediterranean. Project longitude and latitude around 38.45° E, 35.05° N, using x = 0.82 × (longitude − 38.45), y = latitude − 35.05, with north pointing along positive Y. For another destination, re-centre and rescale. For any factual news map, use verified borders, terrain data and a dated source. This example uses exaggerated relief, an oversized boat and a symbolic pin. The caption is creative copy I've supplied. Art direction
+VISUAL BRIEF
 
-• Render a miniature relief atlas from an oblique angle. Build strong topography along the mountains, a low river valley and a finely mottled ground surface. Use pine and moss greens, with olive and dry amber terrain further east. Add thin blue paths for the Euphrates and Tigris. Tie the country and its river to a single lift control. Add dark sidewalls and a continuous recessed base beneath the country.
+We look down on a raised relief map that runs from the coast of Brazil to Indonesia and from Europe to the southern tip of Africa. The land rises slightly out of the sea. Deserts are sand-coloured, wet regions are deep green, and the high mountains are brown with snow on top. The ocean is dark blue and turns turquoise along every coast. There are no borders and no country names.
 
-• Syria starts flush with the surrounding terrain. Run a fine, warm brass line close to the ground. Send a second, brighter travelling tip around the top bevel. Keep the sidewall dark enough to read the height. Only bright edges get bloom. Use deep navy water, shallow turquoise shelves, short wind ripples, reflected sky and a thin ivory outline around Cyprus.
+A pale ivory line runs from Rotterdam around the Cape of Good Hope towards Mumbai. A bright orange line takes the short way through the Mediterranean, the Suez Canal and the Red Sea. A small steamship from around 1869 marks the end of each line. It has a black hull, a wooden deck, white cabins, an orange funnel and two masts with rolled-up sails.
 
-• Model a white motor yacht with a dark blue hull, two levels of windows, teak decking, guardrails, radar and antennas. Animate a foam wake that is turbulent and tapers off. The start of the wake stays attached to the stern. Sail the boat east-northeast, south of Cyprus, from (−6.36, −1.75) to (−4.75, −1.09) across the four seconds. Give it a subtle, natural roll.
+Thick solid letters lie on the map like objects. In the South Atlantic, “19,800 KM” in ivory. On the Sahara, “11,800 KM” in orange. In the Indian Ocean, “THE SHORTCUT” in Roman capitals with “Suez Canal, opened 1869” in italics below it.
 
-• Use a glossy red 3D pin with a bevelled teardrop shape and a round hole lined in brass. Set “SYRIA” in widely spaced ivory capitals on the raised land. Centre two flag panels at the top, split by a fine diagonal cut. The left flag has red, white and black stripes with two green stars. The right flag has green, white and black stripes with three red stars. Underneath, put “NEW LEADERSHIP” in bold white sans serif between two short gold rules. This title stays fixed relative to the frame.
+Light it with warm, low sun from the upper left, so mountains and letters throw soft shadows. Orange is the only accent colour and belongs to the new route.
 
-• Light it with a low, warm sun, a soft blue fill and a thin specular highlight on the pin. Use gentle vignetting and focus that falls off gradually. Check the contrast and make sure the boat stands out from the shore.
+PRODUCTION
 
-Motion at 30 fps
+Check whether a local Blender connection is available and render a small test still first. If there is no connection, look for a Blender installation you can run in the background. If neither works, tell me what is blocking you. Do not start any paid, hosted or generative video job.
 
-• Frames 1–15. Open behind and beside the yacht, with its foamy wake leading the eye toward Cyprus. Use a 35 mm lens, angled about 22° downward. Start the crane move straight away, banking around 5°. The yacht must stay readable.
+Use free public-domain coastline data, such as Natural Earth, so every coast is correct. Build the map as one mesh with real height, placed by longitude and latitude. Paint the colours yourself. Lay both routes through open water and check that they never cross land, except at the canal. Look up the distances for my own route in a reliable source, and tell me which source you used.
 
-• Frames 15–44. Speed up through a physical pullback and a smooth turn from northeast round to north. Cross the water toward the coast. Shift focus from the yacht to the rising country. The border trace starts at frame 27 and the lift at frame 31. Let the camera level off.
+Make the ship one rigid model that you use twice. It follows its route and always points the way it sails, with a light trail of foam behind it. Because we end so high above the map, let the ship and the lines grow gently while the camera climbs, so they stay readable. Use a 38 mm camera and keep north at the top once we are above the map.
 
-• Frames 44–65. The end of the border trace overlaps with the lift and the pin drop. The country reaches a peak of 0.354 units on frame 55, then settles at 0.318. Turn the pin toward the camera and land its tip on frame 54. Use two hairline ripples spreading out, a small bounce and a second touch on frame 64. The name is readable when the pin lands.
+TIMING AT 30 FPS
 
-• Frames 55–78. Bring in the flags and heading together as the pin settles. Don't cover the pin. The headline reaches full size with an overshoot of only 3 percent.
+Frames 1–20. Open low over the water beside the steamship off the coast of West Africa. It sails slowly. The coast and the hills lie behind it, and the ivory line runs back to the horizon.
 
-• Frames 78–120. Keep a slow arc going with a slight forward drift. The country stays at roughly 37 percent of the frame width. Settle at about a 37 mm lens, a 44° downward angle and 9° off north. The yacht keeps moving in the lower left. Use a 144° shutter.
+Frames 14–70. The camera rises while the ship speeds up. We follow it down the coast of Africa, around the Cape and up towards India. The ship stays in view, the climb gets faster and then eases out above the whole map.
 
-Sound and sign-off
+Frames 58–74. “19,800 KM” rises out of the ocean. After that the ivory line dims.
 
-Use a quiet stereo water wash panning left, a broad rush of air during the climb, a rising shimmer following the border, and one short low impact with a metallic tick at frame 54. No narration and no music. Before the full render, show me frame 95 and a motion test. After approval, deliver 120 frames at native 3840 × 2160 and 30 fps, a silent H.264 MP4, a MOV with sound, a 48 kHz stereo WAV, a PNG and the editable scene. Check the first frame, the coast crossing, the country lift, the title and the final pose. Confirm frame continuity and audio sync.`,
+Frames 68–105. Two thin orange rings spread out from the Suez Canal and disappear.
+
+Frames 78–125. A second ship appears at Rotterdam. It draws the orange line through the Mediterranean, the canal and the Red Sea to Mumbai.
+
+Frames 112–137. “11,800 KM” rises out of the desert. The title and the small line below it follow in the Indian Ocean.
+
+Frames 74–136. The camera moves slightly closer, almost unnoticeably, and eases to a stop.
+
+Frames 139–150. Hold the finished frame completely still for editing.
+
+EXPORT AND CHECK
+
+Render 150 frames at 3840 × 2160 and 30 fps with motion blur. Deliver a clean H.264 MP4 and the project with its textures packed in. Look at the finished video at the opening, while the camera climbs, when the ship rounds the Cape, when the second ship passes the canal and during the final hold. Fix a camera that spins, a ship that leaves the frame, lines that cross land, letters that sink into the mountains and flickering water before you hand it over. Be honest about any limitations.
+
+To use this for another subject, keep the close opening, the climb and the two routes. Fill in your own start, destination, year and distances, and choose the vehicle that fits.`,
     },
     {
       n: 42,
